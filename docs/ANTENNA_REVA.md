@@ -1,6 +1,6 @@
 # ARDF80-NG Rev-A antenna construction and alignment
 
-**Rev-A PROTOTYPE — hardware validation pending.** This guide preserves the Rev-A electrical system and incorporates the authorized support-free frame redesign and [structural carrier/lid review](ANTENNA_REVA_STRUCTURAL.md). Winding geometry from `907f7fe886c5f4221430bcff8d7b67a9392e4ee3` is retained exactly; taller walls and a bonded structural lid provide stiffness. Enclosure/PCB interfaces, counts, polarity and electrical/fabrication files are unchanged. Build all three windings **and the E antenna**. The windings alone cannot resolve front/rear ambiguity.
+**Rev-A PROTOTYPE — hardware validation pending.** This guide preserves the Rev-A electrical system and incorporates the authorized support-free frame redesign and [structural carrier/lid review](ANTENNA_REVA_STRUCTURAL.md). Winding geometry from `907f7fe886c5f4221430bcff8d7b67a9392e4ee3` is retained exactly; taller walls and a bonded structural lid provide stiffness. Enclosure/PCB interfaces, counts, polarity and electrical/fabrication files are unchanged. The 19.1 × 3.2 mm flat plate was a **rejected intermediate structural geometry**, not an accepted physical design. The implemented carrier/lid at `71517a72a4cea4d1f3978da6430422990267a1db` remains the individual-CuL fallback during the [multicore feasibility comparison](ANTENNA_REVA_MULTICORE_EVALUATION.md). Build all three windings **and the E antenna**. The windings alone cannot resolve front/rear ambiguity.
 
 Status labels used throughout:
 
@@ -103,9 +103,9 @@ The preferred part is **one complete ring**, flat in XY on the QIDI Q2's 280 × 
 | Shield | Adhesive foil on insulated top, vertical outside and flat underside; inner face open; **one 6 mm gap at 90° through all three faces** |
 | Shield sole return | Open tray at 110°, through unchanged service-cover port, to **J4.7 only** |
 
-The previous **18 mm-high, 10 mm-wide C-section** had side-facing groove roofs and an unsupported upper flange. The accepted FDM redesign removed them with a 3.2 base. The current **7.2-high open U-carrier plus separately printed lid, 8.4 assembled**, preserves that base and all groove positions while adding stiffness. Both parts print without support by design; the lid prints smooth foil face down, with lips, keepers and collars upward. See the [structural comparison](ANTENNA_REVA_STRUCTURAL.md) for the conditional **16.69× local out-of-plane stiffness** of the bonded section and outstanding bond/physical checks.
+The previous **18 mm-high, 10 mm-wide C-section** had side-facing groove roofs and an unsupported upper flange. The intermediate FDM redesign removed them with a 3.2 base, but that flat plate was rejected for inadequate structural depth. The current **7.2-high open U-carrier plus separately printed lid, 8.4 assembled**, preserves that base and all groove positions while adding stiffness. Both parts print without support by design; the lid prints smooth foil face down, with lips, keepers and collars upward. See the [structural comparison](ANTENNA_REVA_STRUCTURAL.md) for the conditional **16.69× local out-of-plane stiffness** of the bonded section and outstanding bond/physical checks.
 
-![OLD and NEW sections at the same scale](validation/antenna-fdm/old-new-section.png)
+![Historical overhanging section and rejected intermediate flat plate at the same scale](validation/antenna-fdm/old-new-section.png)
 
 The two forks approaching from +Z descend inside the clear aperture before reaching the widened frame. This local plastic clearance change preserves their body tabs, bolt axes, frame-side pads and mating planes. It avoids interference with the new ring. The two other fork approaches retain their old shape. All actual clamp/fastener fits remain **TO BE VERIFIED ON REV-A HARDWARE**.
 
