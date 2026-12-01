@@ -43,16 +43,25 @@
     "length": 65.5,
     "centre": [
       0,
-      -35.5,
+      -33.8,
       12.9
     ],
     "mass_g": 47,
-    "retention": "Longitudinal factory-tabbed insulated cell above low-profile F.Cu parts; removable component-side hatch and padded cradle/clamp; no spring contacts",
+    "retention": "Longitudinal insulated pre-tabbed 18650, shifted 1.7 mm toward +Y; removable hatch, relieved cradle, 2 mm nominal insulating end-foam and padded bridges; no spring contacts",
     "bay": [
       24,
       69.5,
       20.6
-    ]
+    ],
+    "fit_limits": {
+      "assembled_diameter_max_mm": 19.0,
+      "assembled_length_max_mm": 67.0,
+      "axial_position_tolerance_mm": 0.3,
+      "nominal_end_foam_mm": 2.0,
+      "minimum_end_foam_under_tolerance_mm": 0.95,
+      "nominal_cell_J7_end_clearance_mm": 2.0,
+      "note": "Measure complete heatshrink/tab/insulation envelope; fold and insulate tabs within these limits. Foam compliance is deliberate; hard cell/jack clearance is not foam contact."
+    }
   },
   "loop": {
     "mean_diameter": 219.6,

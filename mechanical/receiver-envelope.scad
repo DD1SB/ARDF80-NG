@@ -175,15 +175,40 @@ module struts(){
 module cradle(){
  color([.55,.65,.8])difference(){
   slab(-battery_bay[0]/2,battery_c[1]-battery_bay[1]/2,2.6,battery_bay[0],battery_bay[1],11.4);
-  along_y(0,battery_c[1]-battery_l/2-1,battery_c[2],19.6,battery_l+2);
+  // Open-ended saddle: separate central end stops leave 2mm foam space.
+  along_y(0,battery_c[1]-battery_bay[1]/2-.1,battery_c[2],19.6,battery_bay[1]+.2);
   slab(-5,ntc_xy[1]-5,2,10,10,14);
+  // Clear the fixed RV2 body as well as its screwdriver; pocket moves only.
+  slab(-20,-.6,2.5,10.91,6.2,11.6);
   //RV2 access notches theupper cradle end, clear of thecell.
   for(q=align_xy)translate([q[0],q[1],2])cylinder(d=5,h=28); //thermal pad pressure window
   jack_body_clearance(); //only the new jack's lower cradle corner is relieved
  }
+ // Insulating hard stops act near the cell centre, away from the J7 corner.
+ for(y=[battery_c[1]-battery_bay[1]/2-1,battery_c[1]+battery_bay[1]/2])
+  color([.55,.65,.8])difference(){
+   union(){
+    along_y(0,y,battery_c[2],14,1);
+    // Floor ties and centre stems attach the stops to the removable saddle.
+    slab(-12,y,2.6,24,1,1);slab(-3,y,3.1,6,1,3.1);
+   }
+   jack_body_clearance();slab(-20,-.6,2.5,10.91,6.2,11.6);
+  }
  // Removable padded clamp bridges at ends; fasten to frontcover, no cell contact.
  for(y=[battery_c[1]-27,battery_c[1]+27])color([.55,.65,.8])difference(){
   slab(-12,y-1,14,24,2,9.2);along_y(0,y-2,battery_c[2],19.6,4);
+ }
+}
+// Existing padded retention represented explicitly; closed-cell dielectric foam.
+// Nominal 2mm end pads compress for cell/tabs/wrap and positional tolerance.
+// clearance is a validation-only erosion to exclude intended touching surfaces.
+module battery_foam(clearance=0){
+ end_t=(battery_bay[1]-battery_l)/2;
+ for(y=[battery_c[1]-battery_bay[1]/2,battery_c[1]+battery_l/2])
+  color([.18,.2,.23])along_y(0,y+clearance,battery_c[2],14-2*clearance,end_t-2*clearance);
+ for(y=[battery_c[1]-27,battery_c[1]+27])color([.18,.2,.23])intersection(){
+  difference(){along_y(0,y-1+clearance,battery_c[2],19.6-2*clearance,2-2*clearance);along_y(0,y-1.1,battery_c[2],battery_d+2*clearance,2.2);}
+  slab(-12,y-1,battery_c[2],24,2,10);
  }
 }
 module panel_button(){
@@ -256,7 +281,7 @@ module cable_envelopes(){
 module electronics_assembly(){
  enclosure();
  if(show_front_lid)lid();if(show_rear_hatch)hatch();
- board();cradle();panel_button();
+ board();cradle();battery_foam();panel_button();
  if(show_foil)jack_foil_patch();
  color([.28,.5,.28])along_y(battery_c[0],battery_c[1]-battery_l/2,battery_c[2],battery_d,battery_l);
  if(show_whip)color([.9,.55,.1])along_y(12,case_h/2,18,1.5,210); //ahead of frameZ+/-9
