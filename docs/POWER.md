@@ -1,6 +1,6 @@
 # Power block — implemented Milestone 1
 
-The complete circuit is `hardware/kicad/01_power.kicad_sch`. The exact purchasing list is [../hardware/BOM_M1.csv](../hardware/BOM_M1.csv). Future receiver sheets contain interfaces only. The native PCB is empty: layout requirements below describe later work, not existing copper.
+The complete circuit is `hardware/kicad/01_power.kicad_sch`, byte-for-byte unchanged in M2. The M1 purchasing list is [../hardware/BOM_M1.csv](../hardware/BOM_M1.csv); [../hardware/BOM_M2.csv](../hardware/BOM_M2.csv) includes the current complete project. M2 adds the tuned loop interface and QSD, with U4/local bypass powered from `3V0_A`; clock generation and audio remain placeholders. The native PCB is empty: layout requirements below describe later work, not existing copper.
 
 ## Architecture
 

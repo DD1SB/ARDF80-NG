@@ -7,12 +7,23 @@
 	(title_block
 		(title "ARDF80-NG / 03 VFO / quadrature clock - placeholder")
 		(date "2026-10-07")
-		(rev "M1")
+		(rev "M2 interfaces")
 		(company "80 m ARDF / Foxoring receiver")
-		(comment 1 "Milestone 1: power and KiCad foundation only")
+		(comment 1 "M2 select-line interfaces only; oscillator and divider deferred")
 	)
 	(lib_symbols)
-	(text "This block is intentionally unimplemented.\nSupply ports reserve distribution from the power sheet.\nSignal names are reservations; add signal pins with circuit implementation.\nNo components, signal processing or future component values are present."
+	(text "M2 exports clock CONNECTIONS only: no clock source is fitted.\nSupply external 3.0 V CMOS quadrature select waveforms at TP5/TP6.\nS1,S0: 00 -> 01 -> 11 -> 10, four equal 25% states.\nS0 and S1 each run at receive frequency; Gray-code progression.\nFuture source is 14.000..14.480 MHz divided by four; still deferred."
+		(exclude_from_sim no)
+		(at 119.38 76.2 0)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left top)
+		)
+		(uuid "aa7380af-2465-5f04-bfcb-3395354ecdb2")
+	)
+	(text "No oscillator or divider is implemented.\nSupply ports reserve future clock distribution.\nQSD_S0/S1 ports are implemented connections to the detector, with no driver.\nNo clock circuitry or future component values are present."
 		(exclude_from_sim no)
 		(at 25.4 38.1 0)
 		(effects
@@ -23,7 +34,7 @@
 		)
 		(uuid "be683caf-08bc-58a9-b5af-7ecb06f8fc03")
 	)
-	(text "M1 PLACEHOLDER / interfaces only"
+	(text "CLOCK PLACEHOLDER / M2 interfaces only"
 		(exclude_from_sim no)
 		(at 25.4 25.4 0)
 		(effects
@@ -34,7 +45,7 @@
 		)
 		(uuid "c0f23aaf-03a8-55ca-bd4a-71c73d8e4225")
 	)
-	(text "Reserved future signal interfaces:\nInputs: TUNE_CTRL\nOutputs: QSD_S0, QSD_S1"
+	(text "Future input reservation: TUNE_CTRL.\nQSD_S0/S1 are actual M2 ports; clock source remains deferred."
 		(exclude_from_sim no)
 		(at 25.4 139.7 0)
 		(effects
@@ -50,12 +61,31 @@
 		(uuid "24ea77bb-bc95-52bd-aefe-d5b327189d8d")
 	)
 	(no_connect
+		(at 50.8 124.46)
+		(uuid "44b97cf7-02b7-55c3-b4b1-6a258ead688d")
+	)
+	(no_connect
 		(at 50.8 91.44)
 		(uuid "689ee940-c54b-52e1-b37f-0dab9126671f")
 	)
 	(no_connect
+		(at 50.8 114.3)
+		(uuid "9dc8af89-6ba8-536e-a591-270e479e84cf")
+	)
+	(no_connect
 		(at 50.8 83.82)
 		(uuid "bded44df-55cb-58c2-8c4f-3649e7b290d9")
+	)
+	(hierarchical_label "QSD_S0"
+		(shape output)
+		(at 50.8 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1ef6039b-4267-55ee-b85b-dc71d43c9cb9")
 	)
 	(hierarchical_label "3V0_CLK"
 		(shape passive)
@@ -78,6 +108,17 @@
 			(justify left)
 		)
 		(uuid "71407db6-089f-5b3a-8076-e3ead32a55c8")
+	)
+	(hierarchical_label "QSD_S1"
+		(shape output)
+		(at 50.8 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9d8bdd14-df06-55d9-b0bd-d1d3352bb944")
 	)
 	(hierarchical_label "BATT_PROT_N"
 		(shape passive)

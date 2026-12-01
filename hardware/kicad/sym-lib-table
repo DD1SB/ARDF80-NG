@@ -56,4 +56,11 @@
     (options "")
     (descr "Verified project-specific six-pin FS8205A")
   )
+  (lib
+    (name "Analog_Switch")
+    (type "KiCad")
+    (uri "${KICAD10_SYMBOL_DIR}/Analog_Switch.kicad_sym")
+    (options "")
+    (descr "Standard pin-compatible QSD symbol")
+  )
 )

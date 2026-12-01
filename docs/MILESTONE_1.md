@@ -1,5 +1,7 @@
 # Milestone 1 completion report
 
+This is the historical M1 snapshot at commit `6a132f63f9169e2ac0268d6b2c563db728a3fbe7`. Current project status is [Milestone 2](MILESTONE_2.md). The M1 circuit and its original validation exports remain preserved. Run the M1-only verifier in the M1 checkout; current validation uses `scripts/verify-m2.py`.
+
 M1 implements the KiCad foundation and complete power schematic only. Validation used **KiCad 10.0.6** on 2026-10-07. Open `hardware/kicad/ardf80-ng.kicad_pro` with the standard KiCad 10 libraries installed.
 
 ## Deliverables
@@ -77,4 +79,4 @@ The schematic milestone has no unresolved ERC issue. [POWER.md](POWER.md) record
 2. Resolve **cell charging limits and NTC mounting**, then validate temperature endpoints. The retained divider's nominal B-value estimate is approximately 0–49 °C, not a guaranteed 0–45 °C window.
 3. Finalize **mechanical fit, charge-path/thermal layout and receiver current budget** later. The LDO and switch impose a 300 mA ceiling before thermal review; regulation requires sufficient cell voltage.
 
-No hardware measurement, fabrication readiness, charge-path routing or receive-noise performance is claimed. Charge with receive off; evaluate receive performance with USB disconnected. **Milestone 2 has not been started.**
+No hardware measurement, fabrication readiness, charge-path routing or receive-noise performance is claimed. Charge with receive off; evaluate receive performance with USB disconnected. At this report's M1 snapshot, later receiver milestones had not been implemented.

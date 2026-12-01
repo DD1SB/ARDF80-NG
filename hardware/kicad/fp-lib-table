@@ -70,4 +70,11 @@
     (options "")
     (descr "Standard KiCad library")
   )
+  (lib
+    (name "ARDF80")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/ardf80-ng.pretty")
+    (options "")
+    (descr "Project trimmer footprint; manufacturer drawing 28528")
+  )
 )

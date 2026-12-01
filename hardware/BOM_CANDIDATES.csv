@@ -4,14 +4,22 @@ U1,Li-ion charger,TP4056,SOIC-8 / proven footprint,reuse proven topology; M1 exa
 U2,1S protection controller,DW01A,SOT-23-6,reuse proven topology; M1 exact references/MPNs in BOM_M1.csv,Power
 Q1,dual protection MOSFET,FUXINSEMI FS8205A (C908265),SOT-23-6,Verified six-pin common-drain source variant; not SOP/TSSOP-8; exact pin mapping in POWER.md,Power
 U3,low-noise 3.0 V LDO,TPS7A2030PDBVR,SOT-23-5,new receiver regulator; M1 exact references/MPNs in BOM_M1.csv,Power
-U4,QSD switch,SN74CBTLV3253D or PW,SOIC-16 preferred for hand build; TSSOP-16 acceptable,ACTIVE; 3.3-V family,QSD
-U5,quadrature divider,74HC74D,SO14,current standard logic,Clock
-U6,unbuffered VFO inverter,"74HCU04D,653",SO14,current standard logic,VFO
-U7,I/Q baseband dual op amp,OPA2320AID,SOIC-8,ACTIVE; 1.8-5.5 V,Baseband
-U8,audio/filter dual op amp,TS912IDT,SO-8,ACTIVE / volume production; 2.7-16 V,Audio
-Q2,sense JFET,MMBFJ202,SOT-23,ACTIVE; broad distributor stock,Sense
+U4,QSD switch,Texas Instruments SN74CBTLV3253D,SOIC-16,"M2 fitted; ACTIVE; guaranteed 2.3-3.6V, compatible with 3.0V; exact BOM_M2.csv",QSD
+U5,quadrature divider,74HC74D,SO14,DEFERRED / candidate only; not implemented; current standard logic,Clock
+U6,unbuffered VFO inverter,"74HCU04D,653",SO14,DEFERRED / candidate only; not implemented; current standard logic,VFO
+U7,I/Q baseband dual op amp,OPA2320AID,SOIC-8,DEFERRED / candidate only; not implemented; ACTIVE; 1.8-5.5 V,Baseband
+U8,audio/filter dual op amp,TS912IDT,SO-8,DEFERRED / candidate only; not implemented; ACTIVE / volume production; 2.7-16 V,Audio
+Q2,sense JFET,MMBFJ202,SOT-23,DEFERRED / candidate only; not implemented; ACTIVE; broad distributor stock,Sense
 "R_CC1,R_CC2",USB-C Rd,5.1 kΩ 1%,0805,existing value; M1 exact references/MPNs in BOM_M1.csv,Power
 R_PROG,TP4056 programming resistor,3.3 kΩ 1%,0805,~0.36 A charge target; M1 exact references/MPNs in BOM_M1.csv,Power
 C_IN_LDO,LDO input,4.7 µF + 100 nF,0805/1206,close to LDO; M1 exact references/MPNs in BOM_M1.csv,Power
 C_OUT_LDO,LDO output,4.7 µF + 100 nF,0805/1206,close to LDO; M1 exact references/MPNs in BOM_M1.csv,Power
-C_SAMP1..4,QSD sampling capacitors,270 nF initial,0805/1206,provide 220/330 nF easy rework option,QSD
+C16-C19,QSD sampling capacitors,KEMET C0805C274K5RACTU; 270 nF,0805,M2 fitted; X7R 50V 10%; four same part/lot; 220/330/470nF substitutions together; conditional pole ~1.43kHz,QSD
+J4,external loop interface,Harwin M20-9980446,2x4 2.54mm THT,M2 fitted; W1/W_RX/gapped shield; W_VR and spare contacts NC,Antenna
+C11,fixed resonant capacitance,KEMET C0805C560G5GACTU; 56 pF,0805,M2 fitted; C0G/NP0 2% 50V; adjacent C0G substitution after actual loop measurement,Antenna
+CT1,construction alignment trimmer,Vishay BFC280832659; 5.5-65 pF,THT 5x10mm pattern,M2 fitted; PP film 150V; top alignment only; max 10 cycles; project footprint; C3273327 / BC2772-ND / 594-2222-808-32659,Antenna
+R12,fixed loop damping,Yageo RC0805FR-0718KL; 18 kOhm,0805,M2 fitted; 1%; bandwidth baseline; not user attenuation system,Antenna
+R13-R14,QSD common-mode divider,Yageo RC0805FR-0710KL; 10 kOhm,0805,M2 fitted; 1%; nominal 1.5V; passive reference only,QSD
+R15-R18,RF bias and select pulldowns,Yageo RC0805FR-07100KL; 100 kOhm,0805,M2 fitted; 1%; RF input bias / deterministic static select state,QSD
+C12-C13,common-mode reference bypass,Murata GRM21BR61C106KE15L + KEMET C0805C104K5RACTU,0805,M2 fitted; 10uF X5R 16V + 100nF X7R 50V,QSD
+C14-C15,QSD local supply bypass,KEMET C0805C104K5RACTU + Murata GRM21BR71C105KA01L,0805,M2 fitted; 100nF + 1uF; close to U4; M1 power unchanged,QSD
