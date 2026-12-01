@@ -145,7 +145,7 @@ module build_section_slice(){
  // True radial section at 15 degrees, away from holes, joints and lead tray.
  intersection(){
   translate([-90,0])projection(cut=true)rotate([-90,0,0])rotate([0,0,-15])children();
-  translate([0,0])square([26,10]);
+  translate([0,0])square([26,16]);
  }
 }
 module build_section_line(a,b,w=.04){
@@ -160,17 +160,17 @@ module build_section_view(){
  if(show_shield)color([.82,.45,.20])linear_extrude(height=.1)build_section_slice()loop_shield();
  if(show_windings)for(i=[0:9])if(build_selected(i))color(build_colour(i))linear_extrude(height=.15){
   translate([fdm_radii[i]-90,build_z(i)])circle(d=fdm_wire_d,$fn=24);
-  build_section_line([fdm_radii[i]-90,6],[fdm_radii[i]-90,9]);
-  translate([fdm_radii[i]-90,9.5])rotate(75)text(str("G",i+1," [",i,"]"),size=.65,font="DejaVu Sans");
+  build_section_line([fdm_radii[i]-90,6],[fdm_radii[i]-90,13]);
+  translate([fdm_radii[i]-90,13.5])rotate(75)text(str("G",i+1," [",i,"]"),size=.65,font="DejaVu Sans");
  }
  if(show_winding_labels){
   color([.08,.12,.16])linear_extrude(height=.15){
-   build_section_text([3,17],"NEW: top-open radial grooves / flat bed face",1);
-   build_section_text([3,15.5],"15 deg normal section; dimensions in mm",.85);
-   build_section_text([3,1],"Bed-contact face; 3.2 body; 2.6 groove-floor thickness",.8);
+   build_section_text([3,23],"STRUCTURAL: open carrier + bonded insulating lid",1);
+   build_section_text([3,21.5],"15 deg normal section; dimensions in mm",.85);
+   build_section_text([3,1],"Flat bed face; 3.2 base / 7.2 carrier / 8.4 assembled",.8);
    build_section_text([3,-.5],"0.6 wide x 0.6 deep U; 1.4 pitch; 0.8 webs/outer land",.8);
-   build_section_text([3,-2],"Separate flat 0.8 insulating cover; foil on top/outside/bottom",.8);
-   build_section_text([3,-3.5],"Cover is installed AFTER winding; no printed channel roof",.8);
+   build_section_text([3,-2],"1.2 lid / lips; 2.0 overlap; 0.2 adhesive space; 0.8 walls",.8);
+   build_section_text([3,-3.5],"Lid prints foil-face DOWN; bond AFTER electrical checks",.8);
    build_section_line([4.9,2.3],[24,2.3]);
    build_section_text([12,2],"19.1",.8);
   }
