@@ -2,6 +2,8 @@
 
 **Historical 10 × 0.25 mm² candidate study, superseded by the selected LiYY 10 × 0.14 mm² architecture.** The current [construction guide](ANTENNA_REVA.md), [narrow/deep structural review](ANTENNA_REVA_STRUCTURAL.md) and native model now implement that selection. The decision and dimensions below describe the earlier candidate at the time of evaluation; they are not a current cable-selection gate or current production geometry. Normal first-Rev-A RF alignment/verification remains required.
 
+The 110° splice pocket and external output-lead arrangement below are also superseded. Both intact cable ends now enter the main enclosure at the upper interface; stripping and all seven series links are internal. See the [assembly and service review](validation/antenna-enclosure-entry/README.md).
+
 **Historical decision for the 10 × 0.25 candidate: HARDWARE TEST REQUIRED BEFORE SELECTION.** One pass of LAPP UNITRONIC LiYY 0028310 can form the required 6/1/3 windings. It offers a substantially narrower carrier and simpler winding installation. Published cable capacitance, unspecified RF dielectric loss, and changed coupling prevent accepting it without a small bench experiment. No known published property proves it unusable at 3.5–3.6 MHz, but tuning failure is a credible risk.
 
 This is a documentation-only evaluation against **71517a72a4cea4d1f3978da6430422990267a1db**. That implemented 19.1 mm-wide individual-CuL carrier/lid remains intact as the fallback. Its normal assembled height is **8.4 mm**, not 3.2 mm. The earlier **19.1 × 3.2 mm plate was rejected intermediate structural geometry**, not an accepted physical design. No candidate production CAD, STL, receiver PCB, electrical component substitution or fabrication change is made here.

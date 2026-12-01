@@ -18,12 +18,12 @@ show_alignment_guides=false;
 show_access=false; //legacy shortcut for plug/tool envelopes
 body_roll_deg=-90;
 body_axis_z=(rear_z+front_z)/2; //retain the enclosure centre atX0/Z9.5
-// Local component-side service cover, near J4; all seven leads share this port.
-winding_exit_local=[-5.73,79,26];
-winding_exit_d=5.6;
-winding_wire_d=0.6;
+// Both LiYY jackets enter the OPEN upper end of the main enclosure.
+// Legacy m6-parameters exit_angle=110 is inactive in this architecture.
+winding_wire_d=0.6; // guide envelope, not selected hookup wire
 winding_bend_r=2.5;
 winding_service_reserve=3;
+include <antenna-entry.scad>
 include <winding-leads.scad>
 // Optional preview guide only; never called by a physical part export.
 include <antenna-build-view.scad>
@@ -36,7 +36,7 @@ module along_y(x,y,z,d,l){translate([x,y,z])rotate([-90,0,0])cylinder(d=d,h=l);}
 module along_x(x,y,z,d,l){translate([x,y,z])rotate([0,90,0])cylinder(d=d,h=l);}
 module rounded_rectangle(w,h,r){offset(r=r)square([w-2*r,h-2*r],center=true);}
 module shell_volume(){translate([0,0,rear_z])linear_extrude(height=front_z-rear_z)rounded_rectangle(case_w,case_h,5);}
-module access_holes(){
+module access_holes(lid_part=false){
  // Identical M7x.75 bushings, commonX/Z axis, vertically26mm apart.
  for(q=pot_axes){along_x(case_w/2-8,q[1],q[2],8.5,16);along_x(case_w/2-1,q[1],q[2],12,5);}
  // Side/thumb button is off board in captive insulated carrier, no rest preload.
@@ -46,10 +46,8 @@ module access_holes(){
  slab(case_w/2-7,usb_xy[1]-6,-2.3,12,12,8);
  slab(case_w/2-7,power_xy[1]-5,0,12,10,5); //existing recessed power/service slide
  along_y(12,case_h/2-8,18,4,16); //insulated flexible E-whip base
- // Rounded upper cover exit: three labelled pairs plus insulated shield return.
- translate([winding_exit_local[0],winding_exit_local[1],front_z-wall-1])cylinder(d=winding_exit_d,h=wall+2);
- translate([winding_exit_local[0],winding_exit_local[1],front_z-.5])cylinder(d1=winding_exit_d,d2=winding_exit_d+1,h=.6);
- translate([winding_exit_local[0],winding_exit_local[1],front_z-wall-.1])cylinder(d1=winding_exit_d+1,d2=winding_exit_d,h=.6);
+ if(!lid_part){entry_case_opening();entry_mount_nut_pockets();}
+ if(lid_part)cassette_cover_holes();
  for(q=align_xy)translate([q[0],q[1],front_z-4])cylinder(d=5,h=8);
  for(s=[-1,1],t=[-1,1])along_x(s<0?-case_w/2-5:case_w/2-7,t*66,12,3.6,12);
  for(q=mount_xy)translate([q[0],q[1],rear_z-1])cylinder(d=3.6,h=front_z-rear_z+3);
@@ -80,7 +78,7 @@ module lid(){ //front service cover; hatch removescell without knobs/loop remova
   slab(-13,battery_c[1]-36,front_z-4,26,72,8);
   slab(-17.3,battery_c[1]-40.3,front_z-1.6,34.6,80.6,3);
   for(x=[-15.25,15.25],y=[battery_c[1]-36,battery_c[1]+36])translate([x,y,front_z-4])cylinder(d=2.2,h=8);
-  access_holes();
+  access_holes(lid_part=true);
  }
 }
 module hatch(){
@@ -95,20 +93,6 @@ module rear_cover(){
  color([.72,.78,.86])difference(){
   translate([0,0,rear_z])linear_extrude(height=wall)rounded_rectangle(case_w,case_h,5);
   for(q=mount_xy)translate([q[0],q[1],rear_z-1])cylinder(d=3.6,h=wall+2);
- }
-}
-module fdm_service_footprint(){
- rotate(exit_angle)translate([fdm_service_ri,-fdm_service_w/2])square([fdm_service_ro-fdm_service_ri,fdm_service_w]);
-}
-module fdm_service_floor_footprint(){
- // Local splice housing, not a broad annulus; base connects openly to cradle.
- rotate(exit_angle)translate([fdm_service_ri,-fdm_service_w/2])square([fdm_cable_r-fdm_service_ri,fdm_service_w]);
-}
-module fdm_service_walls(){
- difference(){fdm_service_footprint();offset(delta=-fdm_service_wall)fdm_service_footprint();
-  rotate(exit_angle)translate([fdm_service_ro-2,-3])square([4,6]);
-  // Output neck toward the unchanged service-cover port.
-  rotate(exit_angle)translate([fdm_service_ri-1,-3])square([3,6]);
  }
 }
 module fdm_mount_cuts(){
@@ -133,18 +117,10 @@ module frame(){
   union(){
    rotate_extrude($fn=360)polygon(fdm_carrier_profile);
    fdm_mount_ears();
-   translate([0,0,fdm_bottom])linear_extrude(height=fdm_service_floor)fdm_service_floor_footprint();
-   translate([0,0,fdm_bottom+fdm_service_floor])linear_extrude(height=fdm_carrier_top-fdm_bottom-fdm_service_floor)fdm_service_walls();
-   // Two short 1.2-wide rails join splice box to the hoop's inner wall.
-   for(t=[-5.4,4.2])rotate(exit_angle)slab(fdm_service_ro-1,t,fdm_bottom,6.4,1.2,fdm_carrier_top-fdm_bottom);
+
   }
   fdm_mount_cuts();
-  // Open radial neck: strip the jackets at the circular endpoints; only
-  // insulated cores bend into this slot. Never force a tight cable U-turn.
-  rotate(exit_angle)slab(fdm_service_ro-1,-3,fdm_bottom+fdm_service_floor,6.6,6,fdm_cover_top-fdm_bottom);
-  // Optional nonmetallic tie around each jacket end; slots are open upward.
-  for(t=[-7,7])rotate(exit_angle)for(r=[107,112.3])
-   slab(r-.7,t-.8,fdm_bottom-1,1.4,1.6,fdm_cover_top-fdm_bottom+2);
+  entry_carrier_cuts();
  }
 }
 module covers(){
@@ -152,22 +128,15 @@ module covers(){
  color([.15,.7,.65,.4])difference(){
   union(){
    rotate_extrude($fn=360)polygon(fdm_lid_profile);
-   // Splice housing cap shares the same flat print datum as the ring lid.
-   translate([0,0,fdm_carrier_top])linear_extrude(height=fdm_cover_t)fdm_service_footprint();
    for(p=fdm_lip_profiles)rotate_extrude($fn=360)polygon(p);
-   translate([0,0,fdm_carrier_top-fdm_lip_d])linear_extrude(height=fdm_lip_d)
-    difference(){offset(delta=-fdm_service_wall-fdm_bond_gap)fdm_service_footprint();offset(delta=-fdm_service_wall-fdm_bond_gap-fdm_lip_t)fdm_service_footprint();
-     rotate(exit_angle)translate([fdm_service_ro-3,-4])square([5,8]);
-     rotate(exit_angle)translate([fdm_service_ri-1,-4])square([4,8]);}
    for(a=fdm_keeper_angles)rotate(a)slab(107.8,-fdm_keeper_w/2,fdm_keeper_z,4,fdm_keeper_w,fdm_carrier_top-fdm_keeper_z);
-   // A bed-grown tongue joins the local cap to the annulus; no detached cap.
-   rotate(exit_angle)slab(fdm_service_ro-1,-3,fdm_carrier_top,6.5,6,fdm_cover_t);
+
   }
-  // Sole insulated shield lead uses an OPEN inner-edge notch at 110 degrees.
-  rotate(exit_angle)slab(103,-.6,fdm_carrier_top-fdm_lip_d,3,1.2,fdm_lip_d+fdm_cover_t+1);
+  // Sole shield return uses the LEFT upper-entry notch, clear of the 90deg gap.
+  rotate(fdm_shield_tab_angle)slab(103,-.6,fdm_carrier_top-fdm_lip_d,3,1.2,fdm_lip_d+fdm_cover_t+1);
   // Lip clearance at mounting tools and open core-output neck.
   for(a=[65,115,245,295])rotate(a)translate([104.5,0,fdm_bottom])cylinder(d=fdm_mount_head_d,h=fdm_carrier_top-fdm_bottom);
-  rotate(exit_angle)slab(fdm_service_ro-1,-4,fdm_carrier_top-fdm_lip_d-.01,6.6,8,fdm_lip_d+.01);
+  entry_lip_cuts();
  }
 }
 module quadrant(){
@@ -222,6 +191,9 @@ module struts(){
   }
   roll_body()along_x(s<0?-case_w/2-5:case_w/2-1,t*66,12,3.6,6);
   translate([s*104.5*cos(65),t*104.5*sin(65),-4])cylinder(d=3.6,h=8);
+  // Local M3 full-nut underside spotface; attachment axes stay fixed.
+  translate([s*104.5*cos(65),t*104.5*sin(65),-30])cylinder(d=9.4,h=27);
+
  }
 }
 module cradle(){
@@ -309,11 +281,11 @@ module service_access(){
 module access_envelopes(){connector_clearances();alignment_guides();}
 function unit_vec(v)=v/norm(v);
 function cable_tangent(p,i)=i==0?unit_vec(p[1]-p[0]):i==len(p)-1?unit_vec(p[i]-p[i-1]):unit_vec(unit_vec(p[i]-p[i-1])+unit_vec(p[i+1]-p[i]));
-module cable_tube(points,d){
+module cable_tube(points,d,reference=[0,0,1]){
  // Closed swept mesh avoids hundreds of overlapping helper spheres.
  n=12;last=len(points)-1;
  rings=[for(i=[0:last],k=[0:n-1])let(
-  t=cable_tangent(points,i),a=unit_vec(cross(t,[0,0,1])),b=cross(t,a)
+  t=cable_tangent(points,i),a=unit_vec(cross(t,reference)),b=cross(t,a)
  )points[i]+d/2*(cos(k*360/n)*a+sin(k*360/n)*b)];
  vertices=concat(rings,[points[0],points[last]]);
  faces=concat([for(k=[0:n-1])[(last+1)*n,k,(k+1)%n]],
@@ -342,7 +314,7 @@ module assembly(){
  frame();windings();covers();if(show_foil)loop_shield();struts();
  if(show_fallback_splices)for(a=[45,135,225,315])translate([0,0,6])rotate([0,0,a])translate([104-fdm_splice_t/2,0,0])splice();
  roll_body()electronics_assembly();
- winding_leads();
+ winding_leads();shield_return();entry_parts();
  if(show_clearances||show_access)roll_body()connector_clearances();
  if(show_service_access)roll_body()service_access();
  if(show_alignment_guides||show_access)roll_body()alignment_guides();
@@ -351,4 +323,4 @@ module assembly(){
 }
 // Physical part selections take priority over every build/debug flag.
 show_fallback_splices=false;
-if(view=="frame"||view=="winding_carrier")translate([0,0,-fdm_bottom])frame();else if(view=="frame_quadrant")translate([0,0,-fdm_bottom])quadrant();else if(view=="splice")splice();else if(view=="antenna_cover")translate([0,0,fdm_cover_top])rotate([180,0,0])covers();else if(view=="antenna_cover_quadrant")translate([0,0,fdm_cover_top])rotate([180,0,0])cover_quadrant();else if(view=="enclosure")enclosure();else if(view=="lid")lid();else if(view=="cradle")cradle();else if(view=="hatch")hatch();else if(view=="rear_cover")rear_cover();else if(view=="antenna_build"||build_view)antenna_build_view();else assembly();
+if(view=="frame"||view=="winding_carrier")translate([0,0,-fdm_bottom])frame();else if(view=="frame_quadrant")translate([0,0,-fdm_bottom])quadrant();else if(view=="splice")splice();else if(view=="antenna_cover")translate([0,0,fdm_cover_top])rotate([180,0,0])covers();else if(view=="antenna_cover_quadrant")translate([0,0,fdm_cover_top])rotate([180,0,0])cover_quadrant();else if(view=="splice_cassette")print_splice_cassette();else if(view=="entry_saddle")print_entry_saddle();else if(view=="enclosure")translate([0,0,-rear_z])enclosure();else if(view=="lid")translate([0,0,front_z])rotate([180,0,0])lid();else if(view=="cradle")cradle();else if(view=="hatch")hatch();else if(view=="rear_cover")rear_cover();else if(view=="antenna_build"||build_view)antenna_build_view();else assembly();

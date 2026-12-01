@@ -1,15 +1,15 @@
 element,turns,logical_cores,polarity,connector_pins,position,CAD_path_length_mm,service_allowance_mm,final_cut_length_mm,status,notes
-LiYY cable,1,1..10,A -> B common circulation,Via seven series links,One V cradle at D219.6,675.88,TBD,TBD,SELECTED ARCHITECTURE; DESIGN ASSUMPTION OD6.1,10 x 0.14 mm2 unshielded; supplier/article and OD tolerance pending; one physical pass forms 6/1/3 electrical turns
+LiYY cable,1,1..10,A -> B common circulation,Seven links INSIDE main enclosure,D219.6 major circle plus paired R30 inward entry bends,719.83,TBD,TBD,SELECTED ARCHITECTURE; DESIGN ASSUMPTION OD6.1,10 x 0.14 mm2 unshielded; supplier/article and OD tolerance pending; one physical pass forms 6/1/3 electrical turns
 W1,6,1..6,A1 dot/B6 finish,J4.1/J4.2,Within same LiYY cable,TBD,TBD,TBD,CONFIRMED BY FROZEN REV-A DESIGN,Physical core positions/colours not selected; no independent grooves
 W_RX,1,7,A7/B7; no required polarity,J4.3/J4.4,Within same LiYY cable,TBD,TBD,TBD,CONFIRMED BY FROZEN REV-A DESIGN,Physical core positions/colours not selected; no independent grooves
 W_VR,3,8..10,A8 dot/B10 finish,J4.5/J4.6,Within same LiYY cable,TBD,TBD,TBD,CONFIRMED BY FROZEN REV-A DESIGN,Physical core positions/colours not selected; no independent grooves
 Shield,0,,Single return,J4.7 only,External foil; 6 mm gap at90,TBD,TBD,TBD,TO BE FINALIZED BEFORE PRODUCTION BUILD,NEVER BRIDGE SHIELD GAP; foil material/thickness/adhesive TBD
 E antenna,0,,E field input,J9.1/J9.2,Unchanged 20-22 cm whip,TBD,TBD,TBD,DESIGN ASSUMPTION,Required for V/R; material/base/feed cut length not frozen
-Output lead 1,0,,W1 dot,J4.1,Splice bay -> unchanged enclosure port,55.32,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
-Output lead 2,0,,W1 finish,J4.2,Splice bay -> unchanged enclosure port,57.52,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
-Output lead 3,0,,RX1,J4.3,Splice bay -> unchanged enclosure port,56.80,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
-Output lead 4,0,,RX2,J4.4,Splice bay -> unchanged enclosure port,58.02,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
-Output lead 5,0,,VR dot,J4.5,Splice bay -> unchanged enclosure port,58.68,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
-Output lead 6,0,,VR finish,J4.6,Splice bay -> unchanged enclosure port,59.38,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
-Output lead 7,0,,shield,J4.7,Splice bay -> unchanged enclosure port,81.37,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
+Output lead 1,0,,W1 dot,J4.1,Internal splice PCB reserve -> native J4,9.60,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
+Output lead 2,0,,W1 finish,J4.2,Internal splice PCB reserve -> native J4,9.47,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
+Output lead 3,0,,RX1,J4.3,Internal splice PCB reserve -> native J4,9.62,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
+Output lead 4,0,,RX2,J4.4,Internal splice PCB reserve -> native J4,9.49,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
+Output lead 5,0,,VR dot,J4.5,Internal splice PCB reserve -> native J4,9.65,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
+Output lead 6,0,,VR finish,J4.6,Internal splice PCB reserve -> native J4,9.51,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
+Output lead 7,0,,shield,J4.7,Internal splice PCB reserve -> native J4,9.67,3,TBD,CAD-DERIVED ESTIMATE; DESIGN ASSUMPTION ALLOWANCE,Not measured cut length; final conductor/insulation and dressed routing TBD
 Spare,0,,NC,J4.8,Unused,,,,CONFIRMED BY FROZEN REV-A DESIGN,Leave unwired

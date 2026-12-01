@@ -1,9 +1,18 @@
 {
-  "baseline": "7d7dcc4df6f8b895a0db86361f214f9727de89a0",
+  "baseline": "47473a954cf22485a9777441398b0632c21675db",
   "original_frame_baseline": "3e1b513d62bcdc0319e47f95513b81631adca82c",
   "individual_CuL_fallback": "71517a72a4cea4d1f3978da6430422990267a1db",
   "status": "Selected multicore Rev-A mechanical prototype; procurement OD tolerance, slicing and physical fit pending",
-  "process": {"printer": "QIDI Q2", "bed_mm": [280, 280], "nozzle_mm": 0.4, "material": "PETG", "supports": false},
+  "process": {
+    "printer": "QIDI Q2",
+    "bed_mm": [
+      280,
+      280
+    ],
+    "nozzle_mm": 0.4,
+    "material": "PETG",
+    "supports": false
+  },
   "winding_material": "LiYY 10 x 0.14 mm2, unshielded",
   "procurement_manufacturer_article": null,
   "procurement_note": "No selected article in repository. LAPP 0028210 is nominal 5.2 mm, not 6.1 mm. Use user-target 6.1 mm until supplier/lot is identified; no manufacturer tolerance invented.",
@@ -28,8 +37,18 @@
   "lid_bond_gap_mm": 0.2,
   "lid_keeper_tangent_width_mm": 1.2,
   "lid_keeper_bottom_z_mm": 12.65,
-  "lid_keeper_angles_deg": [0, 90, 180, 270],
-  "mount_angles_deg": [65, 115, 245, 295],
+  "lid_keeper_angles_deg": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "mount_angles_deg": [
+    65,
+    115,
+    245,
+    295
+  ],
   "mount_radius_mm": 104.5,
   "mount_hole_mm": 3.6,
   "mount_ear_inner_radius_mm": 100.0,
@@ -37,25 +56,171 @@
   "mount_ear_tangent_width_mm": 8.0,
   "mount_boss_top_z_mm": 5.4,
   "mount_head_access_d_mm": 6.4,
-  "mount_fastener_note": "Insulating countersunk M3 head <=6.4 mm, flush below Z5.4; qualify exact fastener. Captured head installed before cable/lid; underside nut service.",
-  "exit_angle_deg": 110.0,
-  "cable_end_tangent_mm": 7.0,
-  "service_inner_radius_mm": 80.0,
-  "service_outer_radius_mm": 101.0,
-  "service_tangent_width_mm": 20.0,
-  "service_wall_mm": 1.2,
-  "service_floor_mm": 2.0,
-  "service_open_neck_width_mm": 6.0,
-  "service_link_count": 7,
-  "winding_counts": {"W1": 6, "W_RX": 1, "W_VR": 3},
-  "core_assignment": {"W1": [1,2,3,4,5,6], "W_RX": [7], "W_VR": [8,9,10]},
+  "mount_fastener_note": "Four A2 M3x12 DIN7991 socket countersunk screws (head6.0, depth1.7, hex2.0) with standard A2 M3 DIN934 nuts (AF5.5, thickness2.4). Existing D3.6 shafts/D6.4 head seats; install flush before cable/lid. Four fork-to-body joints use A2 M3x10 DIN912 socket cap screws and the same full nuts. No fastener crosses the shield gap.",
+  "winding_counts": {
+    "W1": 6,
+    "W_RX": 1,
+    "W_VR": 3
+  },
+  "core_assignment": {
+    "W1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "W_RX": [
+      7
+    ],
+    "W_VR": [
+      8,
+      9,
+      10
+    ]
+  },
   "core_colour_assignment": null,
   "lead_preview_diameter_mm": 0.6,
   "foil_preview_thickness_mm": 0.05,
   "shield_gap_mm": 6.0,
   "shield_gap_angle_deg": 90.0,
   "outline_steps": 360,
-  "joint_angles_deg": [45,135,225,315],
+  "joint_angles_deg": [
+    45,
+    135,
+    225,
+    315
+  ],
   "quarter_splice_note": "Optional paired bonded internal lap strips; full ring preferred; no metal annulus.",
-  "splice_thickness_mm": 1.2
+  "splice_thickness_mm": 1.2,
+  "entry_architecture": "Both intact cable jackets enter upper main enclosure; all stripping and seven links inside; no external service box",
+  "entry_bend_centre_radius_mm": 30.0,
+  "entry_nominal_centre_z_mm": 10.7,
+  "entry_strip_y_mm": 70.0,
+  "entry_port_floor_z_mm": 5.4,
+  "entry_port_width_mm": 7.2,
+  "entry_slot_world_z_mm": [
+    7.0,
+    15.3
+  ],
+  "entry_slot_world_x_max_mm": 11.0,
+  "entry_slot_y_min_mm": 80.5,
+  "splice_PCB_reserve_mm": {
+    "origin": [
+      -12.4,
+      61.7,
+      -1.5
+    ],
+    "size": [
+      1.6,
+      11,
+      14
+    ],
+    "maximum_wire_protrusion_mm": 1.2,
+    "status": "Reserved envelope only; dedicated splice PCB layout and core colours TBD"
+  },
+  "splice_cassette_base_mm": {
+    "origin": [
+      -14,
+      60.5,
+      -2.7
+    ],
+    "size": [
+      1.6,
+      20.9,
+      18.4
+    ]
+  },
+  "splice_partition_mm": {
+    "origin": [
+      -12.4,
+      60.5,
+      14.5
+    ],
+    "size": [
+      19.9,
+      16.2,
+      1.2
+    ]
+  },
+  "cassette_cover_fastener_y_mm": 76.2,
+  "cassette_clamp_fastener_z_mm": 5.8,
+  "cassette_fastener_clearance_mm": 3.4,
+  "cassette_fastener_note": "Cover bolts: ordinary A2 M3x6 DIN7991 in local0.6mm-deep full-nut seats; saddle: A2 M3x8 DIN7991. All use A2 M3 DIN934 full nuts, AF5.5/thickness2.4. Cover axes Y/Z78.5/-0.5 and63/19.4; reversed saddle head X-9.6 and nut bearing X-14. No insulating hardware or thin nuts.",
+  "saddle_bottom_z_mm": 3.0,
+  "saddle_y_mm": [
+    77.0,
+    81.4
+  ],
+  "saddle_tie_slot_x_mm": [
+    -11.6,
+    7.2
+  ],
+  "saddle_tie_slot_y_mm": [
+    78.0,
+    80.7
+  ],
+  "saddle_tie_slot_width_mm": 1.2,
+  "strain_relief_note": "Nonconductive strap through two vertical slots holds both jackets in twin V saddles; strap <=2.5mm wide, <=1mm thick. Qualify separate axial pull on each cable without PVC crushing.",
+  "entry_end_x_mm": [
+    1.5,
+    -5.5
+  ],
+  "cassette_cover_fasteners_mm": [
+    [
+      78.5,
+      -0.5
+    ],
+    [
+      63,
+      19.4
+    ]
+  ],
+  "saddle_fastener": {
+    "screw_type": "A2 stainless M3x8 DIN7991 socket countersunk, 2.0mm hex",
+    "screw_length_mm": 8.0,
+    "screw_head_diameter_mm": 6.0,
+    "screw_head_envelope_depth_mm": 1.7,
+    "screw_head_max_x_mm": -9.6,
+    "nut_type": "A2 stainless M3 DIN934 full hex nut",
+    "nut_nominal_thickness_mm": 2.4,
+    "nut_maximum_fit_thickness_mm": 3.0,
+    "nut_across_flats_mm": 5.5,
+    "nut_bearing_x_mm": -14.0,
+    "nut_pocket_across_flats_mm": 5.8,
+    "driver_shaft_diameter_mm": 2.4,
+    "driver_working_length_mm": 18.0,
+    "driver_across_flats_mm": 2.0,
+    "driver_long_leg_mm": 60.0,
+    "driver_turning_sweep_deg": 60.0,
+    "minimum_J4_service_clearance_mm": 1.0,
+    "screw_source": "https://www.woodstockindustrial.com/specs/din-7991",
+    "nut_source": "https://www.woodstockindustrial.com/specs/din-934"
+  },
+  "antenna_hardware": {
+    "material": "A2 stainless steel",
+    "nut_standard": "M3 DIN934 full hex, AF5.5, nominal/max standard thickness2.4mm",
+    "nut_collision_envelope_thickness_mm": 2.5,
+    "entry_cover_and_saddle": {
+      "cover_quantity": 2,
+      "cover_screw": "M3x6 DIN7991",
+      "saddle_quantity": 1,
+      "saddle_screw": "M3x8 DIN7991",
+      "nut": "M3 DIN934"
+    },
+    "frame_to_forks": {
+      "quantity": 4,
+      "screw": "M3x12 DIN7991",
+      "nut": "M3 DIN934"
+    },
+    "forks_to_body": {
+      "quantity": 4,
+      "screw": "M3x10 DIN912",
+      "nut": "M3 DIN934"
+    },
+    "countersunk_screw_source": "https://www.woodstockindustrial.com/specs/din-7991",
+    "nut_source": "https://www.woodstockindustrial.com/specs/din-934",
+    "cap_screw_source": "https://www.woodstockindustrial.com/specs/din-912"
+  }
 }

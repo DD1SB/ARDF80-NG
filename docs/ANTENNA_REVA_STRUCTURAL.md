@@ -6,7 +6,7 @@
 
 ## Section properties and limits
 
-**CONFIRMED BY CAD / CALCULATION:** the table uses the normal radial section away from mounting bosses, service bay, notch and four keeper ribs. Coordinates are radial **r**, height **z**, and local tangent as beam direction. `I_r = ∫(z−zc)²dA` governs out-of-plane bending; `I_z = ∫(r−rc)²dA` governs bending in the loop plane. Signed polygon integration removes voids and applies each section's centroid/parallel-axis terms. No cable, foil or adhesive stiffness is credited.
+**CONFIRMED BY CAD / CALCULATION:** the table uses the normal radial section away from mounting bosses, upper entry mouths, notch and four keeper ribs. Coordinates are radial **r**, height **z**, and local tangent as beam direction. `I_r = ∫(z−zc)²dA` governs out-of-plane bending; `I_z = ∫(r−rc)²dA` governs bending in the loop plane. Signed polygon integration removes voids and applies each section's centroid/parallel-axis terms. No cable, foil or adhesive stiffness is credited.
 
 | Section | Radial × Z envelope, mm | Plastic area, mm² | I_r, mm⁴ | I_z, mm⁴ | Out-of-plane ratio to 71517 | In-plane ratio to 71517 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -34,7 +34,7 @@ The original C-section's upper flange projects above empty air, and its side-fac
 
 The selected carrier starts on a flat annular bed-contact face. Two 0.8 × 0.8 lower 45° facets reach its vertical inner/outer walls. A 1.6-minimum floor rises into the **6.8-wide,3.4-deep 45° V cradle**. The void grows upward; there is no printed roof. Cable insertion is entirely from above after printing. The carrier continues to Z18 in assembly coordinates; it is 15 high above the unchanged Z3 fork datum.
 
-The separate 2 mm lid has 0.8 top-edge chamfers, leaving 1.2 edges. **Print it inverted, smooth foil face down.** Its expanding bevels are 45°; its 1.2 × 2 locating lips, service-cap lip and 1.2-wide keepers grow upward from supported plate. The lid never prints spanning the carrier cavity. Flip it for installation after the cable and series-link checks. The full model contains no circular bore, keyhole roof or circumferential bridge for the jacket.
+The separate 2 mm lid has 0.8 top-edge chamfers, leaving 1.2 edges. **Print it inverted, smooth foil face down.** Its expanding bevels are 45°; its 1.2 × 2 locating lips, 1.2-wide keepers grow upward from supported plate. The lid never prints spanning the carrier cavity. Flip it for installation after the cable and series-link checks. The full model contains no circular bore, keyhole roof or circumferential bridge for the jacket.
 
 Nominal outside width 10, OD228 and cable centrelineØ219.6 constrain the **outer wall to 0.8 mm**. The inner wall is 2.4, floor 1.6 and lid 2.0; two bonded 1.2 lips complete the section. Thus 0.8 is a justified two-extrusion outer wall, not a fragile snap feature. Slicer paths must confirm that wall continuity. Increasing the outer wall at the same channel width would force a radial/OD change.
 
@@ -46,21 +46,19 @@ The 0.2 radial lip space is an adhesive clearance, not a guaranteed printer fit.
 
 **DESIGN ASSUMPTION:** jacket nominal 6.1, maximum fit 6.5. This is not a manufacturer's tolerance. In the V, cable centre height is `Z4.6 + OD/√2`; the largest assumed cable crown is Z12.446. Keeper underside Z12.65 leaves 0.204, and nominal cable crown Z11.963 leaves 0.687. Lips at Z16–18 are above the jacket. The actual supplier/article is pending; LAPP's 10×0.14 article 0028210 is 5.2 nominal. [Procurement and practical construction](ANTENNA_REVA.md).
 
-The four fork axes **R104.5/65°/115°/245°/295°**,3.6 holes and Z3 mating plane are unchanged. Inward bosses to Z5.4 have open countersinks and tool access, joining the deep inner wall with 45° gussets. Insulating M3 heads≤6.4 must sit flush below Z5.4, installed before cable/lid. The underside remains serviceable; the lid's clearance cuts avoid its lips clashing with the bosses. Exact screws/nuts and preload remain TBD. The frozen native fork/body geometry is byte-identical, and whole-solid intersection checks are empty.
+The four fork axes **R104.5/65°/115°/245°/295°**,3.6 holes and Z3 mating plane are unchanged. Inward bosses to Z5.4 have open countersinks and tool access, joining the deep inner wall with 45° gussets. Standard A2 M3×12 DIN7991 headsØ6.0 sit flush at Z5.4, installed/captured before cable/lid, with ordinary M3 DIN934 full nuts (AF5.5/thickness2.4). LocalØ9.4 underside fork spotfaces clear nuts and a≤9 OD5.5 AF nutdriver/socket; arms, axes and mating faces stay fixed. Fork/body joints use M3×10 DIN912 and the same full nuts captured in1.0-deep inner-wall pockets with45° roofs and1.5 wall remaining. Exact preload/printed fit remain prototype checks. Whole-solid hardware, assembly and service checks are empty.
 
-At 110°, both jacket ends stop near the circular cable path, tangent±7. Strip/fan out cores through an open 6 mm neck into the inward service bay. Its clear area 18.6 × 17.6 reserves an organized seven-link termination; final board/termination is not designed here. The carrier floor is 2 there, with 1.2 walls/connecting rails and open upward tie slots. The local lid cap closes the bay after inspection. Carrier cutouts, bolt bores and bay openings interrupt the ideal normal section: **the 3173.73 value does not apply at every location**. Inspect local flex/stress, especially the bay neck and bonds near the 115° attachment, on hardware.
-
-The preferred full ring avoids joints. Optional quarter cuts retain 45/135/225/315 planes for both parts. Curved 1.2-thick × 6-high × 11° inner-wall laps match R104; bond and fixture them rather than using a metal annulus. Joint reinforcement, adhesive and assembly accuracy need qualification; quarters are not required for Q2 bed fit.
+The110° external splice box is removed. Two open upper mouths route intact LiYY through R30 bends into the main enclosure; jackets are stripped there and all seven links use the internal14×11 PCB reserve. An insulating partition separates the splice bay from J9/E feed; a separately printed saddle/strap provides strain relief. See [direct-entry/service review](validation/antenna-enclosure-entry/README.md). Major circular pathØ219.6 is unchanged; a straight internal closure gives an area proxy2.67% below a full circle, to verify during normalRF alignment. Local entry/bolt cutouts interrupt the normal section: **3173.73 does not apply at every location**. Inspect local flex/bond load transfer at both mouths on the first print.
 
 ## Shield and RF boundary
 
-Bond and test the insulating lid before copper installation. The accessible foil substrate runs top/outside/underside over flat/faceted plastic; the inner face remains open. Its developed normal path is approximately 34.46 mm, not a production foil cut width. Preserve one **6 mm gap at 90° across every foil face**, sole J4.7 return, distinct 110° lead exit, and no hardware/TP4 bond. **NEVER BRIDGE SHIELD GAP.** Provide qualified dielectric backing over the small shield-lead notch; exact foil, adhesive/backing and termination remain TBD.
+Bond and test the insulating lid before copper installation. The accessible foil substrate runs top/outside/underside over flat/faceted plastic; the inner face remains open. Its developed normal path is approximately 34.46 mm, not a production foil cut width. Preserve one **6 mm gap at 90° across every foil face**, sole J4.7 return, left upper-entry shield return, and no hardware/TP4 bond. **NEVER BRIDGE SHIELD GAP.** Provide qualified dielectric backing over the small shield-lead notch; exact foil, adhesive/backing and termination remain TBD.
 
 All 10 cable cores occupy the same nominal 219.6 jacket path, using 6/1/3 groups and seven B→A series links. Core lay, PVC/inter-core capacitance, foil spacing and service links can change RF behaviour. W1 L/Q, coupling/loading, CT1 coverage, sensitivity and RV4/V/R rear minimum remain **normal first-hardware verification**, with the existing receiver values unchanged.
 
 ## Evidence and remaining checks
 
-- [CAD audit](validation/antenna-fdm/validation.json): closed single-shell binary STLs, actual bounding boxes, every above-bed facet≤45° from vertical, no real roofs/bridges, separate print/debug geometry and empty carrier/lid/cable/lead/fork/body intersections. It also checks unchanged hardware/reference files and native connector-port anchors.
+- [CAD audit](validation/antenna-fdm/validation.json): closed single-shell binary STLs, actual bounding boxes, every above-bed facet≤45° from vertical, no real roofs/bridges, separate print/debug geometry and empty carrier/lid/cable/lead/fork/body intersections. It also checks unchanged hardware/reference files and native J4 pin anchors.
 - [Support-facet record](validation/antenna-structural/support-footprint.json): references current whole-mesh checks; the earlier 71517 wall-footprint proof is superseded.
 - [Actual exported-STL layer sections](validation/antenna-fdm/README.md): first, lower, cradle, half, upper/service and lid sections. These are CAD sections, **not slicer screenshots/G-code**.
 - [Build images](validation/antenna-build-view/README.md): complete hoop, transparent single cable, logical groups, normal cross-section, lead exit, shield and both print orientations.
@@ -72,9 +70,10 @@ All 10 cable cores occupy the same nominal 219.6 jacket path, using 6/1/3 groups
 ```sh
 python3 scripts/antenna_fdm.py
 python3 scripts/verify-antenna-build-view.py --jobs 2
+python3 scripts/verify-antenna-entry.py --jobs 2
 python3 scripts/review-antenna-structure.py --verify-exports
 python3 scripts/draw-antenna-fdm.py
 python3 scripts/render-antenna-build-view.py --jobs 2
 ```
 
-Physical exports reside under ignored `build/antenna-reva-print/`: `frame.stl`, `insulating-cover.stl`, four `frame-quadrant-*.stl`, four `cover-quadrant-*.stl`, and `splice.stl`. No STEP tooling is available for a new hoop STEP. The native SCAD/STLs are the mechanical outputs; electrical/PCB/fabrication and immutable reference files remain unchanged.
+Physical exports reside under ignored `build/antenna-reva-print/`: `frame.stl`, `insulating-cover.stl`, four `frame-quadrant-*.stl`, four `cover-quadrant-*.stl`, and `splice.stl`; internal `splice-cassette.stl`/`entry-saddle.stl` and updated enclosure/cover exports. No STEP tooling is available for a new hoop STEP. The native SCAD/STLs are the mechanical outputs; electrical/PCB/fabrication and immutable reference files remain unchanged.

@@ -34,26 +34,46 @@ module build_ring_labels(){if(show_winding_labels)color([.08,.12,.16]){
  build_label([-90,-144,22],"7 series links; core colours not yet assigned",2.6);
  build_label([-80,123,22],"90 deg: 6 mm gap — DO NOT BRIDGE",2.5);
  build_line([0,114,20],[-4,120,22]);
- build_label([-125,78,22],"110 deg: OPEN splice bay",2.8);
+ build_label([-90,76,26],"BOTH jackets -> upper MAIN enclosure",2.5);
 }}
 module build_directions(){if(show_windings&&show_winding_direction)color([.65,.36,.07]){
  translate([fdm_cable_r*cos(310),fdm_cable_r*sin(310),fdm_cable_z+4])rotate(220)
  linear_extrude(height=.4)polygon([[0,0],[-5,-1.5],[-5,1.5]]);
 }}
 module build_exit_view(){
- intersection(){union(){build_frame();build_cover();build_foil();}translate([-58,65,-2])cube([47,50,28]);}
- intersection(){build_wires();translate([-60,86,2])cube([35,33,20]);}
- build_leads();
- if(show_build_body)%intersection(){roll_body(){enclosure();lid();}translate([-24,65,-16])cube([45,22,48]);}
+ intersection(){union(){build_frame();build_cover();build_foil();build_wires();}
+  translate([-58,60,-4])cube([116,55,30]);}
+ build_leads();if(show_build_shield_lead)shield_return();
+ if(show_build_body)color([.58,.65,.73,.16])render()intersection(){
+  roll_body()enclosure();translate([-22,59,-5])cube([44,27,37]);}
+ entry_parts();splice_PCB_reserve();
  if(show_winding_labels){
-  names=["W1 dot -> J4.1","W1 finish -> J4.2","W_RX -> J4.3","W_RX -> J4.4","W_VR dot -> J4.5","W_VR finish -> J4.6","SHIELD -> J4.7 ONLY"];
-  for(i=[0:6])if(build_group_selected(i))let(p=winding_lead_paths[i][len(winding_lead_paths[i])-1],q=[-7,121-3*i,26])color(winding_lead_colors[i]){build_line(p,q,.15);build_label(q,names[i],1.3);}
-  for(i=[0,len(fdm_cable_path)-1])let(p=fdm_cable_path[i],q=[p[0],p[1]+4,26])color([.6,.32,.05]){
-   translate(p)sphere(d=1.2);build_line(p,q,.2);build_label(q,i==0?"A":"B",2.5);
+  color([.08,.12,.16]){
+   build_label([-27,118,26],"Paired R30 bends; NO external joints / splice box",1.7);
+   build_label([-27,113,26],"14 x11 splice PCB + 7 links INSIDE enclosure",1.7);
   }
-  color([.08,.12,.16])build_label([-52,80,24],"7 links in service bay",1.3);
+  for(i=[0,len(fdm_cable_path)-1])let(p=fdm_cable_path[i],q=[i==0?19:-25,65,25])color([.6,.32,.05]){
+   translate(p)sphere(d=1.2);build_line(p,q,.2);build_label(q,i==0?"A: strip INSIDE":"B: strip INSIDE",1.5);
+  }
  }
 }
+module build_internal_view(){
+ intersection(){build_wires();translate([-16,60,-4])cube([32,25,33]);}
+ // Cut away the near case wall and lower receiver PCB for service inspection.
+ // Physical exports retain both; only this preview omits the obscuring faces.
+ color([.58,.65,.73,.25])render()intersection(){roll_body()enclosure();translate([-22,59,-5])cube([8,27,37]);}
+ color([.3,.3,.32,.35])render()intersection(){roll_body()board();translate([-18,59,16])cube([36,26,16]);}
+ roll_body()for(e=component_envelopes)if(e[0]=="J4"||e[0]=="J9")
+  color([.3,.3,.32,.7])translate(e[1])cube(e[2]);
+ entry_parts();splice_PCB_reserve();build_leads();shield_return();
+}
+module build_service_view(){
+ frame();covers();build_wires();entry_parts();splice_PCB_reserve();
+ translate([30,0,0])roll_body()electronics_assembly();
+ translate([-25,0,0])roll_body()lid();
+ // Four forks intentionally removed; cable bends/cartridge remain stationary.
+}
+
 module build_section_slice(){intersection(){translate([-100,0])projection(cut=true)rotate([-90,0,0])rotate(-15)children();translate([0,0])square([16,24]);}}
 module build_section_view(){
  if(show_build_frame)color([.64,.69,.74])linear_extrude(height=.1)build_section_slice()build_physical_frame();
@@ -71,6 +91,6 @@ module build_section_view(){
 }
 module antenna_build_view(){
  assert($preview,"BUILD GUIDE IS PREVIEW ONLY. Export physical frame/antenna_cover views instead.");
- if(show_section_view)build_section_view();else if(build_detail=="exit")build_exit_view();
+ if(show_section_view)build_section_view();else if(build_detail=="exit")build_exit_view();else if(build_detail=="internal")build_internal_view();else if(build_detail=="service")build_service_view();
  else{build_frame();build_cover();build_foil();build_wires();build_leads();build_ring_labels();build_directions();}
 }

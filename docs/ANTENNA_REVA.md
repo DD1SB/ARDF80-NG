@@ -1,6 +1,6 @@
 # ARDF80-NG Rev-A antenna construction and alignment
 
-**Selected mechanical baseline: LiYY 10 × 0.14 mm², unshielded, one physical cable pass.** The current narrow/deep frame replaces the individual-CuL carrier/lid at `71517a72a4cea4d1f3978da6430422990267a1db`. That implementation remains in Git history as a fallback. The 19.1 × 3.2 mm plate was a **rejected intermediate geometry**, not an accepted physical design. The 19.1 × 8.4 mm CuL assembly is historical, not the active production model.
+**Selected mechanical baseline: LiYY 10 × 0.14 mm², unshielded, one physical cable pass, both intact ends entering the upper main enclosure.** The current narrow/deep frame replaces the individual-CuL carrier/lid at `71517a72a4cea4d1f3978da6430422990267a1db`. That implementation remains in Git history as a fallback. The 19.1 × 3.2 mm plate was a **rejected intermediate geometry**, not an accepted physical design. The 19.1 × 8.4 mm CuL assembly is historical, not the active production model.
 
 Build the cable loop **and the E antenna**. The six-turn W1, one-turn W_RX and three-turn W_VR alone cannot provide front/rear discrimination. The receiver electrical design, PCB, component values and J4/J9 interfaces are unchanged. Normal first-prototype RF alignment and verification remain required; cable selection is settled and does not introduce a separate laboratory selection milestone.
 
@@ -46,7 +46,7 @@ Manufacturer verification matters: LAPP's current table lists **0028210, 10 × 0
 
 **TO BE FINALIZED BEFORE PRODUCTION BUILD:** supplier/article, OD tolerance and actual core-colour map. **TO BE VERIFIED ON REV-A HARDWARE:** measure the supplied jacket at several positions and fit it in a printed channel coupon before bonding the full ring. A 5.2 mm cable also fits the modeled cradle, but its crown sits lower and the keeper clearance increases. Confirm retention rather than assuming 6.1 mm describes that cable. Preserve the nominal radial centreline when seating it.
 
-The circular bend radius is 109.8 mm. For context, LAPP's family limits are 4D for fixed installation and 10D for occasional flexing, both below this radius even at the 6.5 mm assumed envelope. These are supplier-specific reference values; verify the purchased cable's requirements. At the service region, terminate the jacket near the circular path and fan out the insulated cores. Do not force two whole jackets through the enclosure port or make a tight jacket U-turn.
+The circular bend radius is 109.8 mm. The upper entry uses paired **30 mm centreline bends** with a smooth height change, not a jacket U-turn. The minimum calculated 3D inside-jacket bend radius is **26.65 mm at the assumed Ø6.5 maximum**, above a conservative 4D =26 mm fixed-installation reference. LAPP's family also specifies 10D for occasional flexing: these short bends are **fixed installation**, not a repeatedly flexed harness. Service moves the enclosure around stationary cables. Verify the purchased cable's requirements and actual bends on the first build.
 
 ## Frame, cable placement and print orientation
 
@@ -54,7 +54,7 @@ The circular bend radius is 109.8 mm. For context, LAPP's family limits are 4D f
 
 | Feature | Current geometry |
 | --- | --- |
-| Cable jacket centreline | R109.8 / **Ø219.6 mm**, no nominal radial deviation |
+| Major circular cable path | R109.8 / **Ø219.6 mm**; upper local inward entry described below |
 | Cable channel | **6.8 mm wide**, 45° V floor **3.4 mm deep**, vertical open side walls above it |
 | Cradle apex | Assembly Z4.6, 1.6 above carrier bed datum |
 | Nominal Ø6.1 cable centre / crown | Assembly Z8.913 / Z11.963 |
@@ -75,7 +75,7 @@ The carrier has no channel roof. Lay the cable into the open V after printing. T
 
 Print the **carrier base down** and the **lid smooth foil face down**, with lips and keepers upward. Both supplied STL orientations put the bed face at Z0. Above-bed expanding surfaces are vertical or at most 45° from vertical; no enclosed tunnel or long roof requires support. **Support requirement: NONE by design.** Slicer toolpath validation remains pending because no compatible slicer is installed. [Structural calculation and limitations](ANTENNA_REVA_STRUCTURAL.md).
 
-Both complete exports have true XY bounds **X −114..114, Y −114..114 mm**, including service box and mounting features. On the 280 × 280 QIDI Q2 bed this leaves **26 mm per side**, before brim/skirt. Prefer the full one-piece carrier and full one-piece lid. Quarter exports cut at 45°/135°/225°/315°; assemble in segment order 0→1→2→3, fixture the hoop round, bond the joints and qualify optional curved inner-wall lap strips. They are a historical-size/repair fallback, not necessary for this bed.
+Both complete exports have true XY bounds **X −114..114, Y −114..114 mm**, including mounting features and upper entry mouths. On the 280 × 280 QIDI Q2 bed this leaves **26 mm per side**, before brim/skirt. Prefer the full one-piece carrier and full one-piece lid. Quarter exports cut at 45°/135°/225°/315°; assemble in segment order 0→1→2→3, fixture the hoop round, bond the joints and qualify optional curved inner-wall lap strips. They are a historical-size/repair fallback, not necessary for this bed.
 
 | Local print output | Native SCAD selection |
 | --- | --- |
@@ -83,6 +83,10 @@ Both complete exports have true XY bounds **X −114..114, Y −114..114 mm**, i
 | `build/antenna-reva-print/insulating-cover.stl` | `view="antenna_cover"` |
 | `build/antenna-reva-print/frame-quadrant-0..3.stl` | `view="frame_quadrant"`, `segment=0..3` |
 | `build/antenna-reva-print/cover-quadrant-0..3.stl` | `view="antenna_cover_quadrant"`, `segment=0..3` |
+| `build/antenna-reva-print/splice-cassette.stl` | `view="splice_cassette"`; insulating internal cartridge |
+| `build/antenna-reva-print/entry-saddle.stl` | `view="entry_saddle"`; removable twin jacket saddle |
+| `build/antenna-reva-print/main-enclosure.stl` | `view="enclosure"`; rear face at Z0 |
+| `build/antenna-reva-print/main-service-cover.stl` | `view="lid"`; outer face at Z0 |
 | `build/antenna-reva-print/splice.stl` | `view="splice"`; curved 1.2-thick × 6-high × 11° inner-wall lap |
 
 These generated local STLs are outside the electrical fabrication package. Native SCAD remains the editable source. STEP export tooling is unavailable here; no new antenna STEP is supplied. Existing PCB STEP/fabrication outputs remain unchanged.
@@ -117,7 +121,7 @@ W_VR: J4.5• -> A8 --CW--> B8 -> A9 --CW--> B9 -> A10 --CW--> B10 -> J4.6
 Links: B1-A2, B2-A3, B3-A4, B4-A5, B5-A6; B8-A9, B9-A10.
 ```
 
-Use a recorded colour-to-logical-core table at **both** cable ends. No final colour assignment is chosen here. Identify every core with a meter before making links. Keep the three winding groups isolated. A documented insulated solder-junction board or equivalent organized termination can occupy the service bay; its circuit, materials and fastening are **TO BE FINALIZED BEFORE PRODUCTION BUILD**, without modifying the receiver PCB. Do not hide seven undocumented flying joints in adhesive.
+Use a recorded colour-to-logical-core table at **both** cable ends. No final colour assignment is chosen here. Identify every core with a meter before making links. Keep the three winding groups isolated. A dedicated insulated splice PCB occupies the reserved space **inside the main enclosure**; its circuit, materials and fastening are **TO BE FINALIZED BEFORE PRODUCTION BUILD**, without modifying the receiver PCB. Do not hide seven undocumented flying joints in adhesive.
 
 ![Transparent cable placement](validation/antenna-build-view/B-all-windings.png)
 
@@ -127,7 +131,7 @@ Use a recorded colour-to-logical-core table at **both** cable ends. No final col
 
 Six series cores form six electrical turns around approximately the same loop area. A 1 is W1• to J4.1; B6 is the finish to J4.2. W1 connects across the existing **C11=56 pF, CT1=5.5–65 pF and R12=18 kΩ**. Its normal magnetic response is approximately a bidirectional figure eight.
 
-**DESIGN ASSUMPTION:** M2 used W1 L≈20–25 µH, nominal 22.5 µH, unloaded Q=150 and nominal stray C≈5 pF. These are historical receiver calculations, **not measurements of this multicore loop**. Cable core lay, PVC/inter-core capacitance, series links, shield and lead placement can alter actual L, Q, self-resonance and tuning. The nominal cable centreline is unchanged at 219.6; individual conductor radii vary inside the jacket and are not assigned exact diameters. Verify performance during normal first-hardware bring-up; no CT1/QSD values are changed here.
+**DESIGN ASSUMPTION:** M2 used W1 L≈20–25 µH, nominal 22.5 µH, unloaded Q=150 and nominal stray C≈5 pF. These are historical receiver calculations, **not measurements of this multicore loop**. Cable core lay, PVC/inter-core capacitance, series links, shield and lead placement can alter actual L, Q, self-resonance and tuning. The major circular path remains Ø219.6; the local upper closure is quantified below; individual conductor radii vary inside the jacket and are not assigned exact diameters. Verify performance during normal first-hardware bring-up; no CT1/QSD values are changed here.
 
 ### W_RX — receiver coupling winding
 
@@ -165,33 +169,57 @@ This is a pin assignment, not a mating-plug viewing convention.
 
 J4.2 and J4.7 share a PCB net, but the **only defined physical shield bond is J4.7**. Do not add a shield-to-W1 splice or second physical ground attachment. Keep RX floating. Insulate solder joints and use the actual header's pin1 indicator when making the harness.
 
-## Lead exit, splice region and attachment hardware
+## Direct upper-enclosure entry and internal splices
 
-**CONFIRMED BY CAD:** the service region is at **110°**. The circular jacket ends arrive at tangent offsets approximately **−7/+7 mm**, separated by 14 mm. Preserve the marked A/B ends. Strip/fan out cores into the inward open bay; the remaining jacket stays on the circular V cradle. The bay has an **18.6 radial × 17.6 tangential mm** clear interior, a 2 mm floor and 1.2 walls, with open 6 mm necks. It reserves space for the eventual series-link termination. Raised rails and through tie slots permit nonmetallic restraint; exact ties, sleeving, strip lengths, link-board layout and strain-relief process remain TBD.
+**CONFIRMED BY CAD:** the previous **110° external service/splice box and Ø5.6 individual-lead cover port have been removed**. The side box had no independently documented function. Both **intact PVC jackets** now enter together at the existing upper ring/enclosure interface, below the E-antenna mounting/feed region. No cable-core joints or stripped jacket ends are outside the enclosure. The main body roll, control positions, fork arms and their mating axes remain unchanged.
 
-The cable is not threaded through a tunnel. The lid is fitted only after routing and electrical checks. The six grouped winding outputs plus the shield lead use the **unchanged Ø5.6 enclosure service port near J4**; both intact LiYY jackets do not enter it. Preview routes preserve native J4 anchors and the port fan-out, then pass around the bay's body-side corner into its open neck. The shield lead rises through the lid's open inner-edge notch at 110°. Provide qualified dielectric backing/sleeving where foil crosses that notch; do not let it touch an exposed core or an extra ground.
+The major circular path stays at **R109.8, Ø219.6**, traversed clockwise A→B viewed from +Z. Near its upper end, departures at **66.750° /116.415°** become two tangent R30 inward bends with a smooth rise from Z8.913 to Z10.7. Open 7.2 mm carrier mouths are cut upward from Z5.4; the lid lips clear them. Lay the cable in from above and close the separately printed lid afterward. No threading through a tunnel is required.
 
-![Open cable-end / splice region](validation/antenna-build-view/G-lead-exit.png)
+At the enclosure upper face **Y84**, the nominal cable centres are **X+3.466 /−8.243, Z10.7**. The upper-wall opening extends to the component-side service lid: **world Z7..15.3, X−17.5..11, Y80.5 onward**. This open edge allows lateral removal once the front lid is off. The lid closes the component side of the entry; it does not form a printed cable tunnel. Smooth/deburr the contact edges and verify jacket clearance without forcing the cables.
 
-Four attachment axes remain **R104.5 at 65°/115°/245°/295°**, Ø3.6 holes, with unchanged **Z3 fork mating faces**. Integrated mounting bosses rise to Z5.4 and join the inner wall by 45° gussets. The access cuts stay open above the bolt heads. Use insulating countersunk M3 heads **≤6.4 mm**, seated flush at/below Z5.4, before installing cable/lid; service the nuts from underneath. Exact fastener article/length/retention is **TO BE FINALIZED BEFORE PRODUCTION BUILD**. Protruding heads can foul the cable. Fasteners must not connect shield or make a conductive closed loop. The lid lips clear the tool/access locations without changing the frozen fork axes.
+**Both jacket stripping stations are inside**, at **A: X+1.5 / B: X−5.5, Y70, Z10.7**; about **14.24 /14.40 mm of the A/B intact jackets** lies beyond the Y84 face. Preserve A on the right branch, B on the left. Install the **removable twin V saddle**, whose curved profiles follow the actual bend normals. A common **nonconductive strap** through two **1.2 ×2.7 mm vertical slots** holds both jackets; permitted strap width≤2.5 mm/thickness≤1 mm. Grip only intact jacket. The exact strap and PVC compression/pull qualification are **TO BE FINALIZED BEFORE PRODUCTION BUILD / TO BE VERIFIED ON REV-A HARDWARE**. The saddle hardware is selected below. Independently pull-test **each** end; a loose retainer is not strain relief.
 
-### CAD path lengths
+The insulating cartridge reserves a **14 Z ×11 Y ×1.6 X mm dedicated splice PCB**, at **X−12.4..−10.8, Y61.7..72.7, Z−1.5..12.5**. Allow≤1.2 mm wire/solder projection toward +X. The board outline is a packaging reservation, not a fabricated PCB layout. Its solder side faces +X and is fully accessible after the main body is withdrawn; the cartridge remains with the loop. Core colours, pad layout, seven links, solder insulation and strip lengths remain TBD. Two full-jacket-size Ø6.5 envelopes fit for the stripped-end stubs at Y65.5..70. A **14.5 ×7.2 ×6.9 mm shared fan-out plenum**, X−9.5..5, Y65.5..72.7, Z7.4..14.3, stays above J4's withdrawal space and below the partition. Keep the fan-out dressed within that space rather than over J9.
 
-**CAD-derived estimate, not measured cut length:** the modeled circular jacket arc is **675.88 mm**, versus **689.89 mm** for a complete Ø219.6 circumference. The interrupted arc permits both cable ends to arrive at the service region; the electrical paths close through the local series links. Add strip/termination and assembly allowance separately after a dry fit; **final allowance and cable cut length are TBD**. Do not cut exactly 675.88 and expect service tails.
+The cartridge has a **1.6 mm backplate**, sitting against the service cover, and a **1.2 mm printed insulating partition** that covers the splice area at Z14.5..15.7, Y60.5..76.7, ending at X+7.5 before the receiver PCB. The saddle has a 0.6 mm locating overlap with 0.2 mm clearance; the recessed backplate remains 0.8 mm thick locally. J9's existing component envelope starts at **Z16.7**, leaving **1.0 mm nominal separation**. The E-whip feed/base service space remains above this partition and separate from the core fan-out. The partition is a physical separator, not an assertion of RF shielding. Keep the required E antenna/J9 wiring short and accessible.
 
-[Build data](ANTENNA_REVA_BUILD_DATA.csv) records supported assignments. [Geometry data](validation/antenna-fdm/geometry.json) includes seven preview output-route lengths; their Ø0.6 envelopes and 3 mm historical service reserve are assumptions, not a purchased lead specification or cut list. Core lay, stripped ends and link lengths prevent assigning exact copper lengths from the jacket centreline. Shield return and E-whip feed cut lengths are TBD.
+All antenna mechanical joints use **ordinary A2 stainless M3 screws and M3 DIN934 full hex nuts**, nominal nut thickness **2.4 mm**, AF5.5, pitch0.5. The two cassette/cover bolts use **M3×6**, and the saddle bolt **M3×8 DIN7991 socket countersunk screws**, headØ6.0 ×1.7, 2.0 mm hex drive. [Standard screw dimensions](https://www.woodstockindustrial.com/specs/din-7991) and [full-nut dimensions](https://www.woodstockindustrial.com/specs/din-934) define the fit; no insulating or special thin hardware is required. The cover axes move locally to **(Y78.5,Z−0.5)** and **(Y63,Z19.4)**, along X, with Ø3.4 bores and Ø6.4 countersink mouths in the existing cover thickness. Small backplate lands with0.6 mm-deep nut seats support the full nuts, leaving1.0 mm backplate and full M3×6 thread engagement; they clear the unchanged PCB reserve, native cover posts and partition. The saddle axis is **Y76.2/Z5.8**; its reversed head is flush at **X−9.6** in a45° teardrop countersink. Thickening only the local arm leaves **1.1 mm bearing web** behind the head. Its nut bears at X−14 in the existing AF5.8 through-cover hex recess; the ordinary2.4 mm nut is recessed, and the saddle is also checked with a3.0 mm fit envelope. The saddle head-to-J4 clearance is **1.1 mm**; the retained local front relief gives **1.0 mm minimum complete saddle/hardware clearance** to the conservative J4 service envelope. The open teardrop tool channel extends past the right strap slot, retaining its1.0 mm front-web thickness and at least1.8 mm height above the channel. Both jacket paths, strap-slot positions, E partition and all PCB/J4 positions remain unchanged.
 
-| Grouped output | CAD route, mm | Separate service allowance, mm | Final cut length |
+The shield return follows the **left upper-entry route**, through its small inner-edge lid notch at approximately **105.97°**, to **J4.7 only**. Protect the foil bond/notch with qualified dielectric backing; the shield gap stays at **90°**. If the dedicated splice PCB carries a shield pass-through, keep it electrically separate from all winding terminals until J4.7; do not add a local shield-to-W1 bond.
+
+![Direct upper jacket entry](validation/antenna-build-view/G-lead-exit.png)
+
+![Internal splice reserve and E-input partition](validation/antenna-build-view/L-internal-splice.png)
+
+### Assembly and service access
+
+For complete cover/body removal, **support the body and remove all four fork parts first**. Release the two front-accessible stainless M3 cartridge screws, keeping the cable/saddle/cartridge stationary with the loop; withdraw the front service lid along −X. Unplug J4 and any harness crossing the body/ring interface, then slide the main enclosure/PCB assembly **+X30 mm** out through the open upper entry. The E whip/J9 can remain with the body if both move together; disconnect J9 before separate PCB removal. Reverse this sequence to assemble. Full removal does not require flexing the short R30 jacket bends or disturbing the ring foil. Ordinary battery-hatch service leaves the forks/cartridge in place.
+
+To service the saddle screw, remove the four forks and cover, withdraw the body as above, then park the disconnected short J4 output harness aside. Use an ordinary **2.0 mm AF L-key**, short leg≤18 and long leg≤60, initially pointing the long leg toward−Y and turning it60° toward−Z; re-index as needed. The conservativeØ2.4 tool sweep has **at least0.4 mm nominal clearance**, including the strap reserve. Hold the nut with an ordinary **5.5 mm AF open spanner**, conservatively enclosed by a14 mm diameter/4 mm thick head and60 mm handle; its clearance is at least0.4 mm. Tighten before returning the body and cover. The nut remains with the cassette as the cover slides over its through hex window.
+
+The native collision/service audit checks the max Ø6.5 jackets, original receiver component/PCB envelopes, main enclosure/lid, four forks, cartridge/saddle/PCB reserve, E-feed/J9 service, J4 withdrawal, CT1 access, battery and external connector service. Body/cover removal is checked at 1 mm steps, with the prescribed parts detached. **J4's 7 mm withdrawal reserve is a design assumption**; verify the selected mating connector's actual engagement and hand/tool access. See [assembly evidence and first-build checks](validation/antenna-enclosure-entry/README.md).
+
+Four attachment axes remain **R104.5 at65°/115°/245°/295°**, Ø3.6 holes, with unchanged **Z3 fork mating faces**. Integrated bosses rise to Z5.4 and join the inner wall by45° gussets. Use **four A2 M3×12 DIN7991 screws** with the same standard full nuts: theirØ6.0 heads fit the existingØ6.4 countersink/access cuts and sit flush at Z5.4. Install/capture heads before cable/lid; service nuts from underneath with an ordinary5.5 AF nutdriver/socket (outside envelope≤9 mm). LocalØ9.4 underside fork spotfaces clear the full nuts and axial tool; mating axes and Z3 faces stay fixed. The four fork-to-body joints use **A2 M3×10 DIN912 socket cap screws**, headØ5.5 ×3.0, 2.5 mm hex drive, and standard M3 full nuts through the existingØ3.6 holes. Four local inner-wall nut pockets capture the full nuts1.0 mm deep, leaving1.5 mm wall behind them. Fit nuts before the PCB; retain them with a small removable adhesive dab at an outer edge, leaving threads and bearing faces clear; the external2.5 mm screw drive releases the forks without counterholding inside the completed enclosure. The pockets have45° roofs in the native print axes. [Cap-screw dimensions](https://www.woodstockindustrial.com/specs/din-912) are included in the native hardware envelopes. All eleven metal screw/nut assemblies clear the cable, components and6 mm shield-gap band. Keep the intentional shield gap open across every foil face; no screw, nut or washer may bridge it. The sole shield return remains J4.7. The fork arms and enclosure mating surfaces stay fixed; changes are confined to nut/tool seats and holes.
+
+### CAD path lengths and local loop-area change
+
+**CAD-derived estimate, not measured cut length:** the jacket path between the **inside stripping stations** is **719.83 mm**, including the Ø219.6 major arc, two inward R30 bends and interior jacket tails. A full Ø219.6 circle is 689.89 mm. Add the still-unfrozen stripped-core termination length and service allowance separately; **final cut/strip lengths are TBD**. Do not cut exactly 719.83 mm.
+
+The circular part spans **310.336°**; its nominal diameter remains Ø219.6. The local upper closure is now inside the enclosure. With a straight internal A/B closure, the **projected loop-area proxy is 36,863 mm²**, **2.67% below** a full Ø219.6 circle, corresponding to an area-equivalent diameter **216.65 mm**. This is a **DESIGN ASSUMPTION proxy**, not a new circular winding diameter or measured inductance. Actual individual core closures on the splice PCB differ. Verify W1 L/Q, CT1 range and mutual coupling during normal first Rev-A bring-up; no receiver circuit values are changed.
+
+[Build data](ANTENNA_REVA_BUILD_DATA.csv) and [geometry data](validation/antenna-fdm/geometry.json) record the one jacket path and seven **internal** output-route estimates. Preview Ø0.6 and the historical 3 mm output service allowance are assumptions, not a purchased wire or finished cut list. Core lay and final splice layout prevent exact copper lengths from being assigned.
+
+| Grouped output | CAD route, mm | Separate output allowance, mm | Final cut length |
 | --- | ---: | ---: | --- |
-| W1• / J4.1 |55.32|3, assumption|TBD |
-| W1 / J4.2 |57.52|3, assumption|TBD |
-| WRX1 / J4.3 |56.80|3, assumption|TBD |
-| WRX2 / J4.4 |58.02|3, assumption|TBD |
-| WVR• / J4.5 |58.68|3, assumption|TBD |
-| WVR / J4.6 |59.38|3, assumption|TBD |
-| SHLD / J4.7 |81.37|3, assumption|TBD |
+| W1• / J4.1 | 9.60 | 3, historical assumption | TBD |
+| W1 / J4.2 | 9.47 | 3, historical assumption | TBD |
+| WRX1 / J4.3 | 9.62 | 3, historical assumption | TBD |
+| WRX2 / J4.4 | 9.49 | 3, historical assumption | TBD |
+| WVR• / J4.5 | 9.65 | 3, historical assumption | TBD |
+| WVR / J4.6 | 9.51 | 3, historical assumption | TBD |
+| SHLD / J4.7 | 9.67 | 3, historical assumption | TBD |
 
-These are **CAD-derived estimates, not measured cut lengths**. The longer shield route rises to the deep lid. The winding routes exceed the historical M6 ≤55 mm target by up to 4.38 mm before allowance, because they clear the new splice bay's body-side corner. Preserve paired short routing when dressing the real harness; final link positions, RF parasitics and service slack remain normal prototype checks. No connector or receiver circuit is changed.
+The separate foil-to-internal-shield-terminal route is **60.04 mm CAD estimate**; J4.7 adds its short internal output above. Both remain one physical shield return. Final shield-wire and E-feed cut lengths remain TBD. The RF winding outputs are now short internal pairs rather than external detours.
 
 ## Electrostatic loop shield
 
@@ -199,7 +227,7 @@ The loop shield reduces unwanted electric-field pickup by the magnetic loop. App
 
 **Copper foil exact width/thickness not yet frozen.** Foil adhesive, shaped-piece pattern, extra dielectric backing and J4.7 lead attachment are **TO BE FINALIZED BEFORE PRODUCTION BUILD**. The CAD's 0.05 mm foil is a preview assumption only.
 
-**NEVER BRIDGE THE SHIELD GAP.** Maintain a **6 mm gap at 90° through every foil face**, including top, outside and underside. No overlap, solder, foil-backed tape, lead, fastener or other conductive piece may cross it. The shield must never become a closed shorted turn; a closed/overlapped shield can make reception ineffective. The 110° lead exit is distinct from the 90° shield gap.
+**NEVER BRIDGE THE SHIELD GAP.** Maintain a **6 mm gap at 90° through every foil face**, including top, outside and underside. No overlap, solder, foil-backed tape, lead, fastener or other conductive piece may cross it. The shield must never become a closed shorted turn; a closed/overlapped shield can make reception ineffective. The paired upper jacket entry and left shield return are distinct from the 90° shield gap.
 
 ```text
                     90°: 6 mm open gap
@@ -210,7 +238,7 @@ The loop shield reduces unwanted electric-field pickup by the magnetic loop. App
               ||      inside plastic    ||
                '==                    =='
                   '=================='
-              one return at110° -> J4.7 ONLY
+              one return via left upper entry -> J4.7 ONLY
                      DO NOT BRIDGE SHIELD GAP
 ```
 
@@ -240,20 +268,20 @@ This is qualitative, not an ideal measured cardioid. Phase, ground, environment,
 
 ## Practical build sequence
 
-1. Measure/identify the supplied unshielded10 × 0.14 cable. Verify its OD against the 6.5 prototype envelope and check a printed channel/lip fit coupon. Record the supplier and colour map.
-2. Print the complete carrier base down and lid foil face down, PETG/0.4 nozzle, **supports disabled**. Inspect flatness,0.8 outer walls, open V floor, necks, through tie slots and clean lid lips. Remove only burrs; do not alter the cradle diameter.
-3. Dry-fit the lid without cable. Confirm wall-top seating,0.2 nominal lip gap, keeper/access clearance and no force fit. Check frame/fork interfaces and E-whip clearance in the complete assembly.
-4. Fit the four qualified insulating countersunk attachment heads flush below Z5.4. Keep their hardware clear of the cradle and foil substrate.
-5. Mark cable ends A/B, lay one clockwise A→B pass atØ219.6 and bring both ends to 110°. Leave sufficient termination length; do not shorten from CAD arc length alone. Seat the jacket gently in the V; do not glue it into a crush fit.
-6. Restrain the jacket ends with a qualified nonmetallic arrangement. Strip and identify all 20 core endpoints; record their colour-to-logical-number map at both ends.
-7. Make the seven documented B→A series links. Bring A 1/B6, A 7/B7 and A 8/B10 to the six grouped outputs. Label W1• and W_VR• explicitly. Keep links organized, individually insulated and reworkable before closure.
-8. Route grouped outputs toward J4 through the existing service port. Route the sole shield return through the 110° lid notch. Leave service slack and dielectric backing where the foil will cover it.
-9. Perform the disconnected multimeter checks below. Inspect cable seating and head/keeper clearance; optionally record an available pre-cover resonance/L observation.
-10. Dry-fit the lid over the cable. Verify no jacket/core/link is pinched, keepers clear the crown and all leads pass through open necks. Remove the lid for corrections rather than forcing it closed.
-11. Bond both locating overlaps using the qualified insulating PETG adhesive/process; hold the lid seated during cure. Keep adhesive out of cable/link areas and bolt access. A dry locating fit alone does not give the calculated structural stiffness.
-12. Repeat continuity/isolation checks after cure, then install the copper shield preserving the 6 mm gap through all faces. Make its single J4.7 bond, inspect the notch insulation and re-check winding-to-shield isolation.
-13. Connect the labeled harness to J4, leaveJ4.8 empty, fit the required E antenna andJ9, and check the V/R button/J10 harness against bring-up documentation.
-14. Complete receiver pre-power checks, then alignCT1 andRV4 in the actual held/assembled configuration. Record first-hardware measurements; check lid bond, frame flex and foil after normal handling.
+1. Measure/identify the supplied unshielded10 ×0.14 cable. Check OD≤6.5 assumed envelope, printed channel/lip fit, supplier bend requirements and colour map.
+2. Print the carrier base down, ring lid foil face down, cartridge backplate down and twin saddle base down; PETG/0.4, **supports disabled**. Inspect open cradle/mouths, strap slots, mating lips and clean contact edges. Use the regenerated main enclosure and service cover for the new entry.
+3. Dry-fit the complete assembly, lid, forks and E whip. Check the 0.2 lip gap, jacket clearances, PCB reserve, partition and service sequence before bonding.
+4. Install/capture the four A2 stainless M3×12 DIN7991 attachment heads flush below Z5.4 before winding. Verify their underside nuts and removable fork fasteners can be serviced later.
+5. Mark A/B, install the single clockwise major circular pass and paired upper bends. Both intact jackets enter the main enclosure and reach Y70. Use a bend template; preserve at least the supplier's fixed-installation bend radius, without tight bends or PVC crushing.
+6. Fit the twin V saddle/insulating cartridge. Install the reversed A2 M3×8 DIN7991 saddle screw and standard2.4 mm A2 M3 DIN934 full nut against the backplate; attach the cartridge to the cover with two M3×6 screws/full nuts in the0.6 mm local nut seats. Thread the nonconductive strap through the two open slots and restrain **both** jackets. Pull-test each independently while supporting the receiver.
+7. Strip jackets **inside the enclosure only**, identify all20 core endpoints, and record their colour map. Fan them onto the reserved small dedicated splice PCB/junction arrangement below the partition; keep the E feed separate and accessible.
+8. Make the seven B→A series links. Route A1/B6, A7/B7, A8/B10 to the short internal J4 harness, marking W1•/W_VR•. Keep the separate shield return assigned only to J4.7 and J4.8 empty. Leave accessible insulated joints and service slack.
+9. Perform disconnected multimeter checks. Check cable seating, all fasteners, fan-out clearance, J4 disengagement, E-feed service and body removal. Record any available pre-cover L/resonance observation.
+10. Dry-fit the ring lid; confirm no jacket/core is pinched, upper mouths remain usable and shield-notch backing is suitable. Remove the lid for corrections.
+11. Bond both ring-lid overlaps with the qualified insulating PETG adhesive/process. Keep adhesive out of cable, bolt and entry areas; hold seated during cure. The internal splice board/cartridge must remain serviceable.
+12. Repeat continuity/isolation checks, then install foil with the **6 mm gap at90°** through all faces. Protect its single return bond/notch, connect only J4.7, and re-test winding-to-shield isolation.
+13. Attach cartridge/service cover and forks; connect labeled J4, required E antenna/J9 and V/R J10 harness. Keep jacket strain restraint separate from stripped cores and E feed.
+14. Complete receiver pre-power checks and normal CT1/RV4 alignment in the installed/held configuration. Record antenna measurements, PVC strain grip, bond/foil durability and local flex at the two carrier mouths.
 
 ## Disconnected multimeter / visual checks before power
 
@@ -333,22 +361,23 @@ All entries are **TO BE VERIFIED ON REV-A HARDWARE**. These are normal first-pro
 | Shallow rear minimum | RV4 setting; phase/environment/operator effects; wrongW_VR circulation/links; E geometry/feed; nearby conductive objects; clipping |
 | CT1 at end stop | Inspect loop/cable/links/shield and actualL/C before altering any design value |
 | Cable/lid does not seat | Measured jacketOD, print shrink/warp, burrs, protruding heads, keeper or bond squeeze-out; do not crush the jacket |
-| Flexible assembly despite lid | Bond coverage/load transfer, local service cutout, fastener compliance and PETG creep; calculatedI is not a whole-ring strength qualification |
+| Flexible assembly despite lid | Bond coverage/load transfer, local upper entry mouths, fastener compliance and PETG creep; calculatedI is not a whole-ring strength qualification |
 
 ## Current sources, views and regeneration
 
 [Native model](../mechanical/receiver-envelope.scad), [FDM constraints](../mechanical/antenna-fdm.json), [generated profiles](../mechanical/antenna-fdm-parameters.scad), [generated lead routes](../mechanical/winding-leads.scad), [mechanical handoff](../mechanical/README.md), [CAD audit](validation/antenna-fdm/validation.json), [structural review](ANTENNA_REVA_STRUCTURAL.md), [build views](validation/antenna-build-view/README.md) and [actual STL sections](validation/antenna-fdm/README.md) define this mechanical baseline.
 
-Electrical authority remains the [native schematic](../hardware/kicad/02_antenna_rf.kicad_sch), [PCB](../hardware/kicad/ardf80-ng.kicad_pcb), [released netlist](../hardware/fabrication/rev-a/reports/netlist.xml), [interfaces](../hardware/INTERFACES.md), [M2](MILESTONE_2.md), [M5](MILESTONE_5.md), [Design](DESIGN.md), [M7A](MILESTONE_7A.md), [M7B](MILESTONE_7B.md), [M7C](MILESTONE_7C.md), [bring-up](BRINGUP_REVA.md) and [acceptance](ACCEPTANCE_REVA.md). Historical [M6](MILESTONE_6.md), its mechanical BOM and prior audits do not supply current frame/cable dimensions. The [multicore evaluation](ANTENNA_REVA_MULTICORE_EVALUATION.md) records the earlier10 × 0.25 candidate, not the selected procurement cable. Immutable [DF1FO reference](../reference/fjrx80dc.doc) explains the inherited V/R principle only.
+Electrical authority remains the [native schematic](../hardware/kicad/02_antenna_rf.kicad_sch), [PCB](../hardware/kicad/ardf80-ng.kicad_pcb), [released netlist](../hardware/fabrication/rev-a/reports/netlist.xml), [interfaces](../hardware/INTERFACES.md), [M2](MILESTONE_2.md), [M5](MILESTONE_5.md), [Design](DESIGN.md), [M7A](MILESTONE_7A.md), [M7B](MILESTONE_7B.md), [M7C](MILESTONE_7C.md), [bring-up](BRINGUP_REVA.md) and [acceptance](ACCEPTANCE_REVA.md). Historical [M6](MILESTONE_6.md), its mechanical BOM, 110°/individual-lead port statements and prior audits do not supply current frame/entry dimensions. The [multicore evaluation](ANTENNA_REVA_MULTICORE_EVALUATION.md) records the earlier10 × 0.25 candidate, not the selected procurement cable. [DF1FO reference and acquisition notes](../reference/README.md) explains the inherited V/R principle only.
 
 ```sh
 python3 scripts/antenna_fdm.py
 python3 scripts/verify-antenna-build-view.py --jobs 2
+python3 scripts/verify-antenna-entry.py --jobs 2
 python3 scripts/review-antenna-structure.py --verify-exports
 python3 scripts/draw-antenna-fdm.py
 python3 scripts/render-antenna-build-view.py --jobs 2
 ```
 
-Use F5 `view="antenna_build"` for preview: `show_windings`, `show_w1`, `show_wrx`, `show_wvr`, `show_shield`, `show_winding_labels`, `show_winding_direction`, `show_section_view`, `show_build_frame`, `show_build_cover`, `show_build_leads`, `build_cutaway` and `build_detail="exit"`. Preview colours identify winding groups, not purchased core colours. Physical print modes ignore overlays and build-guide STL export is refused. Do not regenerate routes with the historical body-orientation updater.
+Use F5 `view="antenna_build"` for preview: `show_windings`, `show_w1`, `show_wrx`, `show_wvr`, `show_shield`, `show_winding_labels`, `show_winding_direction`, `show_section_view`, `show_build_frame`, `show_build_cover`, `show_build_leads`, `build_cutaway` and `build_detail="exit"`, `"internal"` or `"service"`. Preview colours identify winding groups, not purchased core colours. Physical print modes ignore overlays and build-guide STL export is refused. Do not regenerate routes with the historical body-orientation updater.
 
-**Remaining production details:** supplier/tolerance and core colours, splice termination, actual cut lengths, restraint/sleeving, countersunk insulating hardware, PETG print/bond process, foil/adhesive/backing/lead attachment, E-whip material/base and durable orientation marks. **Remaining prototype checks:** slicer paths, physical fit/warp/retention/bond/flex, RF resonance/Q/coupling/sensitivity and V/R alignment. Electrical/PCB/fabrication files and `reference/` remain unchanged.
+**Remaining production details:** supplier/tolerance and core colours, splice termination, actual cut lengths, restraint/sleeving, PETG print/bond process, foil/adhesive/backing/lead attachment, E-whip material/base and durable orientation marks. **Remaining prototype checks:** slicer paths, physical fit/warp/retention/bond/flex, RF resonance/Q/coupling/sensitivity and V/R alignment. Electrical/PCB/fabrication files and `reference/` remain unchanged.
