@@ -1,0 +1,17 @@
+# References and redistribution
+
+The MIT license in the repository root applies to DD1SB's original ARDF80-NG design files, firmware contributions, tools and documentation. Third-party material retains its existing terms. The local symbols and footprints derived from KiCad retain the KiCad Library Team's attribution and library notice. Earlier project-authored mechanical envelopes retain their original CC0 markings. [MIT license](../LICENSE) · [Library attribution and changes](../hardware/kicad/Attribution.md) · [KiCad upstream license](https://www.kicad.org/libraries/license/)
+
+| Source | Relevance and how to obtain it |
+| --- | --- |
+| Nick Roethe, DF1FO, *80m-Peilempfänger Version 4* (FJRX84), October 2010 | Shielded-frame reference and practical performance benchmark. On the author's page select **80m Peilempfänger mit konventionellen Bauteilen**, then the Version 4 document. The same section links the Eagle files and the January 2009 sensitivity-measurement note. [DF1FO, Fuchsjagd-Technik](https://df1fo.darc.de/) |
+| DF1FO, *80m-Einsteiger-Peilempfänger* (Spätzle, fjrx80dc), October 2026 | Direct-conversion and front/back design reference. The beginner-receiver section links the Word document and both Eagle files. The Spätzle and FJRX84 are separate receivers. Obtain documents, drawings and photos directly from the author. [DF1FO's original publications](https://df1fo.darc.de/) |
+| Daniel Richard Tayloe, *Product detector and method therefor*, US 6,230,000 B1, 2001 | Four-phase sampling and differential baseband detection. [Patent record](https://patents.google.com/patent/US6230000B1/en) |
+| Project owner's FoxIdent, BatterySupply sheet | Historical topology reference for USB charging, NTC supervision and 1S protection. The public KiCad power sheet contains the complete Rev-A implementation. A historical comparison with the separate EasyEDA Pro archive requires access from its owner. [Public power circuit](../hardware/kicad/01_power.kicad_sch) |
+| Manufacturer documentation | The engineering BOM links the component datasheets. The footprint reviews identify mechanical drawing sources. The public purchasing tables contain part numbers, packaging, sourcing references and planning quantities. [BOM](../hardware/BOM_REVA.csv) · [Footprint review](../hardware/fabrication/rev-a/reports/footprint-review.md) |
+
+## Optional BC847B transient model
+
+Obtain Nexperia's *BJT Handbook*, V2 (25 April 2024), from the manufacturer. Locate the BC847B SPICE model in the model appendix. Under the applicable terms for local use, save the BC847B subcircuit, including both transistor branches and model declarations, as `scripts/models/bc847b.lib`. Create the directory if needed. The testbench expects subcircuit name BC847B, terminals C B E in that order, and a nominal forward beta of 280. Preserve the manufacturer's numeric parameters and record which edition you used. This ignored file and the generated simulation decks stay local. The numerical summaries can be inspected without it. [Nexperia handbook](https://assets.nexperia.com/documents/brochure/nexperia_BJT_Handbook_V2_240425_lowres.pdf) · [Simulation results](../docs/validation/m3/spice_summary.json)
+
+The public history omits the original DF1FO documents, Eagle projects and antenna drawings, the FoxIdent EasyEDA archive, manufacturer PDFs, the transistor model and decks containing it. The engineering reports, calculations, project drawings and KiCad-generated previews are available here. Legacy reference hash lists identify private inputs used by earlier audits.

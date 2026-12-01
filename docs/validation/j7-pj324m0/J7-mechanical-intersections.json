@@ -1,0 +1,11 @@
+{
+  "jack_battery": "PASS (empty intersection)",
+  "jack_cradle": "PASS (empty intersection)",
+  "jack_enclosure": "PASS (empty intersection)",
+  "jack_PCB": "PASS (empty intersection)",
+  "jack_forks": "PASS (empty intersection)",
+  "plug_access": "PASS (empty intersection)",
+  "nut_service_access": "PASS (empty intersection)",
+  "jack_shield_bond_exclusion": "PASS (empty intersection)",
+  "alignment_access": "PASS (empty intersection)"
+}

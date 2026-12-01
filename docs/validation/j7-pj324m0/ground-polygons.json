@@ -1,0 +1,159 @@
+{
+  "filled_polygon_count": 30,
+  "connected_ground_components": 1,
+  "floating_polygons": 0,
+  "island_removal": "ALWAYS",
+  "minimum_fill_width_mm": 0.2,
+  "polygons": [
+    {
+      "layer": "F.Cu",
+      "index": 0,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 1,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 2,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 3,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 4,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 5,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 0,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 1,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 2,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 3,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 4,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 5,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 6,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 7,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 8,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 9,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 10,
+      "root": 27
+    },
+    {
+      "layer": "F.Cu",
+      "index": 11,
+      "root": 27
+    },
+    {
+      "layer": "B.Cu",
+      "index": 0,
+      "root": 27
+    },
+    {
+      "layer": "B.Cu",
+      "index": 1,
+      "root": 27
+    },
+    {
+      "layer": "B.Cu",
+      "index": 2,
+      "root": 27
+    },
+    {
+      "layer": "B.Cu",
+      "index": 3,
+      "root": 27
+    },
+    {
+      "layer": "B.Cu",
+      "index": 4,
+      "root": 27
+    },
+    {
+      "layer": "B.Cu",
+      "index": 5,
+      "root": 27
+    },
+    {
+      "layer": "B.Cu",
+      "index": 6,
+      "root": 27
+    },
+    {
+      "layer": "B.Cu",
+      "index": 7,
+      "root": 27
+    },
+    {
+      "layer": "B.Cu",
+      "index": 8,
+      "root": 27
+    },
+    {
+      "layer": "B.Cu",
+      "index": 9,
+      "root": 27
+    },
+    {
+      "layer": "B.Cu",
+      "index": 10,
+      "root": 27
+    },
+    {
+      "layer": "B.Cu",
+      "index": 11,
+      "root": 27
+    }
+  ]
+}

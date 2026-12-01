@@ -1,0 +1,876 @@
+{
+  "all_fitted_onboard_count": 155,
+  "SMT_candidates": 143,
+  "JLC_known_identifier_subset": 6,
+  "coordinate_origin": "Board lower-left, +X right, +Y up; X=KiCadX-100; Y=260-KiCadY. Gerber/drill native origin upper-left: CPL Y = Gerber Y +160mm.",
+  "rotation": "Native KiCad angle modulo360, component-side; no bottom X negation. Native pad-coordinate spot checks recorded. Assembler must confirm supplied library/tape pin1/cathode mapping before loading reels. No guessed supplier rotation offsets.",
+  "spot_checks": [
+    {
+      "reference": "C47",
+      "side": "Top",
+      "rotation_deg": 90.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            4.0,
+            24.3
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            4.0,
+            29.7
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D1",
+      "side": "Top",
+      "rotation_deg": 90.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            18.0,
+            16.0625
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            18.0,
+            17.9375
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D2",
+      "side": "Top",
+      "rotation_deg": 90.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            17.0,
+            12.5625
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            17.0,
+            14.4375
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D3",
+      "side": "Top",
+      "rotation_deg": 0.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            19.0625,
+            82.95
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            19.0625,
+            81.05
+          ]
+        },
+        {
+          "pin": "3",
+          "XY_bottom_left_mm": [
+            20.9375,
+            82.0
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "D4",
+      "side": "Top",
+      "rotation_deg": 0.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            25.15,
+            151.0
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            25.85,
+            151.0
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "Q1",
+      "side": "Top",
+      "rotation_deg": 0.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            34.8625,
+            31.95
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            34.8625,
+            31.0
+          ]
+        },
+        {
+          "pin": "3",
+          "XY_bottom_left_mm": [
+            34.8625,
+            30.05
+          ]
+        },
+        {
+          "pin": "4",
+          "XY_bottom_left_mm": [
+            37.1375,
+            30.05
+          ]
+        },
+        {
+          "pin": "5",
+          "XY_bottom_left_mm": [
+            37.1375,
+            31.0
+          ]
+        },
+        {
+          "pin": "6",
+          "XY_bottom_left_mm": [
+            37.1375,
+            31.95
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "RV1",
+      "side": "Top",
+      "rotation_deg": 270.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            36.4,
+            127.0
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            36.4,
+            132.0
+          ]
+        },
+        {
+          "pin": "3",
+          "XY_bottom_left_mm": [
+            36.4,
+            137.0
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "RV3",
+      "side": "Top",
+      "rotation_deg": 270.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            36.2,
+            101.0
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            36.2,
+            106.0
+          ]
+        },
+        {
+          "pin": "3",
+          "XY_bottom_left_mm": [
+            36.2,
+            111.0
+          ]
+        },
+        {
+          "pin": "4",
+          "XY_bottom_left_mm": [
+            31.2,
+            101.0
+          ]
+        },
+        {
+          "pin": "5",
+          "XY_bottom_left_mm": [
+            31.2,
+            106.0
+          ]
+        },
+        {
+          "pin": "6",
+          "XY_bottom_left_mm": [
+            31.2,
+            111.0
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "U1",
+      "side": "Top",
+      "rotation_deg": 0.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            23.525,
+            15.905
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            23.525,
+            14.635
+          ]
+        },
+        {
+          "pin": "3",
+          "XY_bottom_left_mm": [
+            23.525,
+            13.365
+          ]
+        },
+        {
+          "pin": "4",
+          "XY_bottom_left_mm": [
+            23.525,
+            12.095
+          ]
+        },
+        {
+          "pin": "5",
+          "XY_bottom_left_mm": [
+            28.475,
+            12.095
+          ]
+        },
+        {
+          "pin": "6",
+          "XY_bottom_left_mm": [
+            28.475,
+            13.365
+          ]
+        },
+        {
+          "pin": "7",
+          "XY_bottom_left_mm": [
+            28.475,
+            14.635
+          ]
+        },
+        {
+          "pin": "8",
+          "XY_bottom_left_mm": [
+            28.475,
+            15.905
+          ]
+        },
+        {
+          "pin": "9",
+          "XY_bottom_left_mm": [
+            26.0,
+            14.0
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "U2",
+      "side": "Top",
+      "rotation_deg": 0.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            27.8625,
+            24.95
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            27.8625,
+            24.0
+          ]
+        },
+        {
+          "pin": "3",
+          "XY_bottom_left_mm": [
+            27.8625,
+            23.05
+          ]
+        },
+        {
+          "pin": "4",
+          "XY_bottom_left_mm": [
+            30.1375,
+            23.05
+          ]
+        },
+        {
+          "pin": "5",
+          "XY_bottom_left_mm": [
+            30.1375,
+            24.0
+          ]
+        },
+        {
+          "pin": "6",
+          "XY_bottom_left_mm": [
+            30.1375,
+            24.95
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "U3",
+      "side": "Bottom",
+      "rotation_deg": 180.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            31.1375,
+            35.95
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            31.1375,
+            35.0
+          ]
+        },
+        {
+          "pin": "3",
+          "XY_bottom_left_mm": [
+            31.1375,
+            34.05
+          ]
+        },
+        {
+          "pin": "4",
+          "XY_bottom_left_mm": [
+            28.8625,
+            34.05
+          ]
+        },
+        {
+          "pin": "5",
+          "XY_bottom_left_mm": [
+            28.8625,
+            35.95
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "U4",
+      "side": "Top",
+      "rotation_deg": 90.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            15.555,
+            109.525
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            16.825,
+            109.525
+          ]
+        },
+        {
+          "pin": "3",
+          "XY_bottom_left_mm": [
+            18.095,
+            109.525
+          ]
+        },
+        {
+          "pin": "4",
+          "XY_bottom_left_mm": [
+            19.365,
+            109.525
+          ]
+        },
+        {
+          "pin": "5",
+          "XY_bottom_left_mm": [
+            20.635,
+            109.525
+          ]
+        },
+        {
+          "pin": "6",
+          "XY_bottom_left_mm": [
+            21.905,
+            109.525
+          ]
+        },
+        {
+          "pin": "7",
+          "XY_bottom_left_mm": [
+            23.175,
+            109.525
+          ]
+        },
+        {
+          "pin": "8",
+          "XY_bottom_left_mm": [
+            24.445,
+            109.525
+          ]
+        },
+        {
+          "pin": "9",
+          "XY_bottom_left_mm": [
+            24.445,
+            114.475
+          ]
+        },
+        {
+          "pin": "10",
+          "XY_bottom_left_mm": [
+            23.175,
+            114.475
+          ]
+        },
+        {
+          "pin": "11",
+          "XY_bottom_left_mm": [
+            21.905,
+            114.475
+          ]
+        },
+        {
+          "pin": "12",
+          "XY_bottom_left_mm": [
+            20.635,
+            114.475
+          ]
+        },
+        {
+          "pin": "13",
+          "XY_bottom_left_mm": [
+            19.365,
+            114.475
+          ]
+        },
+        {
+          "pin": "14",
+          "XY_bottom_left_mm": [
+            18.095,
+            114.475
+          ]
+        },
+        {
+          "pin": "15",
+          "XY_bottom_left_mm": [
+            16.825,
+            114.475
+          ]
+        },
+        {
+          "pin": "16",
+          "XY_bottom_left_mm": [
+            15.555,
+            114.475
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "U5",
+      "side": "Top",
+      "rotation_deg": 90.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            28.19,
+            67.525
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            29.46,
+            67.525
+          ]
+        },
+        {
+          "pin": "3",
+          "XY_bottom_left_mm": [
+            30.73,
+            67.525
+          ]
+        },
+        {
+          "pin": "4",
+          "XY_bottom_left_mm": [
+            32.0,
+            67.525
+          ]
+        },
+        {
+          "pin": "5",
+          "XY_bottom_left_mm": [
+            33.27,
+            67.525
+          ]
+        },
+        {
+          "pin": "6",
+          "XY_bottom_left_mm": [
+            34.54,
+            67.525
+          ]
+        },
+        {
+          "pin": "7",
+          "XY_bottom_left_mm": [
+            35.81,
+            67.525
+          ]
+        },
+        {
+          "pin": "8",
+          "XY_bottom_left_mm": [
+            35.81,
+            72.475
+          ]
+        },
+        {
+          "pin": "9",
+          "XY_bottom_left_mm": [
+            34.54,
+            72.475
+          ]
+        },
+        {
+          "pin": "10",
+          "XY_bottom_left_mm": [
+            33.27,
+            72.475
+          ]
+        },
+        {
+          "pin": "11",
+          "XY_bottom_left_mm": [
+            32.0,
+            72.475
+          ]
+        },
+        {
+          "pin": "12",
+          "XY_bottom_left_mm": [
+            30.73,
+            72.475
+          ]
+        },
+        {
+          "pin": "13",
+          "XY_bottom_left_mm": [
+            29.46,
+            72.475
+          ]
+        },
+        {
+          "pin": "14",
+          "XY_bottom_left_mm": [
+            28.19,
+            72.475
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "U6",
+      "side": "Top",
+      "rotation_deg": 0.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            32.8625,
+            80.95
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            32.8625,
+            80.0
+          ]
+        },
+        {
+          "pin": "3",
+          "XY_bottom_left_mm": [
+            32.8625,
+            79.05
+          ]
+        },
+        {
+          "pin": "4",
+          "XY_bottom_left_mm": [
+            35.1375,
+            79.05
+          ]
+        },
+        {
+          "pin": "5",
+          "XY_bottom_left_mm": [
+            35.1375,
+            80.95
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "U7",
+      "side": "Top",
+      "rotation_deg": 0.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            7.525,
+            61.905
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            7.525,
+            60.635
+          ]
+        },
+        {
+          "pin": "3",
+          "XY_bottom_left_mm": [
+            7.525,
+            59.365
+          ]
+        },
+        {
+          "pin": "4",
+          "XY_bottom_left_mm": [
+            7.525,
+            58.095
+          ]
+        },
+        {
+          "pin": "5",
+          "XY_bottom_left_mm": [
+            12.475,
+            58.095
+          ]
+        },
+        {
+          "pin": "6",
+          "XY_bottom_left_mm": [
+            12.475,
+            59.365
+          ]
+        },
+        {
+          "pin": "7",
+          "XY_bottom_left_mm": [
+            12.475,
+            60.635
+          ]
+        },
+        {
+          "pin": "8",
+          "XY_bottom_left_mm": [
+            12.475,
+            61.905
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "U9",
+      "side": "Top",
+      "rotation_deg": 0.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            10.525,
+            43.905
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            10.525,
+            42.635
+          ]
+        },
+        {
+          "pin": "3",
+          "XY_bottom_left_mm": [
+            10.525,
+            41.365
+          ]
+        },
+        {
+          "pin": "4",
+          "XY_bottom_left_mm": [
+            10.525,
+            40.095
+          ]
+        },
+        {
+          "pin": "5",
+          "XY_bottom_left_mm": [
+            15.475,
+            40.095
+          ]
+        },
+        {
+          "pin": "6",
+          "XY_bottom_left_mm": [
+            15.475,
+            41.365
+          ]
+        },
+        {
+          "pin": "7",
+          "XY_bottom_left_mm": [
+            15.475,
+            42.635
+          ]
+        },
+        {
+          "pin": "8",
+          "XY_bottom_left_mm": [
+            15.475,
+            43.905
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "U10",
+      "side": "Top",
+      "rotation_deg": 0.0,
+      "lands": [
+        {
+          "pin": "1",
+          "XY_bottom_left_mm": [
+            13.525,
+            25.905
+          ]
+        },
+        {
+          "pin": "2",
+          "XY_bottom_left_mm": [
+            13.525,
+            24.635
+          ]
+        },
+        {
+          "pin": "3",
+          "XY_bottom_left_mm": [
+            13.525,
+            23.365
+          ]
+        },
+        {
+          "pin": "4",
+          "XY_bottom_left_mm": [
+            13.525,
+            22.095
+          ]
+        },
+        {
+          "pin": "5",
+          "XY_bottom_left_mm": [
+            18.475,
+            22.095
+          ]
+        },
+        {
+          "pin": "6",
+          "XY_bottom_left_mm": [
+            18.475,
+            23.365
+          ]
+        },
+        {
+          "pin": "7",
+          "XY_bottom_left_mm": [
+            18.475,
+            24.635
+          ]
+        },
+        {
+          "pin": "8",
+          "XY_bottom_left_mm": [
+            18.475,
+            25.905
+          ]
+        }
+      ]
+    }
+  ],
+  "DNP_offboard_manual_excluded_from_SMT": true,
+  "passed": true,
+  "J7_manual_position": {
+    "Reference": "J7",
+    "Value": "PJ-324M0",
+    "Footprint": "ARDF80:Jack_3.5mm_XKB_PJ-324M0_Threaded",
+    "X_mm": "-0.25",
+    "Y_mm": "5.7",
+    "Rotation_deg": "0.0",
+    "Side": "Top",
+    "AssemblyClass": "B manual board assembly"
+  },
+  "J7_excluded_from_SMT_and_JLC": true
+}

@@ -1,0 +1,19 @@
+ERC report (2026-10-07T23:08:20, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /01 Power/
+
+***** Sheet /02 Antenna / RF / sense - placeholder/
+
+***** Sheet /03 VFO / quadrature clock - placeholder/
+
+***** Sheet /04 QSD / baseband - placeholder/
+
+***** Sheet /05 Audio / headphone - placeholder/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - None

@@ -1,0 +1,23 @@
+{
+  "components": 178,
+  "purchase_quantity": 156,
+  "assembly_counts": {
+    "A SMT assembly candidate": 143,
+    "B manual board assembly": 12,
+    "C off-board/manual wiring": 1
+  },
+  "DNP": [
+    "J3",
+    "J5",
+    "J6",
+    "J8"
+  ],
+  "offboard_switch": "SW2 TL2230OAF140, no PCB footprint",
+  "metadata_only_corrections": [
+    "C48=U11 bypass",
+    "C49=U9 bypass",
+    "C50=U10 bypass"
+  ],
+  "source_values_MPN_unchanged": true,
+  "passed": true
+}

@@ -1,0 +1,50 @@
+{
+  "validation": "PASS",
+  "checks": [
+    {
+      "check": "missing fitted references",
+      "result": "PASS",
+      "invalid_artifact_rejected": "Missing or duplicated references"
+    },
+    {
+      "check": "duplicated purchasing references",
+      "result": "PASS",
+      "invalid_artifact_rejected": "Missing or duplicated references"
+    },
+    {
+      "check": "DNP counted as fitted",
+      "result": "PASS",
+      "invalid_artifact_rejected": "Fitted/DNP quantities wrong"
+    },
+    {
+      "check": "precision resistor generalized",
+      "result": "PASS",
+      "invalid_artifact_rejected": "Requirements incorrectly generalized: R35"
+    },
+    {
+      "check": "critical capacitor wrong dielectric",
+      "result": "PASS",
+      "invalid_artifact_rejected": "Electrical purchasing specification changed: C11"
+    },
+    {
+      "check": "mechanical part silently substituted",
+      "result": "PASS",
+      "invalid_artifact_rejected": "Unreviewed critical substitution"
+    },
+    {
+      "check": "reel recommendation",
+      "result": "PASS",
+      "invalid_artifact_rejected": "Reel recommended"
+    },
+    {
+      "check": "buy quantity used as fitted count",
+      "result": "PASS",
+      "invalid_artifact_rejected": "Reference/quantity mismatch: P002"
+    },
+    {
+      "check": "unknown required manufacturer",
+      "result": "PASS",
+      "invalid_artifact_rejected": "Critical manufacturer changed: Q1"
+    }
+  ]
+}

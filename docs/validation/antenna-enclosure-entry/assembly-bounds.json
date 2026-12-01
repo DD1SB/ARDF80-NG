@@ -1,0 +1,83 @@
+{
+  "CAD_PASS": true,
+  "cell_envelope_mm": [
+    19,
+    67
+  ],
+  "cell_axial_location_allowance_mm": 0.3,
+  "cell_maximum_radial_bound_during_body_X0_to_30_mm": 76.63530517979295,
+  "minimum_new_frame_material_radius_mm": 100.0,
+  "cell_Y_bound_mm": [
+    -67.6,
+    2.831068712794149e-15
+  ],
+  "entry_plastic_max_Y_mm": 81.4,
+  "whip_start_Y_mm": 84.0,
+  "whip_minimum_Z_mm": 20.75,
+  "maximum_jacket_top_Z_mm": 14.232842712474618,
+  "foil_top_Z_mm": 20.05,
+  "shield_return_top_Z_mm": 20.35,
+  "service_window_radial_bound_mm": 96.25487000666512,
+  "upper_motion_min_Y_mm": 60.5,
+  "minimum_fixed_entry_Y_mm": 60,
+  "upper_backplate_below_native_crop": {
+    "CAD_PASS": true,
+    "fixed_tab_strip_bounds_mm": [
+      [
+        -14,
+        -12.4
+      ],
+      [
+        60,
+        60.5
+      ],
+      [
+        13.8,
+        23.5
+      ]
+    ],
+    "overlapping_component_references": [
+      "R65",
+      "CT1",
+      "R60",
+      "R59"
+    ],
+    "minimum_component_X_mm": -1.5,
+    "minimum_control_X_mm": -12.0,
+    "minimum_X_separation_mm": 0.40000000000000036,
+    "inside_existing_shell_void_X_mm": [
+      -19.0,
+      14.0
+    ],
+    "inside_existing_shell_void_Z_mm": [
+      -11.5,
+      30.5
+    ],
+    "other_body_parts_max_Y_mm": 39.5,
+    "proof": "All electronics/control/PCB solids overlappingY60..60.5 lie to the right of the tab; +X motion increases clearance. The tab is inside the empty shell cavity, clear of all mount bosses; remaining cell/cradle/button/jack/connector parts lie belowY60."
+  },
+  "retained_body_nuts": {
+    "CAD_PASS": true,
+    "nut_Z_intervals_mm": [
+      [
+        -12.5,
+        -10
+      ],
+      [
+        29,
+        31.5
+      ]
+    ],
+    "all_fixed_parts_Z_interval_mm": [
+      -4.8,
+      23.5
+    ],
+    "minimum_Z_separation_mm": 5.2,
+    "proof": "Forks and screws removed before body motion; retained full nuts move with body. Nut Z intervals are disjoint from the fixed ring/cable/cassette/saddle hardware throughout +X30 motion."
+  },
+  "inward_jackets_min_Y_mm": 66.75,
+  "shield_return_min_Y_mm": 63.900000000000006,
+  "motion_reduction": "Fixed solids atY>=60.5 use the native motion check; the0.5mm lower upper-backplate strip is certified separately by cavity/component/control bounds. The circular hoop/jacket are outside the conservative XY service window; the whip is above their Z bound. Native moving parts are cropped at Y60.5; the PCB substrate is conservatively filled without mounting holes.",
+  "method": "Conservative bounds complement native solids; body movement does not change Y or Z",
+  "physical_status": "Existing pack/foil tolerances and actual fit remain prototype checks"
+}

@@ -1,0 +1,729 @@
+{
+  "CAD_PASS": true,
+  "architecture": "LiYY 10 x 0.14 mm2, unshielded",
+  "baseline": "532e6caf3a12026bd0be653edf9cd033f6f2881a",
+  "frame_OD_mm": 228,
+  "normal_section_mm": [
+    10,
+    17
+  ],
+  "cable_centreline_diameter_mm": 219.6,
+  "single_cable_path": true,
+  "both_cable_ends_inside_main_enclosure": true,
+  "external_splice_box": false,
+  "cable_seats": [
+    {
+      "OD_mm": 5.2,
+      "centre_z_mm": 8.276955262170047,
+      "top_mm": 10.876955262170046,
+      "boss_clearance_mm": 0.2769552621700466,
+      "keeper_clearance_mm": 1.7730447378299536
+    },
+    {
+      "OD_mm": 6.1,
+      "centre_z_mm": 8.91335136523794,
+      "top_mm": 11.96335136523794,
+      "boss_clearance_mm": 0.46335136523793974,
+      "keeper_clearance_mm": 0.6866486347620606
+    },
+    {
+      "OD_mm": 6.5,
+      "centre_z_mm": 9.196194077712558,
+      "top_mm": 12.446194077712558,
+      "boss_clearance_mm": 0.546194077712558,
+      "keeper_clearance_mm": 0.203805922287442
+    }
+  ],
+  "winding_counts": {
+    "W1": 6,
+    "W_RX": 1,
+    "W_VR": 3
+  },
+  "shield_gap_mm": 6,
+  "shield_gap_angle_deg": 90,
+  "lead_exit": "Paired upper-interface entries; 110deg is historical and inactive",
+  "body_mating_axes_and_Z3_plane_preserved": true,
+  "native_J4_pin_anchors_preserved": true,
+  "old_5p6_wire_port_removed": true,
+  "unrelated_native_modules_byte_identical": [
+    "roll_body",
+    "slab",
+    "along_y",
+    "along_x",
+    "rounded_rectangle",
+    "shell_volume",
+    "enclosure",
+    "hatch",
+    "rear_cover",
+    "cover_quadrant",
+    "cradle",
+    "battery_foam",
+    "panel_button",
+    "board",
+    "connector_clearances",
+    "alignment_guides",
+    "service_access",
+    "access_envelopes",
+    "winding_leads",
+    "cable_envelopes",
+    "electronics_assembly"
+  ],
+  "hardware_and_reference_files_checked": 46,
+  "electrical_fabrication_reference_unchanged": true,
+  "solid_intersections": {
+    "carrier-forks": "EMPTY",
+    "carrier-enclosure": "EMPTY",
+    "cover-carrier": "EMPTY",
+    "cover-forks": "EMPTY",
+    "cover-enclosure": "EMPTY",
+    "cable-carrier": "EMPTY",
+    "cable-cover": "EMPTY",
+    "leads-carrier": "EMPTY",
+    "leads-cover": "EMPTY"
+  },
+  "E_whip_nominal_foil_clearance_mm": 0.7,
+  "print_debug_isolation": true,
+  "support_requirement": "NONE by geometry; all above-bed surfaces <=45 degrees from vertical, no roofs/bridges",
+  "slicer_validation": "PENDING; no compatible slicer installed",
+  "supplier_OD_tolerance": "PENDING; 6.5 mm max is an explicit prototype design envelope",
+  "physical_print_and_RF_checks": "PENDING; normal first Rev-A build and alignment, no cable-selection gate",
+  "print_outputs": [
+    {
+      "triangles": 11296,
+      "vertices": 5640,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -114.0,
+          114.0
+        ],
+        [
+          -114.0,
+          114.0
+        ],
+        [
+          0.0,
+          15.0
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 5640,
+          "bounds_mm": [
+            [
+              -114.0,
+              114.0
+            ],
+            [
+              -114.0,
+              114.0
+            ],
+            [
+              0.0,
+              15.0
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "beaec56f63536efb26ede683058f9fe9b1e8ac343cc7358b0826021e27e2fc10",
+      "stl_sha256": "1b7fa401670875b858c1e6db451c57ebf60c5bdae24e592cb58082921b2813fa",
+      "support_by_facet_geometry": "NONE",
+      "unsupported_roofs_or_bridges": 0,
+      "maximum_overhang_from_vertical_deg": 44.99969550611527,
+      "sub_micron_rounding_slivers": 0,
+      "slicer_toolpaths": "PENDING; no compatible slicer installed",
+      "file": "build/antenna-reva-print/frame.stl",
+      "view": "frame",
+      "segment": 0
+    },
+    {
+      "triangles": 10842,
+      "vertices": 5421,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -114.0,
+          114.0
+        ],
+        [
+          -114.0,
+          114.0
+        ],
+        [
+          0.0,
+          7.350000381469727
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 5421,
+          "bounds_mm": [
+            [
+              -114.0,
+              114.0
+            ],
+            [
+              -114.0,
+              114.0
+            ],
+            [
+              0.0,
+              7.350000381469727
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "de12d1554df3c384b471eb69f5c435a8246a907e5812b92785fade4df96fcc89",
+      "stl_sha256": "7814878fed6f526edd3101e1a1fef42863ad1fa06fbbd9431939031a2dd27780",
+      "support_by_facet_geometry": "NONE",
+      "unsupported_roofs_or_bridges": 0,
+      "maximum_overhang_from_vertical_deg": 44.99914908785513,
+      "sub_micron_rounding_slivers": 0,
+      "slicer_toolpaths": "PENDING; no compatible slicer installed",
+      "file": "build/antenna-reva-print/insulating-cover.stl",
+      "view": "antenna_cover",
+      "segment": 0
+    },
+    {
+      "triangles": 92,
+      "vertices": 48,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -1.0732707977294922,
+          0.5960400104522705
+        ],
+        [
+          -9.967958450317383,
+          9.967958450317383
+        ],
+        [
+          0.0,
+          6.0
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 48,
+          "bounds_mm": [
+            [
+              -1.0732707977294922,
+              0.5960400104522705
+            ],
+            [
+              -9.967958450317383,
+              9.967958450317383
+            ],
+            [
+              0.0,
+              6.0
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "6d9e113f3a58988236fc40d76180ab3d4aca22cdf384a626a2c2da25d61fec95",
+      "stl_sha256": "d80d35b70b17e0fc71c1b4ca691330b67145f54381532ef01e03e569398f876f",
+      "support_by_facet_geometry": "NONE",
+      "unsupported_roofs_or_bridges": 0,
+      "maximum_overhang_from_vertical_deg": 0,
+      "sub_micron_rounding_slivers": 0,
+      "slicer_toolpaths": "PENDING; no compatible slicer installed",
+      "file": "build/antenna-reva-print/splice.stl",
+      "view": "splice",
+      "segment": 0
+    },
+    {
+      "triangles": 1140,
+      "vertices": 566,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -26.200000762939453,
+          2.099999189376831
+        ],
+        [
+          -0.5,
+          20.899999618530273
+        ],
+        [
+          0.0,
+          21.5
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 566,
+          "bounds_mm": [
+            [
+              -26.200000762939453,
+              2.099999189376831
+            ],
+            [
+              -0.5,
+              20.899999618530273
+            ],
+            [
+              0.0,
+              21.5
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "1fd7c58e0f5e48ba37776212f975260a91be7d8226aa018ef133c8f960767c0e",
+      "stl_sha256": "262d9432c2376001d050b91630ef742d69e53e5519ffc1f1e29a17e34c8b4ed4",
+      "support_by_facet_geometry": "NONE",
+      "unsupported_roofs_or_bridges": 0,
+      "maximum_overhang_from_vertical_deg": 4.904024648805493e-06,
+      "sub_micron_rounding_slivers": 0,
+      "slicer_toolpaths": "PENDING; no compatible slicer installed",
+      "file": "build/antenna-reva-print/splice-cassette.stl",
+      "view": "splice_cassette",
+      "segment": 0
+    },
+    {
+      "triangles": 1798,
+      "vertices": 889,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          0.0,
+          21.599998474121094
+        ],
+        [
+          -1.0,
+          7.399999618530273
+        ],
+        [
+          0.0,
+          7.0
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 889,
+          "bounds_mm": [
+            [
+              0.0,
+              21.599998474121094
+            ],
+            [
+              -1.0,
+              7.399999618530273
+            ],
+            [
+              0.0,
+              7.0
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "4ccb83c76b860f2002ac11205051b0c24f3fe019902262ae0e8fc207ee81b93d",
+      "stl_sha256": "3714e9bb599c2ac8e42b4eea9c998a970f064cccbd5abd054ddff32f389c0007",
+      "support_by_facet_geometry": "NONE",
+      "unsupported_roofs_or_bridges": 0,
+      "maximum_overhang_from_vertical_deg": 45.00000551018796,
+      "sub_micron_rounding_slivers": 0,
+      "slicer_toolpaths": "PENDING; no compatible slicer installed",
+      "file": "build/antenna-reva-print/entry-saddle.stl",
+      "view": "entry_saddle",
+      "segment": 0
+    },
+    {
+      "triangles": 4114,
+      "vertices": 2055,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -80.61016845703125,
+          80.61016845703125
+        ],
+        [
+          73.53910827636719,
+          114.0
+        ],
+        [
+          0.0,
+          15.0
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 2055,
+          "bounds_mm": [
+            [
+              -80.61016845703125,
+              80.61016845703125
+            ],
+            [
+              73.53910827636719,
+              114.0
+            ],
+            [
+              0.0,
+              15.0
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "8155e352c0edaae374bda2e56233b996a1a34fa46e3f9f1848f4e895cea575fa",
+      "stl_sha256": "d13c7153f178cf48dc6dd66891b6978e75130d278001ec5f6ed15d432e962a54",
+      "support_by_facet_geometry": "NONE",
+      "unsupported_roofs_or_bridges": 0,
+      "maximum_overhang_from_vertical_deg": 44.99969550611527,
+      "sub_micron_rounding_slivers": 0,
+      "slicer_toolpaths": "PENDING; no compatible slicer installed",
+      "file": "build/antenna-reva-print/frame-quadrant-0.stl",
+      "view": "frame_quadrant",
+      "segment": 0
+    },
+    {
+      "triangles": 1998,
+      "vertices": 1001,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -114.0,
+          -73.53910827636719
+        ],
+        [
+          -80.61016845703125,
+          80.61016845703125
+        ],
+        [
+          0.0,
+          15.0
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 1001,
+          "bounds_mm": [
+            [
+              -114.0,
+              -73.53910827636719
+            ],
+            [
+              -80.61016845703125,
+              80.61016845703125
+            ],
+            [
+              0.0,
+              15.0
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "8e6b9ea60c52496765bf34f6dc245e5cdf3d7bdbc188108995038833db12f3f9",
+      "stl_sha256": "1c4b2c967f2c8151ef4002d602874eb595b7d723b01d6422abbb9dd8535f56f7",
+      "support_by_facet_geometry": "NONE",
+      "unsupported_roofs_or_bridges": 0,
+      "maximum_overhang_from_vertical_deg": 44.99969550611527,
+      "sub_micron_rounding_slivers": 0,
+      "slicer_toolpaths": "PENDING; no compatible slicer installed",
+      "file": "build/antenna-reva-print/frame-quadrant-1.stl",
+      "view": "frame_quadrant",
+      "segment": 1
+    },
+    {
+      "triangles": 3258,
+      "vertices": 1627,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -80.61016845703125,
+          80.61016845703125
+        ],
+        [
+          -114.0,
+          -73.53910827636719
+        ],
+        [
+          0.0,
+          15.0
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 1627,
+          "bounds_mm": [
+            [
+              -80.61016845703125,
+              80.61016845703125
+            ],
+            [
+              -114.0,
+              -73.53910827636719
+            ],
+            [
+              0.0,
+              15.0
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "0867112efca2cb13ecb1c4ada04732126460dc460b2bef0492f19a899bb07307",
+      "stl_sha256": "69449395d09e28896fae5861ec65efa488ed3d46a05ec866dac89aa7f4eb8e8f",
+      "support_by_facet_geometry": "NONE",
+      "unsupported_roofs_or_bridges": 0,
+      "maximum_overhang_from_vertical_deg": 44.99969550611527,
+      "sub_micron_rounding_slivers": 0,
+      "slicer_toolpaths": "PENDING; no compatible slicer installed",
+      "file": "build/antenna-reva-print/frame-quadrant-2.stl",
+      "view": "frame_quadrant",
+      "segment": 2
+    },
+    {
+      "triangles": 1998,
+      "vertices": 1001,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          73.53910827636719,
+          114.0
+        ],
+        [
+          -80.61016845703125,
+          80.61016845703125
+        ],
+        [
+          0.0,
+          15.0
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 1001,
+          "bounds_mm": [
+            [
+              73.53910827636719,
+              114.0
+            ],
+            [
+              -80.61016845703125,
+              80.61016845703125
+            ],
+            [
+              0.0,
+              15.0
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "414d91ece4435a299caa244a69a56d1f03cda1d968aaaea2aa94a3a70e3b63c6",
+      "stl_sha256": "502f51195d5e0c74e15ed13d69e9f2336299398be5d512626d670872fabbf7fa",
+      "support_by_facet_geometry": "NONE",
+      "unsupported_roofs_or_bridges": 0,
+      "maximum_overhang_from_vertical_deg": 44.99969550611527,
+      "sub_micron_rounding_slivers": 0,
+      "slicer_toolpaths": "PENDING; no compatible slicer installed",
+      "file": "build/antenna-reva-print/frame-quadrant-3.stl",
+      "view": "frame_quadrant",
+      "segment": 3
+    },
+    {
+      "triangles": 3014,
+      "vertices": 1509,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -80.61016845703125,
+          80.61016845703125
+        ],
+        [
+          -114.0,
+          -73.53910827636719
+        ],
+        [
+          0.0,
+          7.350000381469727
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 1509,
+          "bounds_mm": [
+            [
+              -80.61016845703125,
+              80.61016845703125
+            ],
+            [
+              -114.0,
+              -73.53910827636719
+            ],
+            [
+              0.0,
+              7.350000381469727
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "fdb4e534b1a550101f7db793d63f201280cb2e4b20c1dcb82453f4ddd64c2615",
+      "stl_sha256": "e6a3bad888dd4db52a1d61f417448883242cbb7324ce83dc411502750d436909",
+      "support_by_facet_geometry": "NONE",
+      "unsupported_roofs_or_bridges": 0,
+      "maximum_overhang_from_vertical_deg": 44.99914908785513,
+      "sub_micron_rounding_slivers": 0,
+      "slicer_toolpaths": "PENDING; no compatible slicer installed",
+      "file": "build/antenna-reva-print/cover-quadrant-0.stl",
+      "view": "antenna_cover_quadrant",
+      "segment": 0
+    },
+    {
+      "triangles": 2564,
+      "vertices": 1284,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -114.0,
+          -73.53910827636719
+        ],
+        [
+          -80.61016845703125,
+          80.61016845703125
+        ],
+        [
+          0.0,
+          7.350000381469727
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 1284,
+          "bounds_mm": [
+            [
+              -114.0,
+              -73.53910827636719
+            ],
+            [
+              -80.61016845703125,
+              80.61016845703125
+            ],
+            [
+              0.0,
+              7.350000381469727
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "81237785b7a4f862e3b13bb14370f7a0237b4a745521bd8d0e76a8c983f6a54f",
+      "stl_sha256": "ca8f0bb11843c0547bed2ba10477ee49de140ccdccef6d634039748d21ad7cc1",
+      "support_by_facet_geometry": "NONE",
+      "unsupported_roofs_or_bridges": 0,
+      "maximum_overhang_from_vertical_deg": 44.99914908785513,
+      "sub_micron_rounding_slivers": 0,
+      "slicer_toolpaths": "PENDING; no compatible slicer installed",
+      "file": "build/antenna-reva-print/cover-quadrant-1.stl",
+      "view": "antenna_cover_quadrant",
+      "segment": 1
+    },
+    {
+      "triangles": 2796,
+      "vertices": 1400,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -80.61016845703125,
+          80.61016845703125
+        ],
+        [
+          73.53910827636719,
+          114.0
+        ],
+        [
+          0.0,
+          7.350000381469727
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 1400,
+          "bounds_mm": [
+            [
+              -80.61016845703125,
+              80.61016845703125
+            ],
+            [
+              73.53910827636719,
+              114.0
+            ],
+            [
+              0.0,
+              7.350000381469727
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "89f401b5b683400c350d3af9db3ecb4b05cb90021c6098aede8eaf29dbdc6906",
+      "stl_sha256": "4439e283b0e3c6a7e8dcf9dff15de3d9583b338852042effbee86edbf4612cae",
+      "support_by_facet_geometry": "NONE",
+      "unsupported_roofs_or_bridges": 0,
+      "maximum_overhang_from_vertical_deg": 44.99914908785513,
+      "sub_micron_rounding_slivers": 0,
+      "slicer_toolpaths": "PENDING; no compatible slicer installed",
+      "file": "build/antenna-reva-print/cover-quadrant-2.stl",
+      "view": "antenna_cover_quadrant",
+      "segment": 2
+    },
+    {
+      "triangles": 2564,
+      "vertices": 1284,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          73.53910827636719,
+          114.0
+        ],
+        [
+          -80.61016845703125,
+          80.61016845703125
+        ],
+        [
+          0.0,
+          7.350000381469727
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 1284,
+          "bounds_mm": [
+            [
+              73.53910827636719,
+              114.0
+            ],
+            [
+              -80.61016845703125,
+              80.61016845703125
+            ],
+            [
+              0.0,
+              7.350000381469727
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "a5f2aa9ef5e1210bcd238275b5c5d6fae9cddbb50a4e35573867cc22daa221e1",
+      "stl_sha256": "4104fdea50f492ebd2796e520444554868705c71cefe971dccc63660501e025d",
+      "support_by_facet_geometry": "NONE",
+      "unsupported_roofs_or_bridges": 0,
+      "maximum_overhang_from_vertical_deg": 44.99914908785513,
+      "sub_micron_rounding_slivers": 0,
+      "slicer_toolpaths": "PENDING; no compatible slicer installed",
+      "file": "build/antenna-reva-print/cover-quadrant-3.stl",
+      "view": "antenna_cover_quadrant",
+      "segment": 3
+    }
+  ]
+}

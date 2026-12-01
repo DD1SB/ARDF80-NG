@@ -1,0 +1,8 @@
+{
+  "source_board_sha256": "04c29b725c571d3303bf94821b6caac3870f12fd8ed3bbdf8434d15da3da7a76",
+  "fabrication_archive": "hardware/fabrication/rev-a/ARDF80-NG_RevA_Gerbers.zip",
+  "Gerber_drill_archive_BOM_CPL_assembly_STEP_schematic_generated": true,
+  "prototype": true,
+  "hardware_validation_pending": true,
+  "supplier_submission": false
+}

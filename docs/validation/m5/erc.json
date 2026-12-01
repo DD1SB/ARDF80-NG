@@ -1,0 +1,61 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-08T10:49:04",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/fc39af63-8aab-5e9e-be02-2e395778c159",
+            "violations": [
+                {
+                    "description": "Assigned footprint () doesn't match footprint filters (Potentiometer*)",
+                    "items": [
+                        {
+                            "description": "Symbol RV1 [R_Potentiometer]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 1.6764
+                            },
+                            "uuid": "207ba785-9d01-5b6e-924b-8af3447ac38f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                }
+            ]
+        },
+        {
+            "path": "/01 Power/",
+            "uuid_path": "/fc39af63-8aab-5e9e-be02-2e395778c159/3e0577de-b9db-5050-89e0-7c9ea8e0aab4",
+            "violations": []
+        },
+        {
+            "path": "/02 Loop / momentary V-R sense/",
+            "uuid_path": "/fc39af63-8aab-5e9e-be02-2e395778c159/4bb287d7-2f41-5ae9-92af-befd30f5749c",
+            "violations": []
+        },
+        {
+            "path": "/03 Analog VFO / quadrature clock/",
+            "uuid_path": "/fc39af63-8aab-5e9e-be02-2e395778c159/d20af1e9-2f56-5a17-bda3-ec127de58ff5",
+            "violations": []
+        },
+        {
+            "path": "/04 QSD / attenuation / I-Q preamp/",
+            "uuid_path": "/fc39af63-8aab-5e9e-be02-2e395778c159/8ce769aa-a2a3-5b23-9cc5-2320e6562db7",
+            "violations": []
+        },
+        {
+            "path": "/05 Fixed phasing / audio / headphone/",
+            "uuid_path": "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c",
+            "violations": []
+        }
+    ],
+    "source": "ardf80-ng.kicad_sch"
+}

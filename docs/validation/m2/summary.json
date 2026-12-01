@@ -1,0 +1,19 @@
+{
+  "kicad_version": "10.0.6",
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "erc_exclusions": 0,
+  "disabled_erc_checks": 0,
+  "schematic_sheets": 6,
+  "components_including_test_pads": 63,
+  "m2_components_including_test_pads": 27,
+  "m1_power_unchanged": true,
+  "m1_connectivity_unchanged": true,
+  "reference_files_verified": 5,
+  "reference_unchanged": true,
+  "connectivity_audit": "passed",
+  "footprint_pin_coverage": "passed",
+  "clock_and_audio": "interfaces/placeholders only; zero components",
+  "pcb": "unchanged M1 empty native foundation",
+  "calculations": "conditional resonance/coupling/RC/ideal loading estimates; no RF performance claim"
+}

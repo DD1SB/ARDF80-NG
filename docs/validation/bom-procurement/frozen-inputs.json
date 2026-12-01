@@ -1,0 +1,1745 @@
+{
+  "base_commit": "dace0f5ec681bb2fa9d802449b21e87b9e6137a4",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "db73b0add7f0d36e64854c2f62a5bb237943094290e35055b9a4c816e597a7ae",
+      "git_blob": "079ec53769f078103abce56bfc0cbe9a0c663a30"
+    },
+    {
+      "path": "README.md",
+      "sha256": "5c158099200a6f532764c0bcf0baf1a621d05ab14966f0a5864286e5f87f615d",
+      "git_blob": "795c5419cab97dbcd1a87426fca9715d69800dd4"
+    },
+    {
+      "path": "codex/KICAD_IMPLEMENTATION.md",
+      "sha256": "2ef0f164435230251d341feb4468b2a0eb3ee3b7a1b3049abba3badf09f01ee2",
+      "git_blob": "04fd4eb62aab4619d3250a0bac3872690c768d3b"
+    },
+    {
+      "path": "docs/ACCEPTANCE_REVA.md",
+      "sha256": "23c8c9e863813ecbcb2c89be182b37d8d9fcd3722ac409b2cac910fb18f5ce2e",
+      "git_blob": "cb17b44fa4061ee3bc4272785bd8898c07065dd7"
+    },
+    {
+      "path": "docs/BRINGUP_REVA.md",
+      "sha256": "e10297dd6a233149c60f368ea4acef6cb2cd37aa96912709b83a62856f2cc4da",
+      "git_blob": "3a4d01e963a897d242e54d104dde6b2b9e3c9529"
+    },
+    {
+      "path": "docs/DESIGN.md",
+      "sha256": "8a4b103fc1e245e12c707adf95a0462e897796fea508492a5d56b4e2dade444e",
+      "git_blob": "186096ad67c0a1fc77410ee4c651dae5ba4adfac"
+    },
+    {
+      "path": "docs/MILESTONE_1.md",
+      "sha256": "6bf36b5d4b1695432a2aaf839cb6423c3d2f2d778b2d06765c3abfa239eba6ea",
+      "git_blob": "52bb3864248ca3d48a6db53d745c4915cbd22b6d"
+    },
+    {
+      "path": "docs/MILESTONE_2.md",
+      "sha256": "4a027af3a519857081624e9b4526af943c6b89bf21c2fdad748d2936d1394da2",
+      "git_blob": "800f723a0532b25e1161cfa41c630eb712a574dc"
+    },
+    {
+      "path": "docs/MILESTONE_3.md",
+      "sha256": "1a932a5d146ca1ca2d0a06f5cfe4f2901e9949949f88ff89f69695f46456f985",
+      "git_blob": "48a5f289da53754e3789041b2a41cc002aa2d74f"
+    },
+    {
+      "path": "docs/MILESTONE_4.md",
+      "sha256": "fdc1bec9ecd08573c65c2c6944bf7cec9b0295d7153654fd1d4ae4e16c088f76",
+      "git_blob": "496fd396bd25850d8e0e1df16ad7b0b4095b2c72"
+    },
+    {
+      "path": "docs/MILESTONE_5.md",
+      "sha256": "e8fc1fe2c7405e42c92f696584d6406083a64fb4b2a4b99598b2239f1853276c",
+      "git_blob": "b66cdc60e1dab8849732674ceb98dfecd5896fbf"
+    },
+    {
+      "path": "docs/MILESTONE_6.md",
+      "sha256": "af32e5f6743503977813007019e9f6cc710fe4e89e3175af4898796f838ace0f",
+      "git_blob": "c9990b1557f47164fdaee6b28af73b74d4fa2925"
+    },
+    {
+      "path": "docs/MILESTONE_7A.md",
+      "sha256": "8dc98bfbf6cc7fce2c59ef3416bb83923dfb4eaf19345b39ebdb9eb1060520da",
+      "git_blob": "1d46b4b9b5a5af9c81c355622227e6291ab33ed8"
+    },
+    {
+      "path": "docs/MILESTONE_7B.md",
+      "sha256": "a8ecd9bb952f597895defa296af96fbee3449f76768a6c713e941130cf65d4ca",
+      "git_blob": "de7f6c4aa0fb0ee9bf1afee2c5cf7b10342f74fb"
+    },
+    {
+      "path": "docs/MILESTONE_7C.md",
+      "sha256": "0ab5b4cc28f904c1b7cde5558fa17b5b59c0f9a47feea70fb8e9ce9f6699783b",
+      "git_blob": "39e5e67dc98ae9eacc45c2a20cfc9b0d3f2b4e78"
+    },
+    {
+      "path": "docs/POWER.md",
+      "sha256": "58ae9e714b1b01de81a73f72ee0fdece11ddde1211179c75f12059f4c5326f7c",
+      "git_blob": "b8f73481005a34760aa6d4c45deb0c01ccfa0f27"
+    },
+    {
+      "path": "docs/design_state.json",
+      "sha256": "536c5639311cce722cc7eaf836412fd523ea6bd18d5c648085ae7f35028039ce",
+      "git_blob": "46ec3d14791ebc93f66639d636113879ab3c866b"
+    },
+    {
+      "path": "docs/validation/body-orientation/README.md",
+      "sha256": "250e9aed7c1a3a1afa6f0aa989d5d9bcc9a594ec537007a1b477503c65109199",
+      "git_blob": "82dc0d11c1a8fdf3da1adf46afedc7f77ae50fbe"
+    },
+    {
+      "path": "docs/validation/body-orientation/alignment_cables.log",
+      "sha256": "8229f1a4c55ddbe3ac8ef275cad806edc933d97ded7120bd700200e9d3d9fdd0",
+      "git_blob": "e79438675c5667d93f7758445182064f5c251ba7"
+    },
+    {
+      "path": "docs/validation/body-orientation/battery_cables.log",
+      "sha256": "cb7e37a653569dd867ab58fc8d5455ff0a890c9cc3d6e74d0884964493013f93",
+      "git_blob": "f82f306942f10cd03668066666e629020f416f8a"
+    },
+    {
+      "path": "docs/validation/body-orientation/battery_lift_forks.log",
+      "sha256": "656eb65af47daa5df5dea90b579fcbd798d1ae1d29ec08d827452154b8678c67",
+      "git_blob": "f2ae168448b841b57022ff216adf29494fdc55bc"
+    },
+    {
+      "path": "docs/validation/body-orientation/debug.png",
+      "sha256": "5bd91a94d211f8ba9ca8f284c44a9defc1a7695498fc24fad818fd3096706c76",
+      "git_blob": "e81fc914b31e6a40893d650dc09007d4165c69c6"
+    },
+    {
+      "path": "docs/validation/body-orientation/fork_body_interior.log",
+      "sha256": "273e6ce41a7dc5de187a31075bae35cb0b8b403e1d312cdc039474e4febf8454",
+      "git_blob": "a5646079e8c4fdeaa74122fbffebf5680b25f1fe"
+    },
+    {
+      "path": "docs/validation/body-orientation/fork_cable_clearance.log",
+      "sha256": "827154d3f32b8d9d12be83944ec85b8e470a52be15c7470d78a226ae1f72fdf5",
+      "git_blob": "9b14bf4d4e2f14ff72f6463fd27b0d2b39f4d87c"
+    },
+    {
+      "path": "docs/validation/body-orientation/fork_plug_tools.log",
+      "sha256": "4174d68095e2ac59f4d07265dc20685c39f719b90a5a171e1b4e06521d2b72bb",
+      "git_blob": "0ea091de472d8fe2927fe9bb3600e510e23edede"
+    },
+    {
+      "path": "docs/validation/body-orientation/frame_cables.log",
+      "sha256": "6eda834c1cc15e6f9c5f9ae6306f3883163ddbb6269f2b1e78c81be7c218b8e7",
+      "git_blob": "3ad60271d18b62d88425117f9b2dc6bf2815f786"
+    },
+    {
+      "path": "docs/validation/body-orientation/normal-open-side.png",
+      "sha256": "0d9e99c9ee8d5f5b8c6da0829b3b4decc5dd47383f27d8a78266eb0bb609d278",
+      "git_blob": "d2ec67531b6d0d2f9cfd5abedaec779a36b28f1b"
+    },
+    {
+      "path": "docs/validation/body-orientation/normal.png",
+      "sha256": "516b5cecd7df91d5dab54edb5754f57a2c0493685a1e946dedd8631fe1de3b72",
+      "git_blob": "b3c307bcfca1470996a9a5c3638d66254adb325f"
+    },
+    {
+      "path": "docs/validation/body-orientation/render-review.json",
+      "sha256": "351a9e847324ef94cfeb7a828b051fdc55ebeb64359bfe3b24d90687015eff6c",
+      "git_blob": "c7435d5341777aed0b94a8c8b0af2ae0283a5864"
+    },
+    {
+      "path": "docs/validation/body-orientation/review.json",
+      "sha256": "68be0a33aeb89dd861f004abe87b488e72e28134e4ec8a1fa2a0a64ffecdbe4f",
+      "git_blob": "f01559f624e190385a479d9f5f155d03f5521256"
+    },
+    {
+      "path": "docs/validation/body-orientation/sleeve_cables.log",
+      "sha256": "738ed9df60a260282aa12ce817acb2418d0ac61785cc039ad5bfdb8b0fe40ead",
+      "git_blob": "39052440840519f8ef7533380f54e5700e7cce59"
+    },
+    {
+      "path": "docs/validation/body-orientation/vr_button_cables.log",
+      "sha256": "22cb5377a27e5bf6cb3370d98d1528b5e3eb24d3031d765476aae3d3b9eff805",
+      "git_blob": "fd489c5c21128608e74f18217e1a29e156fbae70"
+    },
+    {
+      "path": "docs/validation/body-orientation/winding_grooves_cables.log",
+      "sha256": "9c02bb4c21569682253596780eb12b19c8c7f5eb42361dab84790ecf8e5dce45",
+      "git_blob": "8da35397ef2ce57784cf2a72acfe790a9455aa3e"
+    },
+    {
+      "path": "docs/validation/m1/BOM_M1.csv",
+      "sha256": "4114558ec08653ae33164de8338390f910f1a7a4c133f16c8436779c7198344c",
+      "git_blob": "a70b9e67a2c308b50c92721bff4eaf6c8ff95c47"
+    },
+    {
+      "path": "docs/validation/m1/erc.json",
+      "sha256": "e8536d5b87ee1e3c5a31b034c3515b6c031146d3f1b8adca2e71e3df47459e02",
+      "git_blob": "1ab50c8a2a2facb39c9f4e5635009407f1c82e3d"
+    },
+    {
+      "path": "docs/validation/m1/erc.rpt",
+      "sha256": "de6892d86947551d83d9c084b83324c1ac35206997b23f233b209dcaafdc2b39",
+      "git_blob": "54ae013cd38c63453705a1dd35220b751f50a145"
+    },
+    {
+      "path": "docs/validation/m1/netlist.xml",
+      "sha256": "8052a6b034769a9157bdf09bbfc4f94cfbd718b57a3f5bc4a3fcf2c1219b74cc",
+      "git_blob": "0687b31a62869b44bceeba99b141e3df3d2705a9"
+    },
+    {
+      "path": "docs/validation/m1/schematic.pdf",
+      "sha256": "1d59915a14d9db06239d40f773938029ab273af936e5b86e359214f9b9ee4f12",
+      "git_blob": "2452de0568146c4ec55937fd5112d1a335363a16"
+    },
+    {
+      "path": "docs/validation/m1/summary.json",
+      "sha256": "e6f6eb82092ab26dbcd4212ceeed677b8ed5c09a638ff50d2d3f1998b68cf622",
+      "git_blob": "40cb331fd9a4e765d48cd9ba1da6841faeba2694"
+    },
+    {
+      "path": "docs/validation/m2/BOM_M2.csv",
+      "sha256": "ab31d3066fa8d89e185d4dd4b39f2a3d724f6ff975906491e9c54492757dfd14",
+      "git_blob": "93e99d3eda742c230c6a9068851682d0bc410073"
+    },
+    {
+      "path": "docs/validation/m2/calculations.json",
+      "sha256": "03553f2c097b1f1cd45b3a4c2319d035b76b81518464f4907891fb68a64d2404",
+      "git_blob": "5e74ce1ae72c22ca0a4f67af3e869ea27d54718d"
+    },
+    {
+      "path": "docs/validation/m2/erc.json",
+      "sha256": "7d72ec58a2d8fc3813ffdceb643ad6a0554fef21537ee6ac3585676fe9729886",
+      "git_blob": "cc7d0fbb1bab42a44044916b2c6e266562159d03"
+    },
+    {
+      "path": "docs/validation/m2/erc.rpt",
+      "sha256": "c549a7529c7a99f0ef55002a4741e787db32147f036f34f7ed110ccd2e11bb20",
+      "git_blob": "3e0353e06e11e511b96b53199acde94e673ae6a5"
+    },
+    {
+      "path": "docs/validation/m2/netlist.xml",
+      "sha256": "7ea55fff85f03d20e494dab5648c34f9e72ec45a1671133a72234ea6f7f17fba",
+      "git_blob": "ac66845028ab61c8d37ccd62981d33d7566817aa"
+    },
+    {
+      "path": "docs/validation/m2/schematic.pdf",
+      "sha256": "11707c341a334a86ee38b198c75c105a10c9990fdaa3c1847fdce40564109506",
+      "git_blob": "2d7a5dabf0f07fec6c8c58645bbf16d59ca0305c"
+    },
+    {
+      "path": "docs/validation/m2/summary.json",
+      "sha256": "a79e002d956789f558fbd8e98c3b0c7afff9b3a9cbeed0f9ecf51457e121685c",
+      "git_blob": "2a3ce87327ad257c45efeca060e0e877780d799c"
+    },
+    {
+      "path": "docs/validation/m3/BOM_M3.csv",
+      "sha256": "7a6c675a32bfbb53aed72ecfc9a618bfe5112e21ebe48fd0d42ff83a158a0b8f",
+      "git_blob": "4b87cbf4144ff112d6e8597c0feb171ef675cbfd"
+    },
+    {
+      "path": "docs/validation/m3/calculations.json",
+      "sha256": "0c5048886948f850f6defa375d3661797c40fef40940fbabed809bcdbde268e4",
+      "git_blob": "840bcb8ecc960a5cfd9177db63879c9c5cbbd14b"
+    },
+    {
+      "path": "docs/validation/m3/erc.json",
+      "sha256": "1e265e74708b5961c89c7b2523c0a83c06ac8d511d215d7ced635f9b180e5cd9",
+      "git_blob": "abe58be1a2ba76b4597f9c337d17ef5a83b62db2"
+    },
+    {
+      "path": "docs/validation/m3/erc.rpt",
+      "sha256": "16fa45b41bd9549a99bfcc76ddac63be5911b6bc75417e7e302820e7a7c6b4ba",
+      "git_blob": "121dc3f855e2f8c74d13046f790c713c2ea17f28"
+    },
+    {
+      "path": "docs/validation/m3/netlist.xml",
+      "sha256": "b9c72d8daea5ca04128390cac7c5b3dbb2d2a75614482ff26de33a83afaa5fe7",
+      "git_blob": "6b2c384633588b995a5375d4588fdd1d08829539"
+    },
+    {
+      "path": "docs/validation/m3/schematic.pdf",
+      "sha256": "4b4e115f837a123dcc4376bb99bf2827addefab023431f1eaa23182161e49a11",
+      "git_blob": "f4b870d2bcf98c3cf9450b09ca61e1bcfa43fc7c"
+    },
+    {
+      "path": "docs/validation/m3/spice_summary.json",
+      "sha256": "f25bf39619b535628c11f625e12650aaf85a4d5b8544e43961d211634fcfd8b4",
+      "git_blob": "e2c9bf2e428271aa7c91f582d92bb711ceedfa4d"
+    },
+    {
+      "path": "docs/validation/m3/summary.json",
+      "sha256": "4b1cbc1697047bd73daa9ecfe77f2f1718a59173ebab2787e52a03329ddd7632",
+      "git_blob": "634322dd4f21f911f92c7b589d69be8bd9e30cf9"
+    },
+    {
+      "path": "docs/validation/m4/BOM_M4.csv",
+      "sha256": "de44fb05e26206ace2a375f0ed47f6de0b8cf8e2e94c20ae1b6a2f500fe139ab",
+      "git_blob": "067486c401bcefceb36f95bab08406e40a279f2a"
+    },
+    {
+      "path": "docs/validation/m4/calculations.json",
+      "sha256": "5250a63f9c6252c296d827bf064953c4413597416c86c2d976174ab87c0c9a5f",
+      "git_blob": "a228b26a05be13d1c17b92934e94f87057c4dfc4"
+    },
+    {
+      "path": "docs/validation/m4/erc.json",
+      "sha256": "83dd864964e974c18bfd8d0c3624e0e8aed488cae3b8b523cad8d7d3dceda8ba",
+      "git_blob": "89211c294369d4392f0923a9df39852103ab83ae"
+    },
+    {
+      "path": "docs/validation/m4/erc.rpt",
+      "sha256": "e709215977c79ae8071d818813fa0ba1745e4cd851c9c2c35297732e4e2f31c8",
+      "git_blob": "c048aef2c66e12694648e3e9143499ea67f884ec"
+    },
+    {
+      "path": "docs/validation/m4/netlist.xml",
+      "sha256": "568e91e8ec61103c66fe72c87b9b1d23b0807a2dd8e4fb499a0610fcdb028c45",
+      "git_blob": "d9fc1896a45771706198253b7c5f59e1723eabe7"
+    },
+    {
+      "path": "docs/validation/m4/schematic.pdf",
+      "sha256": "15420d721ff574976c2dacf660750cf48647e8ea67b9a47cb1a21f54266d29d8",
+      "git_blob": "b870a232039af6535616f26f9e65728400e4dde5"
+    },
+    {
+      "path": "docs/validation/m4/summary.json",
+      "sha256": "b119c238198db1bfd6d4f1949f91e4498055947639fdda14369c385e852530df",
+      "git_blob": "0c71a19f32c9411547137453fc6590b3cff5032c"
+    },
+    {
+      "path": "docs/validation/m5/BOM_M5.csv",
+      "sha256": "8ecdaee1feaef2b40d72cf65c74140472057681425b4a42c4355ee642c506945",
+      "git_blob": "46b9f1060c9f40f1650ea22fae9dfea8621177ec"
+    },
+    {
+      "path": "docs/validation/m5/calculations.json",
+      "sha256": "2a36bc0cd85ebe88326f20c43aee08f843a806706005ff35a985391ae6427a58",
+      "git_blob": "f00fdef84f3354f46b651f9847a30540049c13e1"
+    },
+    {
+      "path": "docs/validation/m5/erc.json",
+      "sha256": "127cd09e09d452bdfd288b985442ff20e7537f2a934912f96b8ebdee0e147d00",
+      "git_blob": "f4303707862bd4f4f3535b6e48cb62768a747313"
+    },
+    {
+      "path": "docs/validation/m5/erc.rpt",
+      "sha256": "0f149f6eb13f2dbb7ed1cb8d9010c16ea2d596b435c5cb05b5e02f91b6480910",
+      "git_blob": "5373f8205f9e2cce13e175e22672a96274eb0951"
+    },
+    {
+      "path": "docs/validation/m5/netlist.xml",
+      "sha256": "bd3b833bdc5e678b394d27a2a6c37a963be9f383ae9c84cf9f8d018969dfbe8b",
+      "git_blob": "f4dbea5144a6c3aa4088ce9085fa9efd9225b1fa"
+    },
+    {
+      "path": "docs/validation/m5/review.json",
+      "sha256": "41392cf869d5c8427cc245aee0146acc046f595da74bafb73af50e32d95d57a5",
+      "git_blob": "8016fb134a36b61349bba36eba84a88bf13d3a95"
+    },
+    {
+      "path": "docs/validation/m5/schematic.pdf",
+      "sha256": "e45a2b605d06448bfe9ce93f4f7345ccc7891fc90e6a645446a7f801eff0c6a2",
+      "git_blob": "b4acae1ad6404b8c0bda8b5ec56f1fe6689b49b7"
+    },
+    {
+      "path": "docs/validation/m5/summary.json",
+      "sha256": "0d3450eccd55c593b8f74244d15a2ed880be058028517a15b0e0b82148c782fa",
+      "git_blob": "c60015668040b5ba59141062b579887573b46e4b"
+    },
+    {
+      "path": "docs/validation/m6-correction/BOM_M6.csv",
+      "sha256": "07a715fe72207b78d01da2662159df4fda630d88c4c6b3ba30258cd5a336c6ba",
+      "git_blob": "f90fecd643ea4c112a2ddadcef7f04c8df0ada57"
+    },
+    {
+      "path": "docs/validation/m6-correction/board-3d.png",
+      "sha256": "5b74f92d1b959ae8cbbfaac9de85277b35ab35721cb91a369f3c7f370f24291a",
+      "git_blob": "33c85a2d9950bc606e49c8af055afd302c460f2e"
+    },
+    {
+      "path": "docs/validation/m6-correction/board.step",
+      "sha256": "320332cba4222375e5a77cbad7cd1659717b14f3ebb27cf8d9ceb2d028f90eb9",
+      "git_blob": "7b983d505692f6ac77d5ace0d8c7953709a061a5"
+    },
+    {
+      "path": "docs/validation/m6-correction/calculations.json",
+      "sha256": "37fb717a54933f0c99ef5e68aa27203dc5c57bc72b1b8264735b9d67ca7a44de",
+      "git_blob": "db7a1e434b14b188b5b16474ba6702a0e421583a"
+    },
+    {
+      "path": "docs/validation/m6-correction/closed-grip-review.png",
+      "sha256": "5e38631d4e336ea8c864f2754f765f5f851c4a80569415182f984e8aa869b991",
+      "git_blob": "19490e7cfb12f3ee305b56927a6343d9c9d7e84e"
+    },
+    {
+      "path": "docs/validation/m6-correction/drc.json",
+      "sha256": "f1291446afcd5218c753bb03c2fe7be87705edb21af5073cbd0f6e239509986c",
+      "git_blob": "5474fc8d77beda9c508d91339656a9d623c2aa55"
+    },
+    {
+      "path": "docs/validation/m6-correction/drc.rpt",
+      "sha256": "f7983769386635803acf876c99e49f809c601e24fc71ef72d32f27f1fe6db963",
+      "git_blob": "0e25567fcafc0a90fab491d3c82a3eecdc965187"
+    },
+    {
+      "path": "docs/validation/m6-correction/erc.json",
+      "sha256": "534efa215f7e1f5e3a0c3435154dcba00d09a70fc166d6f4955ebdf343190919",
+      "git_blob": "f46fd68a8710710005ee3f02fcb58104703bf922"
+    },
+    {
+      "path": "docs/validation/m6-correction/erc.rpt",
+      "sha256": "a57da761a5822df14a4fa584ca0e3c6f867e300fb0a616c6c1ea82c6d5c519de",
+      "git_blob": "3cdaea8a5ffa7fbcbed4487c6a032a509859e125"
+    },
+    {
+      "path": "docs/validation/m6-correction/floorplan-back.svg",
+      "sha256": "c24a844c2bc6c7cd7c9df8731fde7376e313988eaecda7a3204103809cf6438f",
+      "git_blob": "5595c0d17b5dcfbc410a5e91861ff999a3f08d50"
+    },
+    {
+      "path": "docs/validation/m6-correction/floorplan-front.svg",
+      "sha256": "991a68175bdc2905f304f9af83870e84af6e40a9e08f1c148cbd83aeb6e1b96a",
+      "git_blob": "accaa857e06ee96f4d22ac57561fccb74a2de88e"
+    },
+    {
+      "path": "docs/validation/m6-correction/model-body-audit.json",
+      "sha256": "b37adeed3ec2e3adc13df5683e81ac418e9f06df378dbd323259ad5ede6e4464",
+      "git_blob": "9053f1dab6f9a4cf2d1668cbac90bcbd38d72afa"
+    },
+    {
+      "path": "docs/validation/m6-correction/netlist.xml",
+      "sha256": "626fd872ba7ebfa28d118ec5fdf208dc4b60138f1a693a7945b79bc888fbaa5d",
+      "git_blob": "d1c74fd0dcb5589ad928d1624bf5ce9d8de7e7c8"
+    },
+    {
+      "path": "docs/validation/m6-correction/placement.csv",
+      "sha256": "6eeb1dfb891d1242ac6c77e9375e31fef9195beed3e6d9bd8c15dfa65f182b3b",
+      "git_blob": "eb01046ec719804baf0089eaebe5a7d54ad2e4d3"
+    },
+    {
+      "path": "docs/validation/m6-correction/review.json",
+      "sha256": "b5ddcb3e0b21ca77e233ccea66fcee8947f57546730e73d3efcd34810515c988",
+      "git_blob": "78da5f8c4489fb59c032a30c9c382a3c4cd01773"
+    },
+    {
+      "path": "docs/validation/m6-correction/schematic.pdf",
+      "sha256": "8ea882087ece58b27f4672bad23008cc25a26b1f88b54cb972511a3300582155",
+      "git_blob": "35e9af78e7450de7b9f958b1f776d9f03e59941e"
+    },
+    {
+      "path": "docs/validation/m6-correction/source.sha256",
+      "sha256": "5099ee33253059a5f82632d0ff6202eb636bf775065f76ef63805910028c7aaa",
+      "git_blob": "d9a8fe607660d006a94ea21c5d9fb8d05544debc"
+    },
+    {
+      "path": "docs/validation/m6-correction/step-export.log",
+      "sha256": "a20986f00ba7cee741d62fabe51702fbedc329fc4d98e7a26eb1eb8693fcbf44",
+      "git_blob": "ee0eaaa84e02c827a451bbfe21364bcf877fef4d"
+    },
+    {
+      "path": "docs/validation/m6-correction/summary.json",
+      "sha256": "58a8c1c6a973e16d53d7ef938a050ac38ae74e291a0a474186a9bfdb082a5b5b",
+      "git_blob": "1c488e2b68cc8020daa12dc74b4eed17893f090f"
+    },
+    {
+      "path": "docs/validation/m6/BOM_M6.csv",
+      "sha256": "039d328a1e203d102a9e11874400892a9f8efbf79fb731831547da0720690599",
+      "git_blob": "2826ffb87f4dcd8549410c3a541363eef756273a"
+    },
+    {
+      "path": "docs/validation/m6/board-3d.png",
+      "sha256": "e22e2b968f4f2349c4f133724af10d58b7cd9418fe3d7e0440329c7c3a9aabaa",
+      "git_blob": "49a2786fa0b4008a38ee3ba55e15ea1244274b99"
+    },
+    {
+      "path": "docs/validation/m6/board.step",
+      "sha256": "17601d3a68987b71f692b68744ff97c6f5580b6a82cdfc79b7d49e7f84a535e1",
+      "git_blob": "fb63dd15fb7487e58a208774265ef9aa45629049"
+    },
+    {
+      "path": "docs/validation/m6/calculations.json",
+      "sha256": "a24fd1035deb13e8e9efd90774c20c55b6b9bf66d29127bc924163cd2b5640f6",
+      "git_blob": "1799f1577c45055d29ecec513ab9c610583a5573"
+    },
+    {
+      "path": "docs/validation/m6/drc.json",
+      "sha256": "43b94c9a1b94f8758dd53523c3b64fbccf9f676f98477357169a7422652166be",
+      "git_blob": "11f0de336318dc3193441c1fa313cbee45e8fceb"
+    },
+    {
+      "path": "docs/validation/m6/drc.rpt",
+      "sha256": "257f626c279bc256b5be493d67a8e96f77d261525d200e5480caa579ba6a74f2",
+      "git_blob": "e319526317809fb408426d0f7d788f5a09d721d3"
+    },
+    {
+      "path": "docs/validation/m6/erc.json",
+      "sha256": "ba06211fe5b0d7e81d7ec9206abf58823f682a80430f34a7d5628c2a3a9186bf",
+      "git_blob": "c1733c0257872f0f0fe6dd31c27ad74229330e36"
+    },
+    {
+      "path": "docs/validation/m6/erc.rpt",
+      "sha256": "a5074f188c34a54d25f1a1cd497ab0983bf84b7f4e4100d22f20e3479b8044c7",
+      "git_blob": "1836eb1de09c7a79e5c9e432626b6a60267e2d23"
+    },
+    {
+      "path": "docs/validation/m6/floorplan-back.svg",
+      "sha256": "68d597a5955a3c7d6ceaad82a685413600b67fffe0f97c11777b26f3e986c494",
+      "git_blob": "efcaf40ba92616e5184b289e878858216e8960f9"
+    },
+    {
+      "path": "docs/validation/m6/floorplan-front.svg",
+      "sha256": "5bafbf02250cd010099c27063070a72c0ab2ca64359f6fa58dbde38e2a378d02",
+      "git_blob": "c8abdf41b40a082f102e1895199df8808dc3726e"
+    },
+    {
+      "path": "docs/validation/m6/model-body-audit.json",
+      "sha256": "133a4c4e18b9c65a0d6d83e927658713a014dd798eacd8d5d6f1656134097e26",
+      "git_blob": "2029d805e6608b8c15c6903ca234094b90ce3fb5"
+    },
+    {
+      "path": "docs/validation/m6/netlist.xml",
+      "sha256": "f7f9fd580cc98b70d2e494ca3c785cd2e06157b6ee4f088cbcc04ad96afc23f7",
+      "git_blob": "e270419ee4e5e3c9646112e79338266e2da053cf"
+    },
+    {
+      "path": "docs/validation/m6/placement.csv",
+      "sha256": "cef132c00ecf84564a3b7c56434f3c7eea8cc8caf3fa6824e6edd4d841ae68be",
+      "git_blob": "ee400eaf0e98f26eb34ac2792ce6ad934eef5b6e"
+    },
+    {
+      "path": "docs/validation/m6/review.json",
+      "sha256": "f140477e56f163e0e3de914f432067d5232fc01f0fdc0b98d6b9a885a7bca74c",
+      "git_blob": "16e76bc25357e71bfded7ec89a1de0f883e7d8db"
+    },
+    {
+      "path": "docs/validation/m6/schematic.pdf",
+      "sha256": "1204cd1141a7b7edf4741d152c87c0565a3b50808d2bcc9dde621ddbd2660d92",
+      "git_blob": "530b12f50d613a2751e6036d796ad3e74f128ba3"
+    },
+    {
+      "path": "docs/validation/m6/source.sha256",
+      "sha256": "0c74d1838a1bcc90c9ee25fec86bd55a18b157dbb4f2044a5c3fa7c404cbe6ce",
+      "git_blob": "6f81b787346ac06c9e8c907ce8d7e8169cc4b504"
+    },
+    {
+      "path": "docs/validation/m6/step-export.log",
+      "sha256": "898db5054be02487d66279d32e8fdcb53a649bb4bd8d87a09d213d9716cd93dd",
+      "git_blob": "b8cf8203ab8ea90840c760a22e81d92b5ae2076b"
+    },
+    {
+      "path": "docs/validation/m6/summary.json",
+      "sha256": "d66b82858590b217e868ec4ef9dc8b4e18fdd37e4a3f271833d44573e29d6434",
+      "git_blob": "50e323e33c577bbfff69e57cdb69bd84792c43e1"
+    },
+    {
+      "path": "docs/validation/m7a/back-ground.pdf",
+      "sha256": "339f8f0b762c5b2cc14a2be102c22efd8a53a26d77f2a46ae0cba6c2003672b4",
+      "git_blob": "d2930d46f87069ffab8cce236081bc83d1528c16"
+    },
+    {
+      "path": "docs/validation/m7a/back-ground.png",
+      "sha256": "21cfa19c44ee6763256de6880c0c22dca9c40d63c818ccfb9186fe3fc65c7f21",
+      "git_blob": "375bc2f61ab3f1bfb6d26a616769a16e9460e6e5"
+    },
+    {
+      "path": "docs/validation/m7a/back-ground.svg",
+      "sha256": "4c7a9aa5361d5c53567f082cc9476fa255752e8ff1fb2730e7df626599cbd955",
+      "git_blob": "50352c681a2e3c9ad3d2744b50534f7a5aeb160d"
+    },
+    {
+      "path": "docs/validation/m7a/connectivity.json",
+      "sha256": "6ee35ecea6c78bb423bdc211a8bda7737fd9a373c866bcec5e54781f9766d4c2",
+      "git_blob": "cca8b58071d39a6bc99ff76b25d428edb883a7ba"
+    },
+    {
+      "path": "docs/validation/m7a/drc.json",
+      "sha256": "33668e0e239f0bc635311cca695a7272daf40edc3c7c4b2d88c265f21f5cf3c3",
+      "git_blob": "a3485b3f422072a50afe487cc3a21ad5cc0855e7"
+    },
+    {
+      "path": "docs/validation/m7a/drc.rpt",
+      "sha256": "a0649993fd6f7a09e402ad8c109d8b2d1561cbc3dd3529272316a03a6c5b4375",
+      "git_blob": "f4f6dac97372f61ceb68b01f4371ed9dce7d464a"
+    },
+    {
+      "path": "docs/validation/m7a/e-antenna-vr-closeup.png",
+      "sha256": "6e08410a21a2257d6ed06886cc6ddde0c653a2ce47b1451f82e33e733aab9dee",
+      "git_blob": "bf4d380dbc10c6d53e1b77e3203cf14183eb9e01"
+    },
+    {
+      "path": "docs/validation/m7a/erc.json",
+      "sha256": "93a0921f490e781570bbbd1b9a5c6ebc9e33dd06dfd222ef97e305b2291623a2",
+      "git_blob": "35fcf18f3f4de1a5c1b9ea1d5cbce3402516d8b1"
+    },
+    {
+      "path": "docs/validation/m7a/erc.rpt",
+      "sha256": "aa8cda9658621aee68558d63670c0ea2b9f84650ebf1bd8465d44203c7b8b784",
+      "git_blob": "349afb646aa17eba37e52b29d7b90db1ee928142"
+    },
+    {
+      "path": "docs/validation/m7a/front-copper.pdf",
+      "sha256": "5f3f86700c7557403c7047f9563fe9a96444ce0354dbe5dcbfb3316ef98e07a6",
+      "git_blob": "4be62bd3092cbfe5ed88f853c5aa8d942c0cae9e"
+    },
+    {
+      "path": "docs/validation/m7a/front-copper.png",
+      "sha256": "58533a20abc378083e5608c3460faa693b60728ae0b83eeb2064543ebe299f64",
+      "git_blob": "ed49cafc595a55e9bc627b3bd413a0eccd94c272"
+    },
+    {
+      "path": "docs/validation/m7a/front-copper.svg",
+      "sha256": "5892e2789f6dd6a8a9d95a4a4eb2a540790659d0979c06a8da9f38a352e6b25b",
+      "git_blob": "da793995e32640d4b69d4201b8bd0dc454e491d7"
+    },
+    {
+      "path": "docs/validation/m7a/local-placement-changes.json",
+      "sha256": "8c548335e5c2664d50f792b2704b8ff155364129ef48a523935696f85f4a5b7c",
+      "git_blob": "7280aeed7c44a91352a02914c063dbceef8df185"
+    },
+    {
+      "path": "docs/validation/m7a/loop-input-closeup.png",
+      "sha256": "eb70107c19a9fc16ff53b9acddab7d90c4ebbaee70e312143c00e466e9af9b31",
+      "git_blob": "a063e6b672ffb585edf97ae041e56cc3fa336059"
+    },
+    {
+      "path": "docs/validation/m7a/netlist.xml",
+      "sha256": "5e0c850b5e68c2bab4e5781cc058205427017ab434f2bb73333bbd0dd812dc2e",
+      "git_blob": "b1975fd57fc6fcb46cc1211204af05714d9da577"
+    },
+    {
+      "path": "docs/validation/m7a/reference.sha256",
+      "sha256": "bea0ac1e51f762c1cd5e56ffb28117b3f304864c76adf3f29e190a31c5ae7cc3",
+      "git_blob": "c2d574b25072e2bcebcdb429de97753fdd577cfa"
+    },
+    {
+      "path": "docs/validation/m7a/remaining-unrouted.csv",
+      "sha256": "5578234e05c9ddcdbfb958cf5cddd894f5e300c8bc270606f7ae2060353d5742",
+      "git_blob": "b87d1b6e99b93249817f8ade365693a5214da6e7"
+    },
+    {
+      "path": "docs/validation/m7a/remaining-unrouted.json",
+      "sha256": "d1e0daf14efd596065f02247f62adbc04de06e93679723065d7f49dc6e52bc25",
+      "git_blob": "b545af5423ee36001e98e25921453b9f2e9b27dd"
+    },
+    {
+      "path": "docs/validation/m7a/rf-qsd-closeup.png",
+      "sha256": "a31eec7079a1d00ed4de951fc3fcaa80c239bf77032421e06d743a7eca45eeda",
+      "git_blob": "34446e3e3e4d314ad872f9a9f97b9cb72adb0891"
+    },
+    {
+      "path": "docs/validation/m7a/routing-statistics.json",
+      "sha256": "bbc2f64df5c5860bc2998d29402f65f08ce9e91302d8deb6ef22e34ddede8ec5",
+      "git_blob": "0cc2b4c86153d2f0da13df9c25585ad766bac850"
+    },
+    {
+      "path": "docs/validation/m7a/source.sha256",
+      "sha256": "ac9005e84e9581bfa0fd815e94b2bde618badc154a38f57b7508fecdff0c256a",
+      "git_blob": "02db07b8ee4f75f970c2d3e9916dbd24cbfa81ef"
+    },
+    {
+      "path": "docs/validation/m7a/summary.json",
+      "sha256": "d05863eb553a5103f3e7a59dae1ce5cdfb5a0058e1cf933ba10ac78d7861c5b0",
+      "git_blob": "df25b765a2f605018eac3185b2f08d1d858a3399"
+    },
+    {
+      "path": "docs/validation/m7a/vfo-clock-closeup.png",
+      "sha256": "d913dae267c4f4e740d953636c5873a4950b1c3b9a06e0a9ba829d528a55db74",
+      "git_blob": "5295ead03b17fd6c9425b48343fda5c3497ba7e5"
+    },
+    {
+      "path": "docs/validation/m7b/all-net-connectivity.json",
+      "sha256": "c4ba06581dd20cef3b4763fa2b764a602524d18a0614a40460f9cb5098f04374",
+      "git_blob": "83370089ac3c0da92c4d5dc1b1157759cbb03f4e"
+    },
+    {
+      "path": "docs/validation/m7b/audio-power-closeup.png",
+      "sha256": "e32b4ff227c189a8d14a119a4b0803062a0be4161281d70fcb5c04c4bd70c237",
+      "git_blob": "d204ba8bbb3ccc8efb534415f57ee42425af3150"
+    },
+    {
+      "path": "docs/validation/m7b/back-ground.pdf",
+      "sha256": "17a7ce92a7fc545c55b00d408b982a002db24f1b03514b928683503d40336f7c",
+      "git_blob": "d7d57415faac55aaeb4894e8d27fe0b6798f8e1e"
+    },
+    {
+      "path": "docs/validation/m7b/back-ground.png",
+      "sha256": "48382f49f6aa8236167385844c46e09332736c81ca1cb5c7018b2d4ce724c34e",
+      "git_blob": "3964316114955c4382eb76c74584cd9b3a5b8152"
+    },
+    {
+      "path": "docs/validation/m7b/back-ground.svg",
+      "sha256": "99861a67bfc95778fa5932c0abc0e2bb1d8b6b9de0959e5c0b539526995b4ef5",
+      "git_blob": "289e8d98f0e33068f97cfa1dae43cfd54058b201"
+    },
+    {
+      "path": "docs/validation/m7b/charger-protection-closeup.png",
+      "sha256": "b75d591a2e682491423047b00af0253d5f7645cd5787a72001dc44d4ab886a19",
+      "git_blob": "d70c24e61b0abc5b92f485d3d53d85595511ce3d"
+    },
+    {
+      "path": "docs/validation/m7b/connectivity.json",
+      "sha256": "138c59c8e80c70e58a1a6c32698a380a2c853cff2ae6f027eb721b2bce35c116",
+      "git_blob": "d874ba7314e09e1284cf13813e2a9f76efcf372a"
+    },
+    {
+      "path": "docs/validation/m7b/control-feeds-closeup.png",
+      "sha256": "11145da9f8147b87d5c839aef0fd32c138f2188e2dbefbfca44ad7b8cf065014",
+      "git_blob": "0632696d29858a38f36538bdb981bf6b5182cd94"
+    },
+    {
+      "path": "docs/validation/m7b/drc.json",
+      "sha256": "2c55cbe9a4822e0fb5520227ca9af6a160a0630a6f0b6d60fc5055435517c73f",
+      "git_blob": "d5b402daf61484e38a0316a0f523e72413d67e17"
+    },
+    {
+      "path": "docs/validation/m7b/drc.rpt",
+      "sha256": "b6defedaa61e8c488fc3663e014f58770d8108d96a07bde719bf39c5c022b2b9",
+      "git_blob": "899218f20cbb011a53e3d8f5a57b6c248036e52a"
+    },
+    {
+      "path": "docs/validation/m7b/erc.json",
+      "sha256": "7b5a302110f78c42d355d9606b0b7bb8c9045ff3801ab7ad3c16f6450572713d",
+      "git_blob": "2cc5631dba3960cfb7826dfb898ed71c74c372b8"
+    },
+    {
+      "path": "docs/validation/m7b/erc.rpt",
+      "sha256": "65737634c570e93c41b08096bf7b9ffb4e9271c06a162734593cd7bd6a317e71",
+      "git_blob": "60460d6328590ba7d6fc4cedbc462c280a97748b"
+    },
+    {
+      "path": "docs/validation/m7b/front-copper.pdf",
+      "sha256": "7aa3dbe3b467342af8df2f97ca760039bdae0956d5d8a3e895b3b845b4011d9f",
+      "git_blob": "35b2632f7a1ebc1a026e8cc83d688240d3c50b83"
+    },
+    {
+      "path": "docs/validation/m7b/front-copper.png",
+      "sha256": "47c692c73617ebc2f273767029cdc559844aef18cd93f3e5c611b55c1523aff0",
+      "git_blob": "c7902711e4c37b5a200d61cbad12af7cba4fcf8c"
+    },
+    {
+      "path": "docs/validation/m7b/front-copper.svg",
+      "sha256": "7e8bd548b0da42dd9b6189efc7809915ac7b274f00c73f19569812d319d79e2b",
+      "git_blob": "417c4d3a63257bc357a9af0fcd66708781bf5775"
+    },
+    {
+      "path": "docs/validation/m7b/ground-domain-review.png",
+      "sha256": "140d9db45a9625a1adcdf33fd58cd7053d76fec4987e8266bf6abce6593653c4",
+      "git_blob": "d733b6110e73e93bb469402500f63f4acc616149"
+    },
+    {
+      "path": "docs/validation/m7b/local-placement-changes.json",
+      "sha256": "816d069a3cfc57d6ddbdd4658f5f621274eb6abdd1d01a37b1bedcb756608192",
+      "git_blob": "669f8dcfca0d4b090591c7841bd76a79c0823571"
+    },
+    {
+      "path": "docs/validation/m7b/netlist.xml",
+      "sha256": "f3ee9630fd880a033fd80f747bfbd3c43c75dbe52cec6867e1e6dff95c70f369",
+      "git_blob": "f4b03c54f594f8e6435b61c2a07cb5b381a06a7a"
+    },
+    {
+      "path": "docs/validation/m7b/reference.sha256",
+      "sha256": "bea0ac1e51f762c1cd5e56ffb28117b3f304864c76adf3f29e190a31c5ae7cc3",
+      "git_blob": "c2d574b25072e2bcebcdb429de97753fdd577cfa"
+    },
+    {
+      "path": "docs/validation/m7b/remaining-unrouted.csv",
+      "sha256": "05692ea39b9ea4a8d4d99cdfe2ccb5cfdc45c7130dcaa60da1222723306ddce0",
+      "git_blob": "7adc25cd4bc35a0a5e48758be81c699b1d263ba0"
+    },
+    {
+      "path": "docs/validation/m7b/remaining-unrouted.json",
+      "sha256": "fb80438aaa3d48ea13715755b1d82fc70ad1b5111dd5a73231581e34ec38e1cf",
+      "git_blob": "1d2f0a6410db1c53c99cf4d5cc6604caabe1f922"
+    },
+    {
+      "path": "docs/validation/m7b/reproducibility.json",
+      "sha256": "b72ca2d1351ff2b80be0a224129b1f60d98d5a3d37501f38cc8a35cd494102e6",
+      "git_blob": "075cb0b283a5febe6ae4cc35af4f5bf9aca94b94"
+    },
+    {
+      "path": "docs/validation/m7b/routing-statistics.json",
+      "sha256": "9db72b67b5ae67d9ebbe9bba338e611535f49af8fa6af8d218b73b22fce25eae",
+      "git_blob": "af9e2e7cb9df2cee0ac4600d177d49a632ec7962"
+    },
+    {
+      "path": "docs/validation/m7b/source.sha256",
+      "sha256": "e178ce5c39582fda7e0641b2559e4ea6752b4aa8a263d0d59577d14b062231ac",
+      "git_blob": "99e44d739006aad0a3c05b22c457f0dcb4748452"
+    },
+    {
+      "path": "docs/validation/m7b/summary.json",
+      "sha256": "39f89bb5870a7ed5842af74011a1b35eaeaa1348affbdc27b903d01fafb9e5b9",
+      "git_blob": "a7b5360ff5435388c79743f7e8fba2d4e8648b29"
+    },
+    {
+      "path": "docs/validation/m7c/all-net-connectivity.json",
+      "sha256": "c4ba06581dd20cef3b4763fa2b764a602524d18a0614a40460f9cb5098f04374",
+      "git_blob": "83370089ac3c0da92c4d5dc1b1157759cbb03f4e"
+    },
+    {
+      "path": "docs/validation/m7c/assembly-cad.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "docs/validation/m7c/assembly.csg",
+      "sha256": "21bf962bc82ed8b9daccb92efc1c0c2af88b12edd60dfb38644097935aa2e44e",
+      "git_blob": "6d2b2ae954dba03e71c970bd64ffe54c7bc0ad81"
+    },
+    {
+      "path": "docs/validation/m7c/back-ground.png",
+      "sha256": "0b5c2aea5ad846118869615c1f256a3cd180426b9fbbfbb51de7cbf52004ded8",
+      "git_blob": "ffdffc5e90c5cd3085e69f0cc70e04e3ebf17c15"
+    },
+    {
+      "path": "docs/validation/m7c/back-ground.svg",
+      "sha256": "2318b8ce2a682f027a4b027525d63c126c423b08d813781d8860cffd30747d6c",
+      "git_blob": "6be9b1bae7a1a55bf4127057fbcfa09c1b95ea66"
+    },
+    {
+      "path": "docs/validation/m7c/back-silk.png",
+      "sha256": "1d95e5a1862506c486ba4a236efc5325cdff3265d2c0abfe6ba30975a7dcdb00",
+      "git_blob": "8127f435ade531bd82a468d06a32424faa5dc732"
+    },
+    {
+      "path": "docs/validation/m7c/back-silk.svg",
+      "sha256": "f15e7a0418700e6c06388d2219150a8e64b664eb9b49e8b7a8d9d188eb8694db",
+      "git_blob": "b52b6009e8168eaf7b64a1fc3fac06e693aeeabb"
+    },
+    {
+      "path": "docs/validation/m7c/bom-validation.json",
+      "sha256": "39bf68a0a32f1a1a0c5c84b848fb5022d8485e75c6b9e896699ef1e6a5297177",
+      "git_blob": "b895001878a9e52f27ba304aaf48021ed4c85526"
+    },
+    {
+      "path": "docs/validation/m7c/connectivity.json",
+      "sha256": "138c59c8e80c70e58a1a6c32698a380a2c853cff2ae6f027eb721b2bce35c116",
+      "git_blob": "d874ba7314e09e1284cf13813e2a9f76efcf372a"
+    },
+    {
+      "path": "docs/validation/m7c/cpl-validation.json",
+      "sha256": "bf87839d0589c4717d6467fc60b6f5b33a2cd759e17c8268dd3995dfd121f16b",
+      "git_blob": "d6620fdf8bdf54657ffb04e64381c7035de7461c"
+    },
+    {
+      "path": "docs/validation/m7c/cradle-cad.log",
+      "sha256": "25066fa64c4a445b4210f6f71151690d2349065ed630bb703f278effbc06b27b",
+      "git_blob": "51a02866f13f90051cb0f52f97b887814ee6057f"
+    },
+    {
+      "path": "docs/validation/m7c/decoupling-audit.json",
+      "sha256": "b3bf47359ef3fe7963f861151e5e3c071305e397679a7bdcac258e85677bf49d",
+      "git_blob": "80b56daddbacb52b87ffa5301d74ad5e2c45dfd0"
+    },
+    {
+      "path": "docs/validation/m7c/drc.json",
+      "sha256": "664934424d667e96c30dc83512d8dba79bce73abafdc6e4f335215726277a9a8",
+      "git_blob": "a31ee5d05687fe1464348dd3e5b1753d5532c584"
+    },
+    {
+      "path": "docs/validation/m7c/drc.rpt",
+      "sha256": "d728e5224088cfaaaad273227569b4264aef731335e70a8b8dd5801a9939f54d",
+      "git_blob": "bea7415fcb84f32e2297e208b14067936f7b5a17"
+    },
+    {
+      "path": "docs/validation/m7c/drill-validation.json",
+      "sha256": "7128950517d16ca46974566f791691fd34663eb3999713517bc91c7d787cf481",
+      "git_blob": "654714eb4c16356d2b2b92c60acce1d35567023e"
+    },
+    {
+      "path": "docs/validation/m7c/enclosure-cad.log",
+      "sha256": "9b82dd8206c61015dcd4baf786f551a975f10c817b8562947902ef7518c1c4a7",
+      "git_blob": "cff3960ef102d4b8be5358f8854a4e154cf144c6"
+    },
+    {
+      "path": "docs/validation/m7c/erc.json",
+      "sha256": "efc2c1ddefb324a1981c7d7ed8cde276d2f176a304cf2e431446cf1949017258",
+      "git_blob": "deefd5696ce3fe2bd4042a147027b34d0729ee89"
+    },
+    {
+      "path": "docs/validation/m7c/erc.rpt",
+      "sha256": "eb3c15551b965ada2d6e2a788a87c80b97fa40296c229657fadf574d5c19d148",
+      "git_blob": "782fd28252cff608253d8462f25fdbac7da59d9c"
+    },
+    {
+      "path": "docs/validation/m7c/final-component-envelopes.scad",
+      "sha256": "eab6079887ef35702a694a43e85c117ea1c74e56b747c5d27e8577295dff536e",
+      "git_blob": "d39d5c3801f3bb11d92a93fe264ad72bb08ff577"
+    },
+    {
+      "path": "docs/validation/m7c/finalization.json",
+      "sha256": "a7dd697e3c3c1b8646e18c9198ee8b46f22d2627d0450f7951fa23cc81795c99",
+      "git_blob": "fe37724c820dba8487638c940565cbcd2dccb84f"
+    },
+    {
+      "path": "docs/validation/m7c/footprint-model-audit.json",
+      "sha256": "ef020e614dd7fb40af7c08f391ef57e562695aa807a827801916ec001ef49faf",
+      "git_blob": "e71cc03c53341d8c71c2604539e853eb174ff580"
+    },
+    {
+      "path": "docs/validation/m7c/footprint-review.json",
+      "sha256": "cf707874f5a42e003102f0384a3dd7d37a60877066bb4cc4e2c09a6a1e6b2647",
+      "git_blob": "a822f6bb5e10a50dae10c00665519ffd477c0af3"
+    },
+    {
+      "path": "docs/validation/m7c/footprint-review.md",
+      "sha256": "1d8aa18e09c2effe365fa918b1d7495d7eff6437129a43b58cf6d1db45abec9c",
+      "git_blob": "ed91d3ae918d1e7bee555e806e0e20972c63c44b"
+    },
+    {
+      "path": "docs/validation/m7c/frame_quadrant-cad.log",
+      "sha256": "456cf233d0e207beef1edf36045bebd167f342cb0f51ccbd0cc196f05a49e2a0",
+      "git_blob": "eeb7ca42e6b2e9389d450a695b64f09be7c4c136"
+    },
+    {
+      "path": "docs/validation/m7c/front-copper.png",
+      "sha256": "9046c28fe6d94825429476bdd540b7e788818c07ffa11140e55464674bfee0b0",
+      "git_blob": "579b2db7fbe9e692dbdba7918c6d8e4d2b292885"
+    },
+    {
+      "path": "docs/validation/m7c/front-copper.svg",
+      "sha256": "798da784909c595f904c88b8490a0a1e1489f98dd204f7d0f7a740763c0f20bc",
+      "git_blob": "220d29990ec6cb5f82666d63d10cfd5cfe51207a"
+    },
+    {
+      "path": "docs/validation/m7c/front-silk.png",
+      "sha256": "2a8411a8ca17730907570bec6cf858a6d3a6f039202af46cb051138c008368cd",
+      "git_blob": "07419eba33836a376d54e1bf6f813f013afd348e"
+    },
+    {
+      "path": "docs/validation/m7c/front-silk.svg",
+      "sha256": "d1b74de3cc8c593925324c3e8f3abff7be5bf2c1c153080f5af9f87879319cc0",
+      "git_blob": "b3bddbbbe7710be254834effb77f370dcc82c6c1"
+    },
+    {
+      "path": "docs/validation/m7c/gerber-archive-manifest.json",
+      "sha256": "c8cc2ed05c0de63ca57ce672d04b7389203f512da0ec25d36e85c3c5291dbc69",
+      "git_blob": "e32fe10bfce78e94798351a3e525733cad61c875"
+    },
+    {
+      "path": "docs/validation/m7c/ground-domain-review.md",
+      "sha256": "eb35a800355039659378a4fe7e8fed0c505761ba0979f7ef09dc5646da2aa2e0",
+      "git_blob": "518e09981149b23e74253c2a80f8cdfb4d9dfed2"
+    },
+    {
+      "path": "docs/validation/m7c/ground-domain-verification.json",
+      "sha256": "f1da1b0fb54d65e3a2be7e0317882d15db98edb3e050501478340e71bb8fd059",
+      "git_blob": "1a1aee03a2c9cdf98e1a679ae7e19882a1c0ec15"
+    },
+    {
+      "path": "docs/validation/m7c/ground-polygons.json",
+      "sha256": "7c08edc7b7c7e43c1c58d7d975fc95ca7b73008a9e9e3f34a45174bb6005528a",
+      "git_blob": "2eb62e58cd7e4760dea3c887fda92c965f62c8ff"
+    },
+    {
+      "path": "docs/validation/m7c/hatch-cad.log",
+      "sha256": "4d0cc1a662c935f8ad352a98ed67e5a63625343367d627648f075461e5ae5e25",
+      "git_blob": "81cab6cacb92170773bb164875bf32bd04f7da77"
+    },
+    {
+      "path": "docs/validation/m7c/lid-cad.log",
+      "sha256": "0b3d1021d9b42a21f390cffd81d80a7261741e51e9e250b834038a361ef97a4e",
+      "git_blob": "0163cb2184cfb1fbf6fc4777220cfaa82eaf2f87"
+    },
+    {
+      "path": "docs/validation/m7c/local-placement-changes.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "git_blob": "fe51488c7066f6687ef680d6bfaa4f7768ef205c"
+    },
+    {
+      "path": "docs/validation/m7c/loop-shield-verification.json",
+      "sha256": "c0d1361d81fbf858cf5d8eae3a062f40540a41ce08aa03a0c0b79047ab4e799e",
+      "git_blob": "baa6cdfe1099d3b8715f98e285da63f9d5038dea"
+    },
+    {
+      "path": "docs/validation/m7c/mechanical-fit.json",
+      "sha256": "797ac0a078524178be1e1e28a8da3d3d00c328aa8c88fa5852c397135c764b7e",
+      "git_blob": "1b3ad7e99d96f334eeef7c6faedb82d579a2dfc0"
+    },
+    {
+      "path": "docs/validation/m7c/netlist.xml",
+      "sha256": "8b49fbd4e7135e59a397b1e32211b85abd59fe38c394f2e4ec22963e48d3fbcc",
+      "git_blob": "5ff79bb878114fee7f95384e96a27f328b1fe445"
+    },
+    {
+      "path": "docs/validation/m7c/parity-report.json",
+      "sha256": "248ecf85ec95185cb31f5ebbb112e55ae449576b50ae06f0da8044b1564a6b15",
+      "git_blob": "7ff8e99dcd0a117b0433afe5d9298a1b94cbc1c2"
+    },
+    {
+      "path": "docs/validation/m7c/reference.sha256",
+      "sha256": "bea0ac1e51f762c1cd5e56ffb28117b3f304864c76adf3f29e190a31c5ae7cc3",
+      "git_blob": "c2d574b25072e2bcebcdb429de97753fdd577cfa"
+    },
+    {
+      "path": "docs/validation/m7c/release-generation.json",
+      "sha256": "9a62f928ee88bd07b5e5a4c96da983c99990314b330bada6d83e2111e0f4009c",
+      "git_blob": "3da070f92b34b7b8069edce79cc6e5219035d069"
+    },
+    {
+      "path": "docs/validation/m7c/release-summary.json",
+      "sha256": "81e2236a117e91d972baeec3a1647306b189a7e80e7d173e2f3a9259aa387a3b",
+      "git_blob": "827873629706e74abd1f434e19c97ce2e7ef2917"
+    },
+    {
+      "path": "docs/validation/m7c/remaining-unrouted.csv",
+      "sha256": "05692ea39b9ea4a8d4d99cdfe2ccb5cfdc45c7130dcaa60da1222723306ddce0",
+      "git_blob": "7adc25cd4bc35a0a5e48758be81c699b1d263ba0"
+    },
+    {
+      "path": "docs/validation/m7c/remaining-unrouted.json",
+      "sha256": "fb80438aaa3d48ea13715755b1d82fc70ad1b5111dd5a73231581e34ec38e1cf",
+      "git_blob": "1d2f0a6410db1c53c99cf4d5cc6604caabe1f922"
+    },
+    {
+      "path": "docs/validation/m7c/reproducibility.json",
+      "sha256": "21f6679235853484d6691506720b4cfbd62cb67648ce504382033235d1e03410",
+      "git_blob": "94fe0b550be90beb0e64888af49c6c33b7f7aad0"
+    },
+    {
+      "path": "docs/validation/m7c/return-path-review.md",
+      "sha256": "75dde0d8d838f744d352b6b47db3a41b214598da1057ce85c9d74ef8517d09b9",
+      "git_blob": "11827b682d48a999d36af6088f36af6cbae49bac"
+    },
+    {
+      "path": "docs/validation/m7c/routing-statistics.json",
+      "sha256": "dfa7be8fcb6d2a62536154e1ce1388055833d45db9b330c41cd4ebd9e77b03c3",
+      "git_blob": "caf9b70ad772782faffb6416bbd0b3738b731a41"
+    },
+    {
+      "path": "docs/validation/m7c/source.sha256",
+      "sha256": "492acf5d851126b303bbadff51ab82d619f7506739a17f393cf93fa1de8060ef",
+      "git_blob": "0a1783595df135905379ed579274bd2472e95a01"
+    },
+    {
+      "path": "docs/validation/m7c/splice-cad.log",
+      "sha256": "1fa48b812849708e70f54a43f433717118478c8c7540a904ffb2eea23f5e7b19",
+      "git_blob": "1fd027a8efee364a051ad050d151bc2bd6cf4f1a"
+    },
+    {
+      "path": "docs/validation/m7c/step-export.log",
+      "sha256": "2feba3b49f930a6e84d4f4312749af6561113f35e60b0a951b95e8fae05fa0c9",
+      "git_blob": "9304a0fa267ddff75a973173503f408e3f63a97e"
+    },
+    {
+      "path": "docs/validation/m7c/step-reimport.log",
+      "sha256": "ac2307c881d7a218ea9a09820823c0ecf504f3a12b85f4123a69bbac01b27a23",
+      "git_blob": "12e3606c54af9bf13fe20168db66d1b3272875b8"
+    },
+    {
+      "path": "docs/validation/m7c/step-validation.json",
+      "sha256": "1d37170e515f11469d190048d2efe986d8d20346509fb62071aaf8a6dae6f7fc",
+      "git_blob": "5279b14e280ea2c867d8f8bc897c081c3497c204"
+    },
+    {
+      "path": "docs/validation/m7c/summary.json",
+      "sha256": "c3ffc9448b825ce29f72a0c5470a7b3488ebc5cfd0b55f752083f2b0f64237f6",
+      "git_blob": "3dddac46090a5dd96a2e46319c660c2c35158ca9"
+    },
+    {
+      "path": "docs/validation/m7c/thermal-review.json",
+      "sha256": "eff42c30c2a238f31d828515afd9a3f0a6f78d14bcc587dafeebf8754ec36812",
+      "git_blob": "ec99ed511dc7414d0c7eef8200f86e53044604b5"
+    },
+    {
+      "path": "docs/validation/reference.sha256",
+      "sha256": "bea0ac1e51f762c1cd5e56ffb28117b3f304864c76adf3f29e190a31c5ae7cc3",
+      "git_blob": "c2d574b25072e2bcebcdb429de97753fdd577cfa"
+    },
+    {
+      "path": "hardware/BOM_CANDIDATES.csv",
+      "sha256": "c6bceefde1c8aecc7fdf56f838c11cad3ce4e5d127269378e5e477e937ddc014",
+      "git_blob": "601552d6b4262f45b7ee0b431ba7f120d5ef6f5c"
+    },
+    {
+      "path": "hardware/BOM_M1.csv",
+      "sha256": "4114558ec08653ae33164de8338390f910f1a7a4c133f16c8436779c7198344c",
+      "git_blob": "a70b9e67a2c308b50c92721bff4eaf6c8ff95c47"
+    },
+    {
+      "path": "hardware/BOM_M2.csv",
+      "sha256": "ab31d3066fa8d89e185d4dd4b39f2a3d724f6ff975906491e9c54492757dfd14",
+      "git_blob": "93e99d3eda742c230c6a9068851682d0bc410073"
+    },
+    {
+      "path": "hardware/BOM_M3.csv",
+      "sha256": "7a6c675a32bfbb53aed72ecfc9a618bfe5112e21ebe48fd0d42ff83a158a0b8f",
+      "git_blob": "4b87cbf4144ff112d6e8597c0feb171ef675cbfd"
+    },
+    {
+      "path": "hardware/BOM_M4.csv",
+      "sha256": "de44fb05e26206ace2a375f0ed47f6de0b8cf8e2e94c20ae1b6a2f500fe139ab",
+      "git_blob": "067486c401bcefceb36f95bab08406e40a279f2a"
+    },
+    {
+      "path": "hardware/BOM_M5.csv",
+      "sha256": "8ecdaee1feaef2b40d72cf65c74140472057681425b4a42c4355ee642c506945",
+      "git_blob": "46b9f1060c9f40f1650ea22fae9dfea8621177ec"
+    },
+    {
+      "path": "hardware/BOM_M6.csv",
+      "sha256": "07a715fe72207b78d01da2662159df4fda630d88c4c6b3ba30258cd5a336c6ba",
+      "git_blob": "f90fecd643ea4c112a2ddadcef7f04c8df0ada57"
+    },
+    {
+      "path": "hardware/BOM_MECHANICAL_M6.csv",
+      "sha256": "e6f4a834a76dd7751bc6bbfbafa64c31d279acc6d0157eea7afc7e6201941012",
+      "git_blob": "72516072ba3016a6ed414d604c561c2fde0b51c4"
+    },
+    {
+      "path": "hardware/BOM_REVA.csv",
+      "sha256": "e59d4147b0921f9be584237654216dbe6e76a38fb49b5fedfaba942464277f44",
+      "git_blob": "c6b940b6bbf591aaf346aa102277eaf0cdb9d84e"
+    },
+    {
+      "path": "hardware/INTERFACES.md",
+      "sha256": "d2e3ff5b1aee16d1dcf2b0bc21383a8eea72ac1402fa8b434cae28c1c1f864d3",
+      "git_blob": "1b68d5b14dceba258495436d6c8c294d1ee57591"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/ARDF80-NG_RevA_Gerbers.zip",
+      "sha256": "1cf24a3cfb5b2696c1258e9a44dc193995b9edb07d8c611a64e3d4730cd82214",
+      "git_blob": "3aafcbb167cfa66c63f7cd32f7379e1078d6cb33"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/README.md",
+      "sha256": "dbed572e1ac829bb528cef2a0bdb665e98b1dc21650ba588ce0487a44142578f",
+      "git_blob": "d99ed5e4c58637275ba21b79dfeca26e77d503c3"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/assembly/ARDF80-NG_RevA_back-assembly.pdf",
+      "sha256": "88a1a2441e51df7357b0470a5bf9a2a941e103f4653aa46866f18a0ecd5e5b44",
+      "git_blob": "22229e17152938ca0d6cc1e0d453fc6a83f020dc"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/assembly/ARDF80-NG_RevA_back-assembly.png",
+      "sha256": "0b6fe1344d508443695cd6642814a6dc0d5268262e9417a3ed0e83c60ba267f4",
+      "git_blob": "cb4070f35ccff3d7370e24796389dff684520b47"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/assembly/ARDF80-NG_RevA_front-assembly.pdf",
+      "sha256": "6df82205a4db027d56373d3b60d2b5027af8fa136da2109c1bb66c16a867db82",
+      "git_blob": "9f894b43798d70444511958c1dad35e70bb54e28"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/assembly/ARDF80-NG_RevA_front-assembly.png",
+      "sha256": "c10b3e3d657e55f0531b3a76a76cffa9468aacb9442d323601dcef628496f8b2",
+      "git_blob": "895ab63498e18091409ba101d82dad5092b8cb75"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/assembly/ARDF80-NG_RevA_schematic.pdf",
+      "sha256": "937095e2c13537b8275e0ae4b298a529bf31d4f714b717f05d394b444646625b",
+      "git_blob": "9f3c79b87ac5c18af122e2052f86283b0f938540"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/assembly/stencil/ardf80-ng-B_Paste.gbp",
+      "sha256": "55eb6899910695400090c24d30f20ca4c555918547e6ecf4ea3e527691b24729",
+      "git_blob": "accf12789e946f09b418d0ab5667b8d053cdbe2f"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/assembly/stencil/ardf80-ng-F_Paste.gtp",
+      "sha256": "e4b231390a46d88ac876495339212c791af5dd788b72d580000d80b453eef972",
+      "git_blob": "5fec7a6cb05bdb0dab283ed55d88cb1d225f84ac"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/assembly/stencil/ardf80-ng-job.gbrjob",
+      "sha256": "59e327023145e53379f46501e9f87e682c908a1ed0d4fb3fa1b71dda0e84ba25",
+      "git_blob": "7af8d16986de2d99b3f8835122dc13d2f6a53a4c"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/bom/BOM_JLCPCB.csv",
+      "sha256": "2e05d3603435759628c8275dc8a8143771c7b440e41acb1dd2cc34fd86ac10ab",
+      "git_blob": "49aa931df23054b9c11e794f7d7612b24e27b9be"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/bom/BOM_REVA.csv",
+      "sha256": "e59d4147b0921f9be584237654216dbe6e76a38fb49b5fedfaba942464277f44",
+      "git_blob": "c6b940b6bbf591aaf346aa102277eaf0cdb9d84e"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/bom/KiCad-source-BOM.csv",
+      "sha256": "07a715fe72207b78d01da2662159df4fda630d88c4c6b3ba30258cd5a336c6ba",
+      "git_blob": "f90fecd643ea4c112a2ddadcef7f04c8df0ada57"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/drill/ardf80-ng-NPTH-drl_map.pdf",
+      "sha256": "d284939dbb8264b8b51e01ff9f874a06a20da86574fd432eaf0ee9f53cff30cc",
+      "git_blob": "be4e1369ffed068d6d78c7f83b622b4ce42409fe"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/drill/ardf80-ng-NPTH.drl",
+      "sha256": "8e72e3352464b2f3a6ea3d26783698591fad22f453ddf61c000784cbf7b843c5",
+      "git_blob": "67f027ac89a0a2c93437c97fe41815f8c98068b3"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/drill/ardf80-ng-PTH-drl_map.pdf",
+      "sha256": "c71ad111a4ed9bd3fc0f20ade801ee014953ae75439da31f9ba42afa0327e2e1",
+      "git_blob": "be4c43461dadf01823aa387d3e41043f169b596c"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/drill/ardf80-ng-PTH.drl",
+      "sha256": "0c3ad07a588e19b46c91ca3871bdea9be0bf8284ea54ed41100377d351349d07",
+      "git_blob": "d750e16521df579ae147ac789c87f41acd06c433"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/gerbers/ardf80-ng-B_Cu.gbl",
+      "sha256": "4d52834e5822ca41ed286486ea1bec27c98b603c93971735aec9e87863dc1cb8",
+      "git_blob": "40fdeb3923da82caae491eaa076f77ff69b73353"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/gerbers/ardf80-ng-B_Mask.gbs",
+      "sha256": "5547cfb09615d15a1b6a7aa956aefe4891e0c39185e0a5a34e963535a50dca34",
+      "git_blob": "bb15c1c0d627135362a498237555515333c9f6f8"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/gerbers/ardf80-ng-B_Silkscreen.gbo",
+      "sha256": "b96a0c4e95250d62c10b81d28c84e2659fec6a884971ca988e7e2ee9254c05dd",
+      "git_blob": "210845e022cf516e172b5d3fe3ad639933de4eed"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/gerbers/ardf80-ng-Edge_Cuts.gm1",
+      "sha256": "49548330e2f70a5bc4cbaec3293329fe98c436dc363eb2df85cc6883afd8127e",
+      "git_blob": "440766f42d49f08f9e0314153f6a2e72ebb8d9e8"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/gerbers/ardf80-ng-F_Cu.gtl",
+      "sha256": "0032513c98b86be87eab4b330d7da00c69eb801b36e06f82857aab35351b311a",
+      "git_blob": "69530f8939ea0aacf34bbc11c73a8bfd733bea90"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/gerbers/ardf80-ng-F_Mask.gts",
+      "sha256": "230b7c02c55c23780fc6bde34015d7244dd19ec95407b98d007b91e1cdece135",
+      "git_blob": "5a7543c1e2222566a7a6552961d51eda48c4dbbc"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/gerbers/ardf80-ng-F_Silkscreen.gto",
+      "sha256": "0f01f374b084e9c257b13af7444d3076b4ef29024ddc958bd93078995d62e7e2",
+      "git_blob": "37761b8c25de5878a6528a94399df7494c145abf"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/gerbers/ardf80-ng-job.gbrjob",
+      "sha256": "20cc55e3916584b991b1728d85960c2e7c893180a57f8f6c4cbadc077c7b8f19",
+      "git_blob": "6b38b776f219fa62f8132820894633ce17933b5f"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/mechanical/ARDF80-NG_RevA.step",
+      "sha256": "cab70f0b2e68391bb4d8d4a8e0268acec677a5f8e4a8309de7a1fbc4e271105f",
+      "git_blob": "f5e5e38066e3abe5ff741a3dbed052735afc6e9b"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/position/CPL-SMT.csv",
+      "sha256": "1c5b8a6ea70e4236dbc3ebdeb22058db6a474c52a5e794c1d1a1d017b30d70f0",
+      "git_blob": "ce96fa813b9208032c0e4b98e82a7900314eb16a"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/position/CPL_JLCPCB.csv",
+      "sha256": "bee9b9db9ff822f4169054a16db7cc12ee2712dc52c08b77f5073e771452661e",
+      "git_blob": "522fe646d021e7825eaf9dd4d5bf4fede6a2f973"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/position/KiCad-native-positions.csv",
+      "sha256": "e5f04ac0f48bea701afdacf9af2e7a2bcdf2f8508e74bd7599e2cfabb515fa20",
+      "git_blob": "1a55936880383e8fb903a99a9d7d0a13f3e107f4"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/position/positions-all-fitted.csv",
+      "sha256": "1f30762a342e6afb24bd46f2e4100d29aa3930f384d0ef56886b21e6f416546b",
+      "git_blob": "cb320dec8e2af897fcb8c81b842dcf328b325826"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/ARDF80-NG_RevA.ipc",
+      "sha256": "ee8af15bec648a1002ca7b3ed8c2d9862055711c8eb5ce7e85cf81c0ab031762",
+      "git_blob": "2835c73486defb09eb60028a96b6177e10c7062a"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/board-statistics.rpt",
+      "sha256": "7b738a3a28adc12b14dd424e09253d3e1e7ee87254a32c843b23be71ebaad877",
+      "git_blob": "fe23ba0f1426c1af3744dde192760ffdc93059dc"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/bom-validation.json",
+      "sha256": "39bf68a0a32f1a1a0c5c84b848fb5022d8485e75c6b9e896699ef1e6a5297177",
+      "git_blob": "b895001878a9e52f27ba304aaf48021ed4c85526"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/cpl-validation.json",
+      "sha256": "bf87839d0589c4717d6467fc60b6f5b33a2cd759e17c8268dd3995dfd121f16b",
+      "git_blob": "d6620fdf8bdf54657ffb04e64381c7035de7461c"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/drc.json",
+      "sha256": "664934424d667e96c30dc83512d8dba79bce73abafdc6e4f335215726277a9a8",
+      "git_blob": "a31ee5d05687fe1464348dd3e5b1753d5532c584"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/drc.rpt",
+      "sha256": "d728e5224088cfaaaad273227569b4264aef731335e70a8b8dd5801a9939f54d",
+      "git_blob": "bea7415fcb84f32e2297e208b14067936f7b5a17"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/drill-report.rpt",
+      "sha256": "d382e9274b26118db4a3bdb3e4912e86154bf4ec854cd06f55a18662fa35e27a",
+      "git_blob": "3c0c954dc1f17ce36c79fdafb9df040bdd922729"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/drill-validation.json",
+      "sha256": "7128950517d16ca46974566f791691fd34663eb3999713517bc91c7d787cf481",
+      "git_blob": "654714eb4c16356d2b2b92c60acce1d35567023e"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/erc.json",
+      "sha256": "efc2c1ddefb324a1981c7d7ed8cde276d2f176a304cf2e431446cf1949017258",
+      "git_blob": "deefd5696ce3fe2bd4042a147027b34d0729ee89"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/erc.rpt",
+      "sha256": "eb3c15551b965ada2d6e2a788a87c80b97fa40296c229657fadf574d5c19d148",
+      "git_blob": "782fd28252cff608253d8462f25fdbac7da59d9c"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/footprint-review.json",
+      "sha256": "cf707874f5a42e003102f0384a3dd7d37a60877066bb4cc4e2c09a6a1e6b2647",
+      "git_blob": "a822f6bb5e10a50dae10c00665519ffd477c0af3"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/footprint-review.md",
+      "sha256": "1d8aa18e09c2effe365fa918b1d7495d7eff6437129a43b58cf6d1db45abec9c",
+      "git_blob": "ed91d3ae918d1e7bee555e806e0e20972c63c44b"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/gerber-archive-manifest.json",
+      "sha256": "c8cc2ed05c0de63ca57ce672d04b7389203f512da0ec25d36e85c3c5291dbc69",
+      "git_blob": "e32fe10bfce78e94798351a3e525733cad61c875"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/ground-domain-review.md",
+      "sha256": "eb35a800355039659378a4fe7e8fed0c505761ba0979f7ef09dc5646da2aa2e0",
+      "git_blob": "518e09981149b23e74253c2a80f8cdfb4d9dfed2"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/ground-domain-verification.json",
+      "sha256": "f1da1b0fb54d65e3a2be7e0317882d15db98edb3e050501478340e71bb8fd059",
+      "git_blob": "1a1aee03a2c9cdf98e1a679ae7e19882a1c0ec15"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/loop-shield-verification.json",
+      "sha256": "c0d1361d81fbf858cf5d8eae3a062f40540a41ce08aa03a0c0b79047ab4e799e",
+      "git_blob": "baa6cdfe1099d3b8715f98e285da63f9d5038dea"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/mechanical-fit.json",
+      "sha256": "797ac0a078524178be1e1e28a8da3d3d00c328aa8c88fa5852c397135c764b7e",
+      "git_blob": "1b3ad7e99d96f334eeef7c6faedb82d579a2dfc0"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/netlist.xml",
+      "sha256": "8b49fbd4e7135e59a397b1e32211b85abd59fe38c394f2e4ec22963e48d3fbcc",
+      "git_blob": "5ff79bb878114fee7f95384e96a27f328b1fe445"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/parity-report.json",
+      "sha256": "248ecf85ec95185cb31f5ebbb112e55ae449576b50ae06f0da8044b1564a6b15",
+      "git_blob": "7ff8e99dcd0a117b0433afe5d9298a1b94cbc1c2"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/reference.sha256",
+      "sha256": "bea0ac1e51f762c1cd5e56ffb28117b3f304864c76adf3f29e190a31c5ae7cc3",
+      "git_blob": "c2d574b25072e2bcebcdb429de97753fdd577cfa"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/release-manifest.json",
+      "sha256": "92069bd6d330824ca62dd7236ec4effef2523eb4557ab8f707d0bfef50c87b5e",
+      "git_blob": "477452376db418b1887dd3eccfeecec1c594f65d"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/release-summary.json",
+      "sha256": "81e2236a117e91d972baeec3a1647306b189a7e80e7d173e2f3a9259aa387a3b",
+      "git_blob": "827873629706e74abd1f434e19c97ce2e7ef2917"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/release.sha256",
+      "sha256": "3a2140487edeeced6d610df57124c1a62c8a3abe756c6d749d00b3d2fe79e43a",
+      "git_blob": "7ec4c90f36037cf352a266f3fe5e25662d7898d7"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/return-path-review.md",
+      "sha256": "75dde0d8d838f744d352b6b47db3a41b214598da1057ce85c9d74ef8517d09b9",
+      "git_blob": "11827b682d48a999d36af6088f36af6cbae49bac"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/step-validation.json",
+      "sha256": "1d37170e515f11469d190048d2efe986d8d20346509fb62071aaf8a6dae6f7fc",
+      "git_blob": "5279b14e280ea2c867d8f8bc897c081c3497c204"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/summary.json",
+      "sha256": "c3ffc9448b825ce29f72a0c5470a7b3488ebc5cfd0b55f752083f2b0f64237f6",
+      "git_blob": "3dddac46090a5dd96a2e46319c660c2c35158ca9"
+    },
+    {
+      "path": "hardware/fabrication/rev-a/reports/thermal-review.json",
+      "sha256": "eff42c30c2a238f31d828515afd9a3f0a6f78d14bcc587dafeebf8754ec36812",
+      "git_blob": "ec99ed511dc7414d0c7eef8200f86e53044604b5"
+    },
+    {
+      "path": "hardware/kicad/01_power.kicad_sch",
+      "sha256": "76446b9f8afa55d1b2c65f32714e542ef1f65975b25dd4b59aa993cd4bc5bb58",
+      "git_blob": "2943b151093d372093ee7c07450bc3e2546e6de5"
+    },
+    {
+      "path": "hardware/kicad/02_antenna_rf.kicad_sch",
+      "sha256": "294308730c2de8f75eeea1271c2649094a8103980e072327cda6317d3c5139aa",
+      "git_blob": "b360cf472627c493c2ef823fea808ba0881f2de9"
+    },
+    {
+      "path": "hardware/kicad/03_vfo_clock.kicad_sch",
+      "sha256": "9996807209acd9dd6821a05c22f7697a12fec6d7f0ee879819b689fbab4f0aca",
+      "git_blob": "f4e08a936d73c42d2f59f4def7b59238c066fcd5"
+    },
+    {
+      "path": "hardware/kicad/04_qsd_baseband.kicad_sch",
+      "sha256": "3a2bb710a0e614e4697f0aaf76e536f76807b72f553edd5c2dd1e5290fbd1d84",
+      "git_blob": "a9e31d59c5ba76e059c6f064e3e2bc3ea9ce4d2f"
+    },
+    {
+      "path": "hardware/kicad/05_audio.kicad_sch",
+      "sha256": "466aa2ad80de797295221283bd54ae4e4774f2cbfa2a1de2048a42e3caf1c121",
+      "git_blob": "f8bbb408744dbb8d537d93d15eae89210c84caa2"
+    },
+    {
+      "path": "hardware/kicad/ardf80-m3.kicad_sym",
+      "sha256": "47d2f2438a9dd4484ec8b2eabf3710a8637355c09067ab7b3b57de7ff538c91d",
+      "git_blob": "572212d6f2c919b71d7b948482afa9e094c08bd7"
+    },
+    {
+      "path": "hardware/kicad/ardf80-m4.kicad_sym",
+      "sha256": "b96533978006f270737607b9fb8a835e87b4f3976dd438b049c4e743c554b9a8",
+      "git_blob": "b934f178248eb647732d65b77bda3cfc8cd9a80b"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.3dshapes/C_Trimmer_Vishay_BFC280832659.step",
+      "sha256": "2b7e8b6489365a7ae6e875b17beefeb7caf2285dbebf93907067b1e1f7b6abb1",
+      "git_blob": "49e36d1482847109b5c44eaceedb16996fd440fb"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.3dshapes/D_Texas_DPY_X1SON_2.step",
+      "sha256": "9e5f13713e2f41e7bdc50acb998e6514da3f8e5a2da177afb2de7ab0225b1c3c",
+      "git_blob": "8d83568830c641aa6c42017ab526ca16631f7594"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.3dshapes/Jack_SameSky_SJ1_3533NG.step",
+      "sha256": "a7174bad0b920bceffb0d8ad788787e6b11a7dd0b6f6f0d27dafe6c233530a07",
+      "git_blob": "452046f78fd16b288e83cb09a856456cf7feffbd"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.3dshapes/L_Coilcraft_1008CS.step",
+      "sha256": "46fe0cfeecf08b642205766133ecef94c6295d8fbd8a1f098eb86d6918a63976",
+      "git_blob": "ae91cfe088a178c0b688c01a43b60768fb6ca011"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.3dshapes/Potentiometer_Bourns_PDB181_K420K.step",
+      "sha256": "c84568a6a797e5c421418e30888df9d5b17a20925cb5280d1fb659a91de5f93e",
+      "git_blob": "d9b17aed7b5b98f6b48efb1fd8475f5ddf0f3c5b"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.3dshapes/Potentiometer_Bourns_PDB182_K420K.step",
+      "sha256": "43b0f803b438ac76006e5d43a198c62bc26b1a7a64c792774f82b0502ed9e43c",
+      "git_blob": "63f3a9083b569913878115cf9abd654c2552c3ee"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.3dshapes/SW_CK_JS102011SAQN.step",
+      "sha256": "4c43706550aa0046aee60ea2fb827f9daedd96760417a181b2c1c7fd86596619",
+      "git_blob": "a27cad7aab0ed988ae0c08f0d758a2d8ae31d568"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.3dshapes/SW_E-Switch_TL2230.step",
+      "sha256": "a01977800575b6e1e32790526500eb65b3d572cf3a4c42345c7e3249bcb5fdc3",
+      "git_blob": "b5554b20143121ab94bda1a8b6479292030fdecb"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.3dshapes/UMW_TP4056_ESOP8.step",
+      "sha256": "7b48a72825f3ab9f3b8ac66e0d0bfdc9778e7bead6c413e39c45006b0239bd2c",
+      "git_blob": "72b4aa0f5eb63fad99697bbd95ea3679b52980ec"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.kicad_pcb",
+      "sha256": "04c29b725c571d3303bf94821b6caac3870f12fd8ed3bbdf8434d15da3da7a76",
+      "git_blob": "4b45b2c7059d97f649e2181d9b16c7d768729fe3"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.kicad_pro",
+      "sha256": "2a0889d3d8d47ed206e85abda15ae89047506fa20a3034e80861bbca7b133dda",
+      "git_blob": "2e8ce28490467c5ce5c255cac6f3eadd28a57990"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.kicad_sch",
+      "sha256": "368061455e6751227bb73820bd774594c47115599885ac39008817771c717218",
+      "git_blob": "800c37575fb363925055f50e1fbd64b52b60c31b"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.kicad_sym",
+      "sha256": "c3aacf88b244a44666364b2a02e360b6e764dd926c57b537b6e14b6027e323ac",
+      "git_blob": "31a36ebcd239e2fbfcbe28b05bff37e2e0522f32"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.pretty/C_Trimmer_Vishay_BFC280832659.kicad_mod",
+      "sha256": "3772fc2aab0365a87f0b71aab7bd4a68ad88c41bb031c61c6e6df8c01060548b",
+      "git_blob": "781da7c74ed201273c8ae546d8bd861d01fc2a13"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.pretty/D_Texas_DPY_X1SON_2.kicad_mod",
+      "sha256": "356b8371e290f1cab70c6186ef7c94cd896ac2358eb3a009929a225912519e9b",
+      "git_blob": "488b2fa569305fbc194d3b86ea6b2f2b288494f0"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.pretty/Jack_3.5mm_SameSky_SJ1-3533NG_M6.kicad_mod",
+      "sha256": "19069f9b4ab66495d33a1c9448c36bf59d6640c3f6f2c8c860673eb16b4b39b5",
+      "git_blob": "a382c068dc14f63f4fe3a83b9bd80d0d546e4367"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.pretty/L_Coilcraft_1008CS.kicad_mod",
+      "sha256": "1aababf62fb2adcf2e1c311f2816767d0cbbc77ee8da7970405fce8d9c2f9ce8",
+      "git_blob": "1275381cfb8e4e10fbe85b9c92d37d387a6fb457"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.pretty/Potentiometer_Bourns_PDB181_K420K.kicad_mod",
+      "sha256": "369e10f2ea12ba6a69ee7b6870b9877d5ee1d3ca24aeaad99b1363405672443b",
+      "git_blob": "0e455582ffb382ca526c10c806a69bd6022b6635"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.pretty/Potentiometer_Bourns_PDB182_K420K.kicad_mod",
+      "sha256": "7d3bce5613386aea79ccc907e217c72718ca7a5c0a9b92e0255f954e9f319e4d",
+      "git_blob": "946884d49dba27e623746a6fea053b7078c21524"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.pretty/SW_E-Switch_TL2230.kicad_mod",
+      "sha256": "0cf5d70e46bbc35513f55da15b1d25bca9ee75c6e9d72e763f57ea949335cd4e",
+      "git_blob": "5bda13a01e5570b0353db58e8e85761521cc296c"
+    },
+    {
+      "path": "hardware/kicad/ardf80-ng.pretty/USB_C_Receptacle_GCT_USB4105_M6.kicad_mod",
+      "sha256": "fc757adc3ec6a54b866113a303bd69709a48c76438363dc3055a9ad229d5315e",
+      "git_blob": "ba6a978491a9480d8675415cb38dc076fd20a25e"
+    },
+    {
+      "path": "hardware/kicad/fp-lib-table",
+      "sha256": "11f257e0497ba5d74efa6c245f7efb77133ddfdc21829e9e0ab49bce38998efd",
+      "git_blob": "ad8740abf019ae7c58ac72be3ebfa3d7e64597db"
+    },
+    {
+      "path": "hardware/kicad/sym-lib-table",
+      "sha256": "6a35d3521f7777cfa9ec6bbad810055932df2906dd0d3803314414697264e933",
+      "git_blob": "709b6e3b79b982dd52121becba8e62448c34ada4"
+    },
+    {
+      "path": "mechanical/README.md",
+      "sha256": "f2c80b39c8683e08d335b0aebaec2d67d191881187504d16f2e883c1dcab0bae",
+      "git_blob": "fc273a079091aa48aaf2050dc89caf1f0808f7ed"
+    },
+    {
+      "path": "mechanical/m6-envelope.json",
+      "sha256": "42a9d997a6858ce5357fb95472caaf955481f942e605cf7c1e3b8cb70599d0b6",
+      "git_blob": "4f7b70bfb2f232d1bb42c8ccea81dd0a03da1480"
+    },
+    {
+      "path": "mechanical/m6-overview.svg",
+      "sha256": "eed6083c939bd8bfc43886b24b7a370cb8baa549935b60b3e92f8e46aae524a3",
+      "git_blob": "192235fb59c0e3467b01920c2dee3712ee416286"
+    },
+    {
+      "path": "mechanical/m6-parameters.scad",
+      "sha256": "5d6fb2c43e89523469580897789861c4138ba53bb620dde986d111bf0d818ec6",
+      "git_blob": "4f6830c816ac5cf7ae3c31b9290a8c008aaca429"
+    },
+    {
+      "path": "mechanical/receiver-envelope.scad",
+      "sha256": "ba9933940d92a57fc29b9714304bc5111f037c78752335a8b43678baa615ef4d",
+      "git_blob": "17a93c694ccf6de96b3af377bb73f1f403fe6114"
+    },
+    {
+      "path": "mechanical/winding-leads.scad",
+      "sha256": "10e48d7230267fa02ed0e9ac1856425e86b791e1dd8b080550c3b891c8c57a34",
+      "git_blob": "747d7009843338b30efd5da131698af9c83b094f"
+    },
+    {
+      "path": "reference/ProPrj_FoxIdent_2026-10-07.epro",
+      "sha256": "6ccae523a55ad28040fb3a7f4c347b15f71c8ed5703063e106c417b11342dddd",
+      "git_blob": "d6e61a10b7dcd8968b890505588d9a9c0d2023c6"
+    },
+    {
+      "path": "reference/README.md",
+      "sha256": "deb5825a8653cb11c9413609c62bba4c6076e4df0400b5d7e7564fe8ddf8b643",
+      "git_blob": "1ab51f26a08ff1179b2ebc206f5858070c516d08"
+    },
+    {
+      "path": "reference/fjrx80dc.brd",
+      "sha256": "33ef755fdcba665378e2ca15e768c2955055079125745d9ee70863234f0d1331",
+      "git_blob": "fe214506a30d75f17ef4a18b440f5069a678ae65"
+    },
+    {
+      "path": "reference/fjrx80dc.doc",
+      "sha256": "8bbdb85e16e8344c9590b6b0533cd517f5cdeb2e7f34d1179c1375f9647d0a7c",
+      "git_blob": "2fba0b69c2b96a8002281c8a95d3f3b6eb2b1b7c"
+    },
+    {
+      "path": "reference/fjrx80dc.sch",
+      "sha256": "700c4c1620e87813b91fc0ad95089086e05d8cecb67e9d5c99edf34302ee5833",
+      "git_blob": "c9c20f480bec8d0f8e1b8ed48a8cbeaf10a3baff"
+    },
+    {
+      "path": "scripts/calculate-m2.py",
+      "sha256": "2d755f470a8c77a28150d0fe3032846443c84ef0cb1bcee9a7ee8bbfaf8604ee",
+      "git_blob": "daf2373d7fe28a6e4d0376c0f36f0060be12f221"
+    },
+    {
+      "path": "scripts/calculate-m3.py",
+      "sha256": "34df46e1345e2e1e88029e9b090c2e38ba821dc08f96fd98e674a0327957fbc7",
+      "git_blob": "957b3dc34c7d1864e0c06885e02d344d1162cc0a"
+    },
+    {
+      "path": "scripts/calculate-m4.py",
+      "sha256": "2379758f55aa4d7da2233358044e0e79233c71069d2f8856f2ecbcd7f1bb7f3f",
+      "git_blob": "be89375fc92df6e825603840b26cd51fbb772306"
+    },
+    {
+      "path": "scripts/calculate-m5.py",
+      "sha256": "71fab92dea6387c33082422a0442ac06ae62e790674459cc589a488fd421200c",
+      "git_blob": "be28a85b9f6c3e848c787e825dd6cc42abd215b8"
+    },
+    {
+      "path": "scripts/calculate-m6.py",
+      "sha256": "20122a86854aaf64b33421f660d32692d37b358a4e0604b4703a485b3a23a8da",
+      "git_blob": "db33df38a411d76e4cb853083c9cb0d22c22b674"
+    },
+    {
+      "path": "scripts/export-m6-drawing.py",
+      "sha256": "ce71b336e154a09202ad5e5861945f98a2c1cf850eb268eed22bd9058dd80b5d",
+      "git_blob": "55770884de7627f0ca75dd15075a969395fde672"
+    },
+    {
+      "path": "scripts/export-m6-parameters.py",
+      "sha256": "d6c053158064019747e4fc09f3033b47233b2a7e45d2e452fc4d27502199cede",
+      "git_blob": "a588089b5995e31dd1c800bc6845fcca1facd2ea"
+    },
+    {
+      "path": "scripts/export-m7a-review.py",
+      "sha256": "412db6982002d92bf6f288c124609d972363beba6d3378e19ef45c2750082843",
+      "git_blob": "d53deece9e14eba18bcacb7d3fdd63a3e3666ea3"
+    },
+    {
+      "path": "scripts/export-m7b-review.py",
+      "sha256": "884ce20e66269a41e4a665826c5c9010440eb130174159828d1cfdfaff179c1e",
+      "git_blob": "2cad6cb0d2ba719d1cb42220e302837ae4b260d1"
+    },
+    {
+      "path": "scripts/finalize-m7c.py",
+      "sha256": "756fcedaad1c16afafe34509551496c8907233c4832780d07997da5e2709d5e9",
+      "git_blob": "e1fdb75e7c91683a2b7bf2aeba166a506495cbe3"
+    },
+    {
+      "path": "scripts/generate-m6-floorplan.py",
+      "sha256": "d25134a3a441bf75041806fe7cb0e2b2293992c5cd582beb3eb41cf154e4b052",
+      "git_blob": "006405cdd67787bd728bd7cf4d4ce5abc9495fed"
+    },
+    {
+      "path": "scripts/generate-m6-models.py",
+      "sha256": "8811a8424f13733393206c20ed37b3f9f228d966b36f6a9bbced146fb9972e65",
+      "git_blob": "ecb94d3501d4d0afda9c4e522af3add797bb14cb"
+    },
+    {
+      "path": "scripts/m7b-route-plan.json",
+      "sha256": "212dff2d01b1d262a01fe49091db33c0b742a2270b89d33038a26e4d23f58489",
+      "git_blob": "9ddba2e898964aa7cead105ac888db8047b1dc20"
+    },
+    {
+      "path": "scripts/m7b_completion.py",
+      "sha256": "9279b7bd4850d4eedf244b9dc260b778efe9d12127876b9b4f7ae8bcb20ca731",
+      "git_blob": "6af011c1fa20619db2a6e645f44b0a075e1040bd"
+    },
+    {
+      "path": "scripts/models/bc847b.lib",
+      "sha256": "68891439d7042632d8299d1f92d1f8da6ec6609f85075303b17f10a040c46c17",
+      "git_blob": "d3e89275cb92c647707db095c39b17b6bed2b33d"
+    },
+    {
+      "path": "scripts/release-m7c.py",
+      "sha256": "ac2dac3308423c69b1e6e8bcbf911566c00930af8c94ffe6ea8f0ff5059c77e2",
+      "git_blob": "667e4cba9c460dfeb410b059ec80438d9330257b"
+    },
+    {
+      "path": "scripts/review-m7c.py",
+      "sha256": "bd0d9214cd0337475b622be6857281cb2125debed855cf44d1d04403c61811e2",
+      "git_blob": "d968136098499fa8029f10823dfa2ed861cc1383"
+    },
+    {
+      "path": "scripts/route-m7a.py",
+      "sha256": "2d672f92ce6679b86561411d6f576f5f20aa53a5602da4358b07d24174cee19f",
+      "git_blob": "5e847b44386492ab15c5f02b1cd6050ed66398c9"
+    },
+    {
+      "path": "scripts/route-m7b.py",
+      "sha256": "ee0a16a006a9621b91cb60188b666ecfde06b7bdc0663b47cb683c9b13c71cfd",
+      "git_blob": "67ff1f97ec86f65fa5d19eadae5dea578ba0e2fb"
+    },
+    {
+      "path": "scripts/simulate-m3.py",
+      "sha256": "87528a9ee66511e69955c2337c1f578e6e9a6f432c2998b6236bfeb114614373",
+      "git_blob": "46e00df158623d91dd6fe5068d169a77caa428ee"
+    },
+    {
+      "path": "scripts/verify-body-orientation.py",
+      "sha256": "2d1f335a1ee8cee2fe57c1b7debcb2280bdb23adeafd74b28052fce5c1b4c116",
+      "git_blob": "2f3d05bdf7d2083ab2583f6016cb37c6058f28d3"
+    },
+    {
+      "path": "scripts/verify-m1.py",
+      "sha256": "6347863eb366795e796d45791429a05db34ad57854328834c39c25b5e119c12d",
+      "git_blob": "49dae8d6379713efcd407939cbbb6f6b7bfa9fca"
+    },
+    {
+      "path": "scripts/verify-m2.py",
+      "sha256": "214444acc08e9f0809f5a194f34a050a8a11092098e218dceb205a86f2f1bd0e",
+      "git_blob": "7c61da38781e60293cb5adaf55418006b3d7f5d0"
+    },
+    {
+      "path": "scripts/verify-m3.py",
+      "sha256": "09c620b67e761cfdf25c2189e201cf6c0fcbfe6a14d7951a17f1954e282d47fd",
+      "git_blob": "ed46e7a54fb6bc282dc715961f11b7cdccc9a468"
+    },
+    {
+      "path": "scripts/verify-m4.py",
+      "sha256": "ab41806732146b22d2bd92f087f2a97f3fa03b371a6a73460bd04cc8af3f76e4",
+      "git_blob": "fdd0a1a8f8b7f4ee0b26fb408d9464f13051a569"
+    },
+    {
+      "path": "scripts/verify-m5.py",
+      "sha256": "7e5ccacfae9203b4d6ed7644e6e588b748eaabc0e00d6f7d51b6a47f1bcea2bb",
+      "git_blob": "ab409fc87816185b16f44c763a63fa94a21d9845"
+    },
+    {
+      "path": "scripts/verify-m6.py",
+      "sha256": "d1939c7a1bb3dbe24ab27186820b1e44dd575b8ea2e8829b3e971d66d416e372",
+      "git_blob": "1de3ec45bff8434f79ff188838674734e34d774d"
+    },
+    {
+      "path": "scripts/verify-m7a.py",
+      "sha256": "8c127821d8e4015be7f76c04016570cd9238c2cc68a9768d47515ea5494ea0a8",
+      "git_blob": "6fc702d60adb99570843b888cb8c20858b337bc3"
+    },
+    {
+      "path": "scripts/verify-m7b.py",
+      "sha256": "49f61386fa100e22f793bc3addfd66b8199eae17011b4ee779b4f9e3281b6971",
+      "git_blob": "67389f9e7107dfbfad80ae405cf1cf64700ad591"
+    },
+    {
+      "path": "scripts/verify-m7c.py",
+      "sha256": "fc4aec1bd573c1fa89f1798a43ccf80a2e8348a727f691a5fab0eb2f539077f4",
+      "git_blob": "2308dab41168e51a104b0737926ea197de5b9709"
+    },
+    {
+      "path": "scripts/verify-release-m7c.py",
+      "sha256": "12d37a1dcb09c57ab6ae7c7b6eb86bb308b1b10c29185ec3d25a079cc20897d0",
+      "git_blob": "950b60552f5d182ac33a63a7fe1cc1ba63e0cd84"
+    }
+  ]
+}

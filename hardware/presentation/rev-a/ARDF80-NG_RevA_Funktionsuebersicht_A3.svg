@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<title>ARDF80-NG · Funktionsübersicht · Rev. A PROTOTYPE · 47473a9</title>
+<rect x="0" y="0" width="420" height="297" fill="#ffffff" stroke="none" stroke-width="0.35"/>
+<text x="12" y="22" font-family="Fira Sans, sans-serif" font-size="12.7" font-weight="600" fill="#182e3b" text-anchor="start">ARDF80-NG</text>
+<text x="12" y="31.5" font-family="Fira Sans, sans-serif" font-size="4.85" font-weight="400" fill="#405866" text-anchor="start">80-m-Peilempfänger für ARDF und Foxoring</text>
+<text x="408" y="17.5" font-family="Fira Sans, sans-serif" font-size="6.1" font-weight="600" fill="#182e3b" text-anchor="end">Funktionsübersicht</text>
+<text x="408" y="26" font-family="Fira Sans, sans-serif" font-size="3.7" font-weight="400" fill="#405866" text-anchor="end">Rev. A PROTOTYPE  ·  Quelle 47473a9</text>
+<path d="M12 37 L408 37" fill="none" stroke="#182e3b" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="12" y="47.3" font-family="Fira Sans, sans-serif" font-size="5.9" font-weight="600" fill="#075877" text-anchor="start">Empfangspfad</text>
+<text x="408" y="47.3" font-family="Fira Sans, sans-serif" font-size="3.75" font-weight="400" fill="#405866" text-anchor="end">Träger 3,500–3,620 MHz   /   Abgleich auf 1 kHz Hörton</text>
+<rect x="12" y="54" width="86" height="55" fill="#f3f8f8" stroke="#a6bac0" stroke-width="0.35"/>
+<rect x="12" y="54" width="86" height="1.05" fill="#075877" stroke="none" stroke-width="0.35"/>
+<text x="16" y="63" font-family="Fira Sans, sans-serif" font-size="3.15" font-weight="500" fill="#075877" text-anchor="start">J4 · W1 / W_RX · RV3A</text>
+<text x="16" y="72" font-family="Fira Sans, sans-serif" font-size="5.45" font-weight="600" fill="#182e3b" text-anchor="start">Magnetrahmen</text>
+<text x="16" y="82" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">W1: 6 Wdg. mit C11 und CT1</text>
+<text x="16" y="89" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">W_RX: 1 Wdg. → RF_P / RF_N</text>
+<text x="16" y="96" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">RV3A dämpft die HF vor U4.</text>
+<rect x="110" y="54" width="89" height="55" fill="#f3f8f8" stroke="#a6bac0" stroke-width="0.35"/>
+<rect x="110" y="54" width="89" height="1.05" fill="#075877" stroke="none" stroke-width="0.35"/>
+<text x="114" y="63" font-family="Fira Sans, sans-serif" font-size="3.15" font-weight="500" fill="#075877" text-anchor="start">U4 · SN74CBTLV3253D</text>
+<text x="114" y="72" font-family="Fira Sans, sans-serif" font-size="5.45" font-weight="600" fill="#182e3b" text-anchor="start">Tayloe-Mischer</text>
+<text x="114" y="82" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">7 / 9: RX_ATT_P / RF_N</text>
+<text x="114" y="89" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">C16–C19: je 270 nF</text>
+<text x="114" y="96" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">Vier Abtastwerte: I+, I−, Q+, Q−</text>
+<rect x="211" y="54" width="89" height="55" fill="#f3f8f8" stroke="#a6bac0" stroke-width="0.35"/>
+<rect x="211" y="54" width="89" height="1.05" fill="#075877" stroke="none" stroke-width="0.35"/>
+<text x="215" y="63" font-family="Fira Sans, sans-serif" font-size="3.15" font-weight="500" fill="#075877" text-anchor="start">U7 / U8 · OPA2320   |   U9 · TS912</text>
+<text x="215" y="72" font-family="Fira Sans, sans-serif" font-size="5.45" font-weight="600" fill="#182e3b" text-anchor="start">I/Q und Phasierung</text>
+<text x="215" y="82" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">Differenzverstärkung ≈ 11</text>
+<text x="215" y="89" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">I: Tiefpass, Q: Hochpass</text>
+<text x="215" y="96" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">RC-Phasierung bei etwa 1 kHz</text>
+<rect x="312" y="54" width="96" height="55" fill="#f3f8f8" stroke="#a6bac0" stroke-width="0.35"/>
+<rect x="312" y="54" width="96" height="1.05" fill="#075877" stroke="none" stroke-width="0.35"/>
+<text x="316" y="63" font-family="Fira Sans, sans-serif" font-size="3.15" font-weight="500" fill="#075877" text-anchor="start">U10 · TS922   |   J7 · PJ-324M0</text>
+<text x="316" y="72" font-family="Fira Sans, sans-serif" font-size="5.45" font-weight="600" fill="#182e3b" text-anchor="start">NF und Kopfhörer</text>
+<text x="316" y="82" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">U10A summiert I und Q (LSB).</text>
+<text x="316" y="89" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">RV3B dämpft, U10B treibt J7.</text>
+<text x="316" y="96" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">R56: 47 Ω   ·   C47: 100 µF</text>
+<path d="M98 81 L109.35 81" fill="none" stroke="#075877" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M109.35 81 l-2.75 1.2 l0.0 -2.4 Z" fill="#075877" stroke="#075877" stroke-width="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199 81 L210.35 81" fill="none" stroke="#075877" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210.35 81 l-2.75 1.2 l0.0 -2.4 Z" fill="#075877" stroke="#075877" stroke-width="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300 81 L311.35 81" fill="none" stroke="#075877" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M311.35 81 l-2.75 1.2 l0.0 -2.4 Z" fill="#075877" stroke="#075877" stroke-width="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53 122 L53 109.6" fill="none" stroke="#006754" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53 109.6 l1.1999999999999997 2.75 l-2.4 -1.4695761589768238e-16 Z" fill="#006754" stroke="#006754" stroke-width="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="57" y="117.2" font-family="Fira Sans, sans-serif" font-size="3.25" font-weight="500" fill="#006754" text-anchor="start">W_VR</text>
+<path d="M152 122 L152 109.6" fill="none" stroke="#006754" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M152 109.6 l1.1999999999999997 2.75 l-2.4 -1.4695761589768238e-16 Z" fill="#006754" stroke="#006754" stroke-width="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="117.2" font-family="Fira Sans, sans-serif" font-size="3.2" font-weight="500" fill="#006754" text-anchor="start">QSD_S0 / QSD_S1</text>
+<path d="M359 109 L359 122" fill="none" stroke="#075877" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M359 122 l-1.2000000000000002 -2.75 l2.4 -1.4695761589768238e-16 Z" fill="#075877" stroke="#075877" stroke-width="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="363" y="117.2" font-family="Fira Sans, sans-serif" font-size="3.25" font-weight="500" fill="#075877" text-anchor="start">HP_AC</text>
+<path d="M12 122 L97 122" fill="none" stroke="#006754" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 122 L260 122" fill="none" stroke="#006754" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M272 122 L408 122" fill="none" stroke="#075877" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="12" y="131" font-family="Fira Sans, sans-serif" font-size="5.25" font-weight="600" fill="#006754" text-anchor="start">Vor-/Rück-Peilung</text>
+<text x="12" y="139" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">J9.1: E-Stab → Q3 → Q4/Q5</text>
+<text x="12" y="145" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">RV4 gleicht den Pegel ab.</text>
+<text x="12" y="151" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">SW2 schaltet über J10 Versorgung</text>
+<text x="12" y="157" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">und Rückweg von W_VR.</text>
+<text x="12" y="167" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">J4.5/6: W_VR, 3 Wdg.</text>
+<text x="12" y="173" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">J4.1/2: W1 · J4.3/4: W_RX</text>
+<text x="12" y="179" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">J4.7: Schirm mit Spalt · J4.8: frei</text>
+<text x="110" y="131" font-family="Fira Sans, sans-serif" font-size="5.25" font-weight="600" fill="#006754" text-anchor="start">Oszillator und Quadraturtakt</text>
+<text x="110" y="139" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">Q2: Colpitts-VFO mit Varaktor D3, Abstimmung über RV1.</text>
+<text x="110" y="145" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">Für 1 kHz Hörton: 14,004–14,484 MHz Mastertakt.</text>
+<text x="110" y="160" font-family="Fira Sans, sans-serif" font-size="3.6" font-weight="500" fill="#006754" text-anchor="start">S1</text>
+<text x="110" y="171" font-family="Fira Sans, sans-serif" font-size="3.6" font-weight="500" fill="#006754" text-anchor="start">S0</text>
+<path d="M121 153 V174" fill="none" stroke="#a6bac0" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.1 1.2"/>
+<path d="M136 153 V174" fill="none" stroke="#a6bac0" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.1 1.2"/>
+<path d="M151 153 V174" fill="none" stroke="#a6bac0" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.1 1.2"/>
+<path d="M166 153 V174" fill="none" stroke="#a6bac0" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.1 1.2"/>
+<path d="M181 153 V174" fill="none" stroke="#a6bac0" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.1 1.2"/>
+<path d="M121 161 H151 V155 H181 V161" fill="none" stroke="#006754" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M121 172 H136 V166 H166 V172 H181" fill="none" stroke="#006754" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128.5" y="179" font-family="Fira Mono, sans-serif" font-size="3.2" font-weight="500" fill="#006754" text-anchor="middle">00</text>
+<text x="143.5" y="179" font-family="Fira Mono, sans-serif" font-size="3.2" font-weight="500" fill="#006754" text-anchor="middle">01</text>
+<text x="158.5" y="179" font-family="Fira Mono, sans-serif" font-size="3.2" font-weight="500" fill="#006754" text-anchor="middle">11</text>
+<text x="173.5" y="179" font-family="Fira Mono, sans-serif" font-size="3.2" font-weight="500" fill="#006754" text-anchor="middle">10</text>
+<text x="188" y="159" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">U6 puffert den VFO.</text>
+<text x="188" y="166" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">U5 teilt durch vier.</text>
+<text x="188" y="173" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">S0 → U4.14  ·  S1 → U4.2</text>
+<text x="272" y="131" font-family="Fira Sans, sans-serif" font-size="5.25" font-weight="600" fill="#075877" text-anchor="start">Kopfhöreranschluss J7</text>
+<text x="272" y="139" font-family="Fira Sans, sans-serif" font-size="3.55" font-weight="400" fill="#182e3b" text-anchor="start">Zwei 32-Ω-Kapseln in Reihe am 3,5-mm-TRS-Stecker.</text>
+<path d="M282 156 L302 156" fill="none" stroke="#075877" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M318 156 L340 156" fill="none" stroke="#075877" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340 156 L360 156" fill="none" stroke="#075877" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M376 156 L398 156" fill="none" stroke="#075877" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="302" y="153.7" width="16" height="4.6" fill="#ffffff" stroke="#075877" stroke-width="0.55"/>
+<text x="310" y="151.2" font-family="Fira Sans, sans-serif" font-size="3.5" font-weight="400" fill="#075877" text-anchor="middle">32 Ω</text>
+<rect x="360" y="153.7" width="16" height="4.6" fill="#ffffff" stroke="#075877" stroke-width="0.55"/>
+<text x="368" y="151.2" font-family="Fira Sans, sans-serif" font-size="3.5" font-weight="400" fill="#075877" text-anchor="middle">32 Ω</text>
+<circle cx="282" cy="156" r="0.9" fill="#075877"/>
+<circle cx="340" cy="156" r="0.9" fill="#075877"/>
+<circle cx="398" cy="156" r="0.9" fill="#075877"/>
+<path d="M340 156 L340 162.5" fill="none" stroke="#075877" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="282" y="169" font-family="Fira Sans, sans-serif" font-size="3.7" font-weight="500" fill="#182e3b" text-anchor="middle">5 · Spitze</text>
+<text x="340" y="169" font-family="Fira Sans, sans-serif" font-size="3.7" font-weight="500" fill="#182e3b" text-anchor="middle">2 · Schaft</text>
+<text x="398" y="169" font-family="Fira Sans, sans-serif" font-size="3.7" font-weight="500" fill="#182e3b" text-anchor="middle">1 · Ring</text>
+<text x="282" y="176" font-family="Fira Mono, sans-serif" font-size="3.1" font-weight="400" fill="#405866" text-anchor="middle">HP_AC</text>
+<text x="340" y="176" font-family="Fira Sans, sans-serif" font-size="3.5" font-weight="400" fill="#405866" text-anchor="middle">an J7 offen</text>
+<text x="398" y="176" font-family="Fira Mono, sans-serif" font-size="3.1" font-weight="400" fill="#405866" text-anchor="middle">BATT_PROT_N</text>
+<path d="M12 187 L408 187" fill="none" stroke="#182e3b" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="12" y="198" font-family="Fira Sans, sans-serif" font-size="5.9" font-weight="600" fill="#92512a" text-anchor="start">Stromversorgung und Ladung</text>
+<text x="408" y="198" font-family="Fira Sans, sans-serif" font-size="3.75" font-weight="400" fill="#405866" text-anchor="end">1S Li-Ion   /   Molicel INR-18650-P30B   /   3000 mAh</text>
+<rect x="12" y="204" width="86" height="40" fill="#faf6f2" stroke="#a6bac0" stroke-width="0.35"/>
+<rect x="12" y="204" width="86" height="0.85" fill="#92512a" stroke="none" stroke-width="0.35"/>
+<text x="16" y="212.6" font-family="Fira Sans, sans-serif" font-size="3.3" font-weight="500" fill="#92512a" text-anchor="start">J1  ·  5 V</text>
+<text x="16" y="221" font-family="Fira Sans, sans-serif" font-size="5.0" font-weight="600" fill="#182e3b" text-anchor="start">USB-C-Eingang</text>
+<text x="16" y="230.0" font-family="Fira Sans, sans-serif" font-size="3.5" font-weight="400" fill="#182e3b" text-anchor="start">CC1 / CC2: je 5,1 kΩ.</text>
+<text x="16" y="236.2" font-family="Fira Sans, sans-serif" font-size="3.5" font-weight="400" fill="#182e3b" text-anchor="start">Datenleitungen offen.</text>
+<rect x="110" y="204" width="89" height="40" fill="#faf6f2" stroke="#a6bac0" stroke-width="0.35"/>
+<rect x="110" y="204" width="89" height="0.85" fill="#92512a" stroke="none" stroke-width="0.35"/>
+<text x="114" y="212.6" font-family="Fira Sans, sans-serif" font-size="3.3" font-weight="500" fill="#92512a" text-anchor="start">U1  ·  TP4056</text>
+<text x="114" y="221" font-family="Fira Sans, sans-serif" font-size="5.0" font-weight="600" fill="#182e3b" text-anchor="start">Laderegler</text>
+<text x="114" y="230.0" font-family="Fira Sans, sans-serif" font-size="3.5" font-weight="400" fill="#182e3b" text-anchor="start">R3: 3,3 kΩ → ca. 364 mA</text>
+<text x="114" y="236.2" font-family="Fira Sans, sans-serif" font-size="3.5" font-weight="400" fill="#182e3b" text-anchor="start">4,2 V Ladeschluss, RT1: 10 kΩ.</text>
+<rect x="211" y="204" width="89" height="40" fill="#faf6f2" stroke="#a6bac0" stroke-width="0.35"/>
+<rect x="211" y="204" width="89" height="0.85" fill="#92512a" stroke="none" stroke-width="0.35"/>
+<text x="215" y="212.6" font-family="Fira Sans, sans-serif" font-size="3.3" font-weight="500" fill="#92512a" text-anchor="start">J2  ·  U2 / Q1</text>
+<text x="215" y="221" font-family="Fira Sans, sans-serif" font-size="5.0" font-weight="600" fill="#182e3b" text-anchor="start">Zelle und Schutz</text>
+<text x="215" y="230.0" font-family="Fira Sans, sans-serif" font-size="3.5" font-weight="400" fill="#182e3b" text-anchor="start">1: BATT_PROT_P · 2: BATT_RAW_N</text>
+<text x="215" y="236.2" font-family="Fira Sans, sans-serif" font-size="3.5" font-weight="400" fill="#182e3b" text-anchor="start">DW01A / FS8205A im Minuspfad.</text>
+<rect x="312" y="204" width="96" height="40" fill="#faf6f2" stroke="#a6bac0" stroke-width="0.35"/>
+<rect x="312" y="204" width="96" height="0.85" fill="#92512a" stroke="none" stroke-width="0.35"/>
+<text x="316" y="212.6" font-family="Fira Sans, sans-serif" font-size="3.3" font-weight="500" fill="#92512a" text-anchor="start">SW1  ·  U3  ·  TPS7A2030</text>
+<text x="316" y="221" font-family="Fira Sans, sans-serif" font-size="5.0" font-weight="600" fill="#182e3b" text-anchor="start">Empfängerversorgung</text>
+<text x="316" y="230.0" font-family="Fira Sans, sans-serif" font-size="3.5" font-weight="400" fill="#182e3b" text-anchor="start">3V0_RX → R10 (0 Ω) → 3V0_A</text>
+<text x="316" y="236.2" font-family="Fira Sans, sans-serif" font-size="3.5" font-weight="400" fill="#182e3b" text-anchor="start">3V0_RX → R11 (0 Ω) → 3V0_CLK</text>
+<path d="M98 224 L109.35 224" fill="none" stroke="#92512a" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M109.35 224 l-2.75 1.2 l0.0 -2.4 Z" fill="#92512a" stroke="#92512a" stroke-width="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199 224 L210.35 224" fill="none" stroke="#92512a" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210.35 224 l-2.75 1.2 l0.0 -2.4 Z" fill="#92512a" stroke="#92512a" stroke-width="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300 224 L311.35 224" fill="none" stroke="#92512a" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M311.35 224 l-2.75 1.2 l0.0 -2.4 Z" fill="#92512a" stroke="#92512a" stroke-width="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="12" y="253" font-family="Fira Sans, sans-serif" font-size="3.8" font-weight="400" fill="#182e3b" text-anchor="start">BATT_PROT_N ist die gemeinsame Signal- und Versorgungsmasse. SW1 schaltet den Empfänger hinter dem Zellschutz.</text>
+<text x="12" y="261" font-family="Fira Sans, sans-serif" font-size="3.8" font-weight="400" fill="#182e3b" text-anchor="start">Bestückung Rev. A: J3, J5, J6 und J8 bleiben frei. RV1 und RV3 sitzen auf der Platine, der V/R-Taster SW2 am Gehäuse.</text>
+<path d="M12 270 L408 270" fill="none" stroke="#182e3b" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="12" y="278" font-family="Fira Sans, sans-serif" font-size="4.0" font-weight="600" fill="#182e3b" text-anchor="start">ARDF80-NG  /  Rev. A PROTOTYPE</text>
+<text x="12" y="285" font-family="Fira Mono, sans-serif" font-size="3.3" font-weight="400" fill="#405866" text-anchor="start">Native Quelle: hardware/kicad/ardf80-ng.kicad_sch</text>
+<text x="408" y="278" font-family="Fira Sans, sans-serif" font-size="3.7" font-weight="400" fill="#182e3b" text-anchor="end">Funktionsübersicht für den Vortrag   ·   A3 quer   ·   1 / 1</text>
+<text x="408" y="285" font-family="Fira Sans, sans-serif" font-size="3.3" font-weight="400" fill="#405866" text-anchor="end">Elektronik 933366b   /   Repository 47473a9</text>
+</svg>

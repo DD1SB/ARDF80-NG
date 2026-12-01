@@ -1,0 +1,19 @@
+ERC report (2026-10-07T23:55:17, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /01 Power/
+
+***** Sheet /02 Tuned loop / RF/
+
+***** Sheet /03 Future clock / interface only/
+
+***** Sheet /04 QSD / raw differential I-Q/
+
+***** Sheet /05 Audio / headphone - placeholder/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - None

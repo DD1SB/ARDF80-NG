@@ -1,0 +1,27 @@
+{
+  "CAD_PASS": true,
+  "baseline": "47473a954cf22485a9777441398b0632c21675db",
+  "new_supports_required": false,
+  "method": "Above-bed downward planes >45.01deg compared by area with the baseline shell/lid in the same bed orientation; normal/plane rounding0.001, area allowance0.001mm2, facet slivers <0.0001mm altitude excluded as in the ring audit",
+  "scope": "No new support demand from entry slot or cover fastener holes. Inherited body features are reported, not qualified as support-free.",
+  "body_parts": [
+    {
+      "part": "main-enclosure",
+      "new_support_planes": 0,
+      "baseline_overhang_area_mm2": 163.88423016389754,
+      "current_overhang_area_mm2": 152.57808601297646,
+      "baseline_STL_sha256": "5cdd90993ec230c744050aeb53e8ead26348698f801dd9ed0c606234452a7803",
+      "current_STL_sha256": "56950637466df4e6f80bd297a5b5ab453ac51c3c695af24f41cfad5839972b6e"
+    },
+    {
+      "part": "main-service-cover",
+      "new_support_planes": 0,
+      "baseline_overhang_area_mm2": 887.9451977639807,
+      "current_overhang_area_mm2": 887.9451977639807,
+      "baseline_STL_sha256": "068cbb4481e5a0d75b130bab4ae18f17b64f94ef75e3d5431c592298b32c44ee",
+      "current_STL_sha256": "23b22efe161c5b515009bb2ec348ad5ee6b66be440055cb92f91f107b560b3be"
+    }
+  ],
+  "new_cartridge_saddle_support_evidence": "../antenna-fdm/validation.json",
+  "slicer_toolpaths": "PENDING"
+}

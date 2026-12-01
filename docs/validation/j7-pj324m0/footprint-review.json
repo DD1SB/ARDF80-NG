@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "report": "footprint-review.md",
+  "all_native_pin_maps_and_models_audited": true,
+  "source_patterns_unchanged_except_J7": true,
+  "J7_drawing_and_user_contact_verification": "docs/J7_PJ324M0_REVA.md",
+  "purchased_part_fit": "pending"
+}

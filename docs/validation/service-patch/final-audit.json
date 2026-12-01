@@ -1,0 +1,15 @@
+{
+  "PASS": true,
+  "release_manifest_files_verified": 69,
+  "native_source_hash_current": true,
+  "source_reference_and_release_hashes_verified": true,
+  "unchanged_release_files_match_bdd2a7e": true,
+  "archive_9_file_CRC_content_SHA_pass": true,
+  "assembly_PDF_pages": {
+    "front": 6,
+    "back": 3,
+    "service": 2
+  },
+  "visual_silk_and_fab_review": "PASS; new text clear of pads/courtyards/edges and readable",
+  "routing_footprints_and_all_electrical_files_unchanged": true
+}

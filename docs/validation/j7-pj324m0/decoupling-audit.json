@@ -1,0 +1,216 @@
+[
+  {
+    "device": "U4",
+    "pin": "16",
+    "net": "/3V0_A",
+    "bypass": [
+      {
+        "capacitor": "C14",
+        "supply_land_distance_mm": 2.926,
+        "ground_net": "/BATT_PROT_N"
+      },
+      {
+        "capacitor": "C15",
+        "supply_land_distance_mm": 5.997,
+        "ground_net": "/BATT_PROT_N"
+      }
+    ],
+    "review": "QSD local VCC"
+  },
+  {
+    "device": "U5",
+    "pin": "14",
+    "net": "/3V0_CLK",
+    "bypass": [
+      {
+        "capacitor": "C30",
+        "supply_land_distance_mm": 6.004,
+        "ground_net": "/BATT_PROT_N"
+      },
+      {
+        "capacitor": "C31",
+        "supply_land_distance_mm": 4.68,
+        "ground_net": "/BATT_PROT_N"
+      }
+    ],
+    "review": "clock; local bypasses and dedicated return corridor"
+  },
+  {
+    "device": "U6",
+    "pin": "5",
+    "net": "/3V0_CLK",
+    "bypass": [
+      {
+        "capacitor": "C28",
+        "supply_land_distance_mm": 3.238,
+        "ground_net": "/BATT_PROT_N"
+      },
+      {
+        "capacitor": "C29",
+        "supply_land_distance_mm": 5.0,
+        "ground_net": "/BATT_PROT_N"
+      }
+    ],
+    "review": "Schmitt buffer"
+  },
+  {
+    "device": "U7",
+    "pin": "8",
+    "net": "/3V0_A",
+    "bypass": [
+      {
+        "capacitor": "C35",
+        "supply_land_distance_mm": 3.576,
+        "ground_net": "/BATT_PROT_N"
+      }
+    ],
+    "review": "I differential amplifier"
+  },
+  {
+    "device": "U8",
+    "pin": "8",
+    "net": "/3V0_A",
+    "bypass": [
+      {
+        "capacitor": "C36",
+        "supply_land_distance_mm": 3.811,
+        "ground_net": "/BATT_PROT_N"
+      },
+      {
+        "capacitor": "C37",
+        "supply_land_distance_mm": 9.984,
+        "ground_net": "/BATT_PROT_N"
+      }
+    ],
+    "review": "Q differential amplifier; C37 is shared bulk"
+  },
+  {
+    "device": "U9",
+    "pin": "8",
+    "net": "/3V0_A",
+    "bypass": [
+      {
+        "capacitor": "C49",
+        "supply_land_distance_mm": 4.375,
+        "ground_net": "/BATT_PROT_N"
+      }
+    ],
+    "review": "phasing, separate quiet branch"
+  },
+  {
+    "device": "U10",
+    "pin": "8",
+    "net": "/3V0_A",
+    "bypass": [
+      {
+        "capacitor": "C50",
+        "supply_land_distance_mm": 3.645,
+        "ground_net": "/BATT_PROT_N"
+      },
+      {
+        "capacitor": "C51",
+        "supply_land_distance_mm": 30.981,
+        "ground_net": "/BATT_PROT_N"
+      }
+    ],
+    "review": "headphone; C51 is lower-board bulk, not local HF bypass"
+  },
+  {
+    "device": "U11",
+    "pin": "5",
+    "net": "/3V0_A",
+    "bypass": [
+      {
+        "capacitor": "C48",
+        "supply_land_distance_mm": 4.079,
+        "ground_net": "/BATT_PROT_N"
+      }
+    ],
+    "review": "reference buffer"
+  },
+  {
+    "device": "U3",
+    "pin": "1",
+    "net": "/01 Power/BATT_SW",
+    "bypass": [
+      {
+        "capacitor": "C5",
+        "supply_land_distance_mm": 2.569,
+        "ground_net": "/BATT_PROT_N"
+      },
+      {
+        "capacitor": "C6",
+        "supply_land_distance_mm": 4.725,
+        "ground_net": "/BATT_PROT_N"
+      }
+    ],
+    "review": "LDO input, B.Cu"
+  },
+  {
+    "device": "U3",
+    "pin": "5",
+    "net": "/01 Power/3V0_RX",
+    "bypass": [
+      {
+        "capacitor": "C7",
+        "supply_land_distance_mm": 1.913,
+        "ground_net": "/BATT_PROT_N"
+      },
+      {
+        "capacitor": "C8",
+        "supply_land_distance_mm": 3.516,
+        "ground_net": "/BATT_PROT_N"
+      }
+    ],
+    "review": "LDO output, B.Cu"
+  },
+  {
+    "device": "L1",
+    "pin": "1",
+    "net": "/03 Analog VFO {slash} quadrature clock/VFO_3V",
+    "bypass": [
+      {
+        "capacitor": "C20",
+        "supply_land_distance_mm": 9.002,
+        "ground_net": "/BATT_PROT_N"
+      },
+      {
+        "capacitor": "C21",
+        "supply_land_distance_mm": 2.309,
+        "ground_net": "/BATT_PROT_N"
+      }
+    ],
+    "review": "filtered VFO supply; transistor collector is the tank, not supply pin"
+  },
+  {
+    "device": "Q3",
+    "pin": "1",
+    "net": "/02 Loop {slash} momentary V-R sense/VR_3V",
+    "bypass": [
+      {
+        "capacitor": "C53",
+        "supply_land_distance_mm": 21.926,
+        "ground_net": "/BATT_PROT_N"
+      },
+      {
+        "capacitor": "C54",
+        "supply_land_distance_mm": 22.096,
+        "ground_net": "/BATT_PROT_N"
+      }
+    ],
+    "review": "switched V/R drain supply"
+  },
+  {
+    "device": "U2",
+    "pin": "5",
+    "net": "/01 Power/PROT_VCC",
+    "bypass": [
+      {
+        "capacitor": "C4",
+        "supply_land_distance_mm": 5.951,
+        "ground_net": "/01 Power/BATT_RAW_N"
+      }
+    ],
+    "review": "protection bypass to RAW negative"
+  }
+]

@@ -1,0 +1,410 @@
+{
+  "classification": "deterministic, conditional small-signal calculations; no measured performance claim",
+  "iq_gain": 10.95475113122172,
+  "phasing": [
+    {
+      "frequency_hz": 300,
+      "relative_phase_deg": 90.0,
+      "q_over_i_amplitude": 0.2978229835603124,
+      "rejection_db": 5.335377017091581
+    },
+    {
+      "frequency_hz": 500,
+      "relative_phase_deg": 90.00000000000001,
+      "q_over_i_amplitude": 0.4963716392671873,
+      "rejection_db": 9.4585857989888
+    },
+    {
+      "frequency_hz": 700,
+      "relative_phase_deg": 90.0,
+      "q_over_i_amplitude": 0.6949202949740622,
+      "rejection_db": 14.894719243091302
+    },
+    {
+      "frequency_hz": 1000,
+      "relative_phase_deg": 90.00000000000001,
+      "q_over_i_amplitude": 0.9927432785343746,
+      "rejection_db": 48.77421798086918
+    },
+    {
+      "frequency_hz": 1007.3097664044008,
+      "relative_phase_deg": 90.0,
+      "q_over_i_amplitude": 0.9999999999999999,
+      "rejection_db": 300
+    },
+    {
+      "frequency_hz": 1400,
+      "relative_phase_deg": 90.0,
+      "q_over_i_amplitude": 1.3898405899481243,
+      "rejection_db": 15.749637549632657
+    },
+    {
+      "frequency_hz": 1800,
+      "relative_phase_deg": 90.0,
+      "q_over_i_amplitude": 1.7869379013618747,
+      "rejection_db": 10.983736581586419
+    },
+    {
+      "frequency_hz": 2000,
+      "relative_phase_deg": 90.00000000000001,
+      "q_over_i_amplitude": 1.985486557068749,
+      "rejection_db": 9.627288310264621
+    },
+    {
+      "frequency_hz": 2500,
+      "relative_phase_deg": 90.0,
+      "q_over_i_amplitude": 2.4818581963359367,
+      "rejection_db": 7.420088664949958
+    }
+  ],
+  "tolerance": {
+    "extreme_part_corners": [
+      {
+        "frequency_hz": 700,
+        "worst_rejection_db": 12.831389140739578,
+        "corner_combinations": 65536
+      },
+      {
+        "frequency_hz": 1000,
+        "worst_rejection_db": 21.912355064919062,
+        "corner_combinations": 65536
+      },
+      {
+        "frequency_hz": 1400,
+        "worst_rejection_db": 12.353901525407613,
+        "corner_combinations": 65536
+      }
+    ],
+    "conservative_dense_envelope_min_db": 10.207861911929514,
+    "envelope_step_hz": 10,
+    "knob_sweep_step": 0.05,
+    "assumptions": "Phasing R 1%, gain/weight R 0.1%, phasing C 2%, independent original sampling C 10%; ideal op amps; no unmeasured clock/coupling mismatch"
+  },
+  "total_response": {
+    "minus_3db_hz": [
+      273.81240578864083,
+      1470.6656861473348
+    ],
+    "minus_6db_hz": [
+      178.00718669538065,
+      2005.357697260412
+    ],
+    "peak_frequency_hz": 675.8015003139828,
+    "peak_pre_integration_to_headphone_gain": 1600.071262433408,
+    "normalized_one_side_enbw_hz": 1433.1785126903314,
+    "normalized_image_enbw_hz": 144.49788395530268,
+    "conditional_white_image_to_wanted_noise_ratio": 0.10082336755388162,
+    "conditional_image_noise_penalty_db": 0.4171763990669213,
+    "gain_at_1khz_db": 63.36118233402719,
+    "actual_raw_samples_to_headphone_gain_at_1khz_db": 65.05072325530207,
+    "at_hz_db_relative_peak": {
+      "300": -2.465810762000857,
+      "700": -0.005541108866763081,
+      "1000": -0.7216041714963022,
+      "1400": -2.614413884270374,
+      "2000": -5.962337158315862,
+      "2500": -8.689506331464255
+    },
+    "qsd_pole_hz_weak": 1450.1123663343608,
+    "sum_lowpass_hz": 1881.2641027410796,
+    "audio_highpass_hz": 338.62753849339435
+  },
+  "beat_offset_alignment": {
+    "selected_rf_sideband": "lower",
+    "nominal_beat_hz": 1000,
+    "lo_mhz": [
+      3.501,
+      3.621
+    ],
+    "master_mhz": [
+      14.004,
+      14.484
+    ],
+    "carrier_mhz_at_1khz_beat": [
+      3.5,
+      3.62
+    ],
+    "nominal_existing_adjustments": {
+      "trim_pf": 12.501066142202438,
+      "span_r_ohm": 5928.776448434737,
+      "bias_low_v": 1.5405684219934073,
+      "bias_high_v": 2.99,
+      "junction_low_pf": 41.56699283183199,
+      "junction_high_pf": 28.6498,
+      "effective_tuning_low_pf": 17.207231975093983,
+      "effective_tuning_high_pf": 12.52999127924013
+    },
+    "conditional_existing_tolerance_corners": {
+      "count": 2048,
+      "all_alignable": true,
+      "trim_pf": [
+        7.1149830294214365,
+        21.611849792577978
+      ],
+      "span_ohm": [
+        500.59466525940616,
+        10292.329224074918
+      ],
+      "low_bias_v": [
+        1.2755469006140348,
+        1.6861475494830436
+      ],
+      "warning": "Not a guaranteed production envelope: +/-10% below 3V C/V scaling and 12..20pF parasitic range need hardware qualification."
+    },
+    "scope": "same unchanged M3 circuit and two controls; conditional typical-CV envelope, actual alignment requires hardware"
+  },
+  "attenuation": {
+    "law": [
+      {
+        "cw_fraction": 1,
+        "track_fraction": 0.999,
+        "rf_open_gain": 0.9602320184107388,
+        "qsd_source_r_ohm": 396.4945350974885,
+        "qsd_node_r_ohm": 406.4945350974885,
+        "qsd_pole_hz": 1450.1123663343608,
+        "conditional_loop_q": 22.71488291244663,
+        "conditional_rf_bandwidth_hz": 156725.43916347006,
+        "rf_atten_db_1khz": -0.0,
+        "af_atten_db": -0.0,
+        "total_atten_db_1khz": 9.643274665532871e-16
+      },
+      {
+        "cw_fraction": 0.9,
+        "track_fraction": 0.8193600000000001,
+        "rf_open_gain": 0.7875632698748979,
+        "qsd_source_r_ohm": 1725.6034785831812,
+        "qsd_node_r_ohm": 1735.6034785831812,
+        "qsd_pole_hz": 339.62985178699853,
+        "conditional_loop_q": 26.947008160633978,
+        "conditional_rf_bandwidth_hz": 132111.14119899552,
+        "rf_atten_db_1khz": 9.886262188754099,
+        "af_atten_db": 1.721814594713229,
+        "total_atten_db_1khz": 11.608076783467325
+      },
+      {
+        "cw_fraction": 0.75,
+        "track_fraction": 0.5499,
+        "rf_open_gain": 0.5285601470711365,
+        "qsd_source_r_ohm": 2559.2738327924676,
+        "qsd_node_r_ohm": 2569.2738327924676,
+        "qsd_pole_hz": 229.4277646347783,
+        "conditional_loop_q": 27.508478586202536,
+        "conditional_rf_bandwidth_hz": 129414.64533722319,
+        "rf_atten_db_1khz": 16.5059616977711,
+        "af_atten_db": 5.185635370882063,
+        "total_atten_db_1khz": 21.69159706865316
+      },
+      {
+        "cw_fraction": 0.5,
+        "track_fraction": 0.1008,
+        "rf_open_gain": 0.096888275731534,
+        "qsd_source_r_ohm": 906.2118290042932,
+        "qsd_node_r_ohm": 916.2118290042932,
+        "qsd_pole_hz": 643.3695064085914,
+        "conditional_loop_q": 27.7356466383285,
+        "conditional_rf_bandwidth_hz": 128354.67823852203,
+        "rf_atten_db_1khz": 23.567610393567833,
+        "af_atten_db": 19.922099122329517,
+        "total_atten_db_1khz": 43.489709515897346
+      },
+      {
+        "cw_fraction": 0.25,
+        "track_fraction": 0.0509,
+        "rf_open_gain": 0.048924734471578184,
+        "qsd_source_r_ohm": 482.92838848465465,
+        "qsd_node_r_ohm": 492.92838848465465,
+        "qsd_pole_hz": 1195.8385152137682,
+        "conditional_loop_q": 27.747803890891063,
+        "conditional_rf_bandwidth_hz": 128298.44170726111,
+        "rf_atten_db_1khz": 26.47007837119498,
+        "af_atten_db": 25.856954117784472,
+        "total_atten_db_1khz": 52.32703248897945
+      },
+      {
+        "cw_fraction": 0.1,
+        "track_fraction": 0.020960000000000006,
+        "rf_open_gain": 0.020146609715604693,
+        "qsd_source_r_ohm": 205.16658783446684,
+        "qsd_node_r_ohm": 215.16658783446684,
+        "qsd_pole_hz": 2739.564530556639,
+        "conditional_loop_q": 27.754435094402478,
+        "conditional_rf_bandwidth_hz": 128267.78811714967,
+        "rf_atten_db_1khz": 32.417164943147434,
+        "af_atten_db": 33.56348419828586,
+        "total_atten_db_1khz": 65.98064914143329
+      },
+      {
+        "cw_fraction": 0.05,
+        "track_fraction": 0.010980000000000004,
+        "rf_open_gain": 0.010553901463613529,
+        "qsd_source_r_ohm": 108.58219912721525,
+        "qsd_node_r_ohm": 118.58219912721525,
+        "qsd_pole_hz": 4970.921070200663,
+        "conditional_loop_q": 27.756537742396816,
+        "conditional_rf_bandwidth_hz": 128258.07141509102,
+        "rf_atten_db_1khz": 37.66201496859317,
+        "af_atten_db": 39.17926296223818,
+        "total_atten_db_1khz": 76.84127793083134
+      },
+      {
+        "cw_fraction": 0,
+        "track_fraction": 0.001,
+        "rf_open_gain": 0.0009611932116223612,
+        "qsd_source_r_ohm": 9.989889053541775,
+        "qsd_node_r_ohm": 19.989889053541773,
+        "qsd_pole_hz": 29488.045211925022,
+        "conditional_loop_q": 27.75851448573009,
+        "conditional_rf_bandwidth_hz": 128248.93788282874,
+        "rf_atten_db_1khz": 58.306760477290645,
+        "af_atten_db": 59.99130976451965,
+        "total_atten_db_1khz": 118.2980702418103
+      }
+    ],
+    "endpoint_range_db_with_max_1percent_residual": 77.7029958094093,
+    "track_tolerance_percent": 20,
+    "taper_model": "piecewise-linear 10% midpoint; nominal 0.1% endpoint; maximum 1% audited",
+    "no_lc_detuning_in_resistive_model": true,
+    "conditional_loop_q_with_track_tolerance": [
+      22.47476867229502,
+      27.939228444842545
+    ],
+    "effective_harness_stray_detuning": [
+      {
+        "effective_rx_stray_pf": 0,
+        "reflected_primary_pf": 0.0,
+        "resonance_shift_hz": 0.0
+      },
+      {
+        "effective_rx_stray_pf": 20,
+        "reflected_primary_pf": 0.5555555555555556,
+        "resonance_shift_hz": -11080.47683874435
+      },
+      {
+        "effective_rx_stray_pf": 100,
+        "reflected_primary_pf": 2.7777777777777777,
+        "resonance_shift_hz": -54389.7830538536
+      }
+    ]
+  },
+  "gain_budget": [
+    {
+      "setting": "weak",
+      "cw_fraction": 1,
+      "w_rx_open_peak_v": 5e-05,
+      "residual_fraction": 0.001,
+      "stage_peak_v": {
+        "qsd": 3.558477812194763e-05,
+        "iq": 0.0003898223883856797,
+        "phase_i": 0.00027664800538430314,
+        "phase_q": 0.0002746404478652084,
+        "sum": 0.002287910515013811,
+        "af_wiper": 0.0021648690766335205,
+        "driver": 0.11040482857396668
+      },
+      "headphone_pair_peak_v": 0.06365029561652319
+    },
+    {
+      "setting": "mid",
+      "cw_fraction": 0.5,
+      "w_rx_open_peak_v": 0.004,
+      "residual_fraction": 0.001,
+      "stage_peak_v": {
+        "qsd": 0.00018878771481583832,
+        "iq": 0.0020681224324395685,
+        "phase_i": 0.001467699041592445,
+        "phase_q": 0.001457048358452243,
+        "sum": 0.012138038246364228,
+        "af_wiper": 0.0011588738100339875,
+        "driver": 0.05910069376325672
+      },
+      "headphone_pair_peak_v": 0.034072573435070946
+    },
+    {
+      "setting": "maximum attenuation",
+      "cw_fraction": 0,
+      "w_rx_open_peak_v": 1.0,
+      "residual_fraction": 0.01,
+      "stage_peak_v": {
+        "qsd": 0.008509544496730349,
+        "iq": 0.09321994220173833,
+        "phase_i": 0.06615605424549371,
+        "phase_q": 0.06567597818656934,
+        "sum": 0.5471181038512456,
+        "af_wiper": 0.0051821287642264055,
+        "driver": 0.2642802024556293
+      },
+      "headphone_pair_peak_v": 0.15236211340725628
+    }
+  ],
+  "clipping_limits_at_1khz": [
+    {
+      "cw_fraction": 1,
+      "w_rx_open_peak_first_amp_limit_v": 0.3078324990438345,
+      "w_rx_open_peak_pre_af_limit_v": 0.019668601418062176,
+      "w_rx_open_peak_headphone_limit_v": 0.00036230299450355704
+    },
+    {
+      "cw_fraction": 0.75,
+      "w_rx_open_peak_first_amp_limit_v": 2.058792383547593,
+      "w_rx_open_peak_pre_af_limit_v": 0.13154415768418792,
+      "w_rx_open_peak_headphone_limit_v": 0.0044020176243921615
+    },
+    {
+      "cw_fraction": 0.5,
+      "w_rx_open_peak_first_amp_limit_v": 4.6418915289632,
+      "w_rx_open_peak_pre_af_limit_v": 0.2965882893867407,
+      "w_rx_open_peak_headphone_limit_v": 0.05414488047836522
+    },
+    {
+      "cw_fraction": 0.25,
+      "w_rx_open_peak_first_amp_limit_v": 6.48363244094025,
+      "w_rx_open_peak_pre_af_limit_v": 0.41426419438550666,
+      "w_rx_open_peak_headphone_limit_v": 0.14976955797351868
+    },
+    {
+      "cw_fraction": 0.1,
+      "w_rx_open_peak_first_amp_limit_v": 12.857979090700075,
+      "w_rx_open_peak_pre_af_limit_v": 0.8215456995680798,
+      "w_rx_open_peak_headphone_limit_v": 0.7212808148230656
+    },
+    {
+      "cw_fraction": 0,
+      "w_rx_open_peak_first_amp_limit_v": 25.745564128393607,
+      "w_rx_open_peak_pre_af_limit_v": 1.6449830368704057,
+      "w_rx_open_peak_headphone_limit_v": 3.027090158727702
+    }
+  ],
+  "noise": {
+    "qsd_source_thermal_nv_sqrt_hz": 3.6700722828450525,
+    "opa_voltage_nv_sqrt_hz": 12.020815280171309,
+    "opa_current_nv_sqrt_hz": 0.0003449220507392486,
+    "feedback_nv_sqrt_hz": 2.579629559104504,
+    "first_stage_total_nv_sqrt_hz": 12.830585307868244,
+    "phase_opamp_conservative_referred_nv_sqrt_hz": 5.477075588599752,
+    "phase_resistors_conservative_referred_nv_sqrt_hz": 2.953848981133882,
+    "scope": "300K, typical white-noise densities at 1kHz; excludes switched noise folding, 1/f and real antenna; not receiver NF"
+  },
+  "headphone": {
+    "capsules_ohm_each": 32,
+    "series_load_ohm": 64,
+    "series_isolation_ohm": 47,
+    "driver_design_peak_v": 0.8,
+    "driver_peak_current_ma": 7.207207207207207,
+    "pair_power_mw": 1.6622027432838244,
+    "per_capsule_power_mw": 0.8311013716419122,
+    "coupling_pole_hz": 14.338283161432011,
+    "qualification": "TS922 3V /32ohm manufacturer curves support this lighter load; 0.8Vpk is design allowance, not guaranteed distortion limit"
+  },
+  "dc_headroom": {
+    "pre_af_offset_bound_v": 0.29313352941176474,
+    "pre_af_signal_allowance_peak_v": 0.9,
+    "headphone_dc_noise_gain": 1,
+    "headphone_dc_error_bound_v": 0.015,
+    "scope": "conservative offset allowance: TS912 12mV, OPA2320 650uV including drift, TS922 5mV; includes 5mV bias/reference/mismatch allowance; bench verification required"
+  },
+  "current_ma": {
+    "typical_quiescent": 8.41,
+    "design_allowance_quiescent": 12,
+    "tone_dependent_additional": 3
+  }
+}

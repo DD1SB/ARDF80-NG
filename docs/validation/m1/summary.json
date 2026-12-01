@@ -1,0 +1,14 @@
+{
+  "kicad_version": "10.0.6",
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "erc_exclusions": 0,
+  "schematic_sheets": 6,
+  "power_components_including_test_pads": 36,
+  "reference_files_verified": 5,
+  "reference_unchanged": true,
+  "connectivity_audit": "passed",
+  "footprint_pin_coverage": "passed",
+  "future_sheets": "interfaces only; no components",
+  "pcb": "native empty foundation"
+}

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "numbered_pads": 449,
+  "nets": 107,
+  "native_schematic_parity_violations": 0,
+  "independent_pin_map_and_copper_checks": "verify-j7-substitution.py; all-net-connectivity.json"
+}

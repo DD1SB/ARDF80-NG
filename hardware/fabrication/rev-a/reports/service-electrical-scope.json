@@ -1,0 +1,24 @@
+{
+  "baseline": "bdd2a7eab5948d796d7e3a108d026ca0f8690a13",
+  "all_non_text_board_AST_identical": true,
+  "tracks_vias_zones_fills_footprints_outline_identical": true,
+  "frozen_hardware_files_byte_identical": 48,
+  "ERC": [
+    0,
+    0
+  ],
+  "DRC": [
+    0,
+    0
+  ],
+  "unrouted": 0,
+  "independent_parity": "PASS",
+  "all_net_physical_connectivity": "PASS",
+  "raw_protected_separation": "PASS",
+  "loop_shield_single_external_return": "J4.7, unchanged",
+  "TP4_sole_enclosure_bond": "unchanged; 3mm jack foil exclusion preserved",
+  "new_service_texts": 89,
+  "all_native_UUIDs_unique": true,
+  "same_side_courtyard_pad_edge_collisions": [],
+  "all_18_testpoints_and_all_connector_mappings_verified": true
+}

@@ -1,0 +1,537 @@
+{
+  "classification": "Conditional analytical design model; no measured RF/direction/runtime claim",
+  "device_datasheet_bounds": {
+    "MMBF4393LT1G_idss_ma": [
+      5.0,
+      30.0
+    ],
+    "MMBF4393LT1G_vp_v": [
+      0.5,
+      3.0
+    ],
+    "MMBFJ202_rejected_reason": "|VGSoff| reaches4V; 3V rail cannot guarantee saturation with gate at0V"
+  },
+  "dc_model": "Shockley square law at25C and fixed assumed BJT VBE; not a manufacturer3V characterization",
+  "switch_inrush": {
+    "current_ma_max": 65.44165054803352,
+    "resistor_peak_w_max": 0.19926982591876208,
+    "contact_rating_ma": 100,
+    "feed_resistor_rating_w": 0.25,
+    "nominal_charge_time_constant_ms": 0.47
+  },
+  "dc_sweep_count": 864,
+  "dc_nominal": {
+    "idss": 0.012,
+    "vp": 1.5,
+    "vbe": 0.65,
+    "rail": 3.0,
+    "jfet_id_a": 0.0010551972518870597,
+    "jfet_source_v": 1.0551972518870598,
+    "jfet_drain_v": 2.9224456956235483,
+    "jfet_vds_v": 1.8672484437364885,
+    "jfet_gm_s": 0.004744562646538029,
+    "jfet_gds_s": 0.0,
+    "jfet_saturation_margin_v": 1.4224456956235483,
+    "bjt_ic_a": 0.0004519205758469909,
+    "bjt_base_v": 0.9076076402492377,
+    "bjt_emitter_v": 0.25760764024923766,
+    "bjt_vce_v": 1.0299294764558184,
+    "cascode_base_v": 1.9375371167050561,
+    "cascode_emitter_v": 1.2875371167050562,
+    "cascode_vce_v": 1.634908578918492,
+    "bjt_gm_s": 0.017482420729090554,
+    "local_supply_v": 2.9224456956235483,
+    "total_pressed_a": 0.0016500915824776943,
+    "beta": 280.0,
+    "setting": 0.5
+  },
+  "dc_ranges": {
+    "jfet_id_a": [
+      0.00036492189406417874,
+      0.0021870078290222514
+    ],
+    "jfet_source_v": [
+      0.36492189406417874,
+      2.187007829022251
+    ],
+    "jfet_drain_v": [
+      2.7030235051798326,
+      3.0147177307746134
+    ],
+    "jfet_vds_v": [
+      0.5583568023881127,
+      2.6497958367104344
+    ],
+    "jfet_gm_s": [
+      0.0014887444805052564,
+      0.014524174696260016
+    ],
+    "jfet_gds_s": [
+      0.0,
+      0.001979843298801116
+    ],
+    "jfet_saturation_margin_v": [
+      -0.2969764948201674,
+      2.5147177307746134
+    ],
+    "bjt_ic_a": [
+      8.74708276811561e-05,
+      0.003547999115369041
+    ],
+    "bjt_base_v": [
+      0.661540285653224,
+      0.9561852927031023
+    ],
+    "bjt_emitter_v": [
+      0.03353855579617204,
+      0.3953871949505776
+    ],
+    "bjt_vce_v": [
+      0.990220385356316,
+      1.1616269055957247
+    ],
+    "cascode_base_v": [
+      1.747731334703759,
+      2.0072949153393256
+    ],
+    "cascode_emitter_v": [
+      1.0524564674543526,
+      1.4469668266721467
+    ],
+    "cascode_vce_v": [
+      1.4965441074692503,
+      1.8401693613078682
+    ],
+    "bjt_gm_s": [
+      0.00338378443640836,
+      0.13725335069125885
+    ],
+    "local_supply_v": [
+      2.7030235051798326,
+      3.0147177307746134
+    ],
+    "total_pressed_a": [
+      0.0006163483149346377,
+      0.005629308772659064
+    ]
+  },
+  "rf_model_assumptions": {
+    "frequency_hz": 3560000.0,
+    "whip_length_m": [
+      0.2,
+      0.22
+    ],
+    "height_m": [
+      0.1,
+      0.11
+    ],
+    "whip_capacitance_pf": [
+      3.0,
+      8.0
+    ],
+    "w1_turns": 6,
+    "w_vr_turns": 3,
+    "mutual_nominal_uh": 9.0,
+    "coupling_sweep": [
+      0.7,
+      0.8
+    ],
+    "jfet_cgs_pf": [
+      8.0,
+      12.0
+    ],
+    "jfet_cgd_pf": [
+      3.0,
+      4.0
+    ],
+    "bjt_cbc_pf": [
+      3.0,
+      6.0
+    ],
+    "bjt_ro_ohm": 50000.0,
+    "jfet_ro_ohm": 100000.0,
+    "notes": "Not guaranteed bounds at these operating points; assumed capacitances, BJT beta/VBE, effective height and coupling. JFET Ciss/Crss datasheet limits are specified at larger reverse gate voltages. Includes Miller/loading effects. Absolute E/H balance requires hardware."
+  },
+  "nominal_alignment": {
+    "travel_for_equal_magnitude": 0.39615552221948747,
+    "relative_e_to_h": 1.0000000000063825,
+    "relative_phase_deg": -17.501081842670953,
+    "gate_v_per_vm": 0.053917923460903856,
+    "source_v_per_vm": 0.04383179835756359,
+    "collector_v_per_vm": 0.15470982642817266,
+    "iwind_a_per_vm": 8.453241588592402e-05,
+    "dc_driver_current_a": 0.0005400528196803184,
+    "dc_jfet_vds_v": 1.8630862113978521,
+    "dc_cascode_vce_v": 1.6356195548968828,
+    "injection_winding_impedance_ohm": [
+      1829.6228267904196,
+      45.29548287945762
+    ]
+  },
+  "nominal_rear_minimum": {
+    "relative_e_to_h": 0.9812495878984911,
+    "relative_phase_deg": -17.600739772878523,
+    "gate_v_per_vm": 0.05391852238051184,
+    "source_v_per_vm": 0.0438330446698568,
+    "collector_v_per_vm": 0.15180895342552259,
+    "iwind_a_per_vm": 8.294739825159741e-05,
+    "dc_driver_current_a": 0.0005310839363807475,
+    "dc_jfet_vds_v": 1.8635097859545322,
+    "dc_cascode_vce_v": 1.6355472015753105,
+    "injection_winding_impedance_ohm": [
+      1829.6228267904196,
+      45.29548287945762
+    ],
+    "travel": 0.4051481351822663,
+    "front_magnitude": 1.9579272182182308,
+    "rear_magnitude": 0.30368160244265313,
+    "conditional_front_back_db": 16.187561227793694
+  },
+  "nominal_aligned_dc": {
+    "idss": 0.012,
+    "vp": 1.5,
+    "vbe": 0.65,
+    "rail": 3.0,
+    "jfet_id_a": 0.0010551972518870597,
+    "jfet_source_v": 1.0551972518870598,
+    "jfet_drain_v": 2.918283463284912,
+    "jfet_vds_v": 1.8630862113978521,
+    "jfet_gm_s": 0.004744562646538029,
+    "jfet_gds_s": 0.0,
+    "jfet_saturation_margin_v": 1.418283463284912,
+    "bjt_ic_a": 0.0005400528196803184,
+    "bjt_base_v": 0.901563743182485,
+    "bjt_emitter_v": 0.251563743182485,
+    "bjt_vce_v": 1.0311001652055443,
+    "cascode_base_v": 1.932663908388029,
+    "cascode_emitter_v": 1.2826639083880291,
+    "cascode_vce_v": 1.6356195548968828,
+    "bjt_gm_s": 0.020891791863842102,
+    "local_supply_v": 2.918283463284912,
+    "total_pressed_a": 0.0017386497173422985,
+    "beta": 280.0,
+    "setting": 0.39615552221948747
+  },
+  "adjustment_law": [
+    {
+      "trimmer_travel": 0.0,
+      "relative_e_to_h": 6.313354542232508,
+      "relative_phase_deg": -13.670535411227217,
+      "gate_v_per_vm": 0.053689150176108896,
+      "source_v_per_vm": 0.043360791681698395,
+      "collector_v_per_vm": 0.9767379854020726,
+      "iwind_a_per_vm": 0.0005336831117958796,
+      "dc_driver_current_a": 0.002109328443156232,
+      "dc_jfet_vds_v": 1.7889738381713434,
+      "dc_cascode_vce_v": 1.648279135808902,
+      "injection_winding_impedance_ohm": [
+        1829.6228267904196,
+        45.29548287945762
+      ]
+    },
+    {
+      "trimmer_travel": 0.1,
+      "relative_e_to_h": 2.697302914559607,
+      "relative_phase_deg": -14.354724115224322,
+      "gate_v_per_vm": 0.05384981255411197,
+      "source_v_per_vm": 0.04369100361171833,
+      "collector_v_per_vm": 0.4172992657330575,
+      "iwind_a_per_vm": 0.00022800953174241235,
+      "dc_driver_current_a": 0.0012168066241873476,
+      "dc_jfet_vds_v": 1.831125076086905,
+      "dc_cascode_vce_v": 1.6410790289481634,
+      "injection_winding_impedance_ohm": [
+        1829.6228267904196,
+        45.29548287945762
+      ]
+    },
+    {
+      "trimmer_travel": 0.25,
+      "relative_e_to_h": 1.450493968683638,
+      "relative_phase_deg": -15.899787006887125,
+      "gate_v_per_vm": 0.05390167116804051,
+      "source_v_per_vm": 0.043798092971039496,
+      "collector_v_per_vm": 0.2244056701287247,
+      "iwind_a_per_vm": 0.00012261375940000717,
+      "dc_driver_current_a": 0.000744362549372558,
+      "dc_jfet_vds_v": 1.8534372506198729,
+      "dc_cascode_vce_v": 1.6372677520111814,
+      "injection_winding_impedance_ohm": [
+        1829.6228267904196,
+        45.29548287945762
+      ]
+    },
+    {
+      "trimmer_travel": 0.5,
+      "relative_e_to_h": 0.8192403157897681,
+      "relative_phase_deg": -18.65641646023127,
+      "gate_v_per_vm": 0.05392324123331601,
+      "source_v_per_vm": 0.043842891128663984,
+      "collector_v_per_vm": 0.12674452705798742,
+      "iwind_a_per_vm": 6.92523630844144e-05,
+      "dc_driver_current_a": 0.0004519205758469909,
+      "dc_jfet_vds_v": 1.8672484437364885,
+      "dc_cascode_vce_v": 1.634908578918492,
+      "injection_winding_impedance_ohm": [
+        1829.6228267904196,
+        45.29548287945762
+      ]
+    },
+    {
+      "trimmer_travel": 0.75,
+      "relative_e_to_h": 0.5709529240695592,
+      "relative_phase_deg": -21.460624942563797,
+      "gate_v_per_vm": 0.053927693246912975,
+      "source_v_per_vm": 0.04385235774135566,
+      "collector_v_per_vm": 0.08833202778089537,
+      "iwind_a_per_vm": 4.8264030028424345e-05,
+      "dc_driver_current_a": 0.00032445147038043357,
+      "dc_jfet_vds_v": 1.8732684428863267,
+      "dc_cascode_vce_v": 1.6338802666001868,
+      "injection_winding_impedance_ohm": [
+        1829.6228267904196,
+        45.29548287945762
+      ]
+    },
+    {
+      "trimmer_travel": 1.0,
+      "relative_e_to_h": 0.4383533131628891,
+      "relative_phase_deg": -24.276049412516826,
+      "gate_v_per_vm": 0.0539269772878563,
+      "source_v_per_vm": 0.04385115605703589,
+      "collector_v_per_vm": 0.06781756499321215,
+      "iwind_a_per_vm": 3.7055064573021535e-05,
+      "dc_driver_current_a": 0.00025307025661262794,
+      "dc_jfet_vds_v": 1.8766395722640983,
+      "dc_cascode_vce_v": 1.6333044236840202,
+      "injection_winding_impedance_ohm": [
+        1829.6228267904196,
+        45.29548287945762
+      ]
+    }
+  ],
+  "conditional_alignment_sweep": {
+    "count": 576,
+    "travel_range": [
+      0.010264222553814761,
+      0.5418612671346636
+    ],
+    "phase_deg_range": [
+      -26.911751180291144,
+      -13.41830746952214
+    ]
+  },
+  "direction_equation": "D(theta)=cos(theta)+a*exp(j*phi); winding reversal changes sign of a",
+  "direction_examples": [
+    {
+      "amplitude_ratio": 1.0,
+      "phase_error_deg": 0.0,
+      "front": 2.0,
+      "rear": 0.0,
+      "front_back_db": null
+    },
+    {
+      "amplitude_ratio": 0.8,
+      "phase_error_deg": 0.0,
+      "front": 1.8,
+      "rear": 0.19999999999999996,
+      "front_back_db": 19.0848501887865
+    },
+    {
+      "amplitude_ratio": 1.2,
+      "phase_error_deg": 0.0,
+      "front": 2.2,
+      "rear": 0.19999999999999996,
+      "front_back_db": 20.827853703164504
+    },
+    {
+      "amplitude_ratio": 1.0,
+      "phase_error_deg": 10.0,
+      "front": 1.992389396183491,
+      "rear": 0.17431148549531633,
+      "front_back_db": 21.160964353747577
+    },
+    {
+      "amplitude_ratio": 1.0,
+      "phase_error_deg": 20.0,
+      "front": 1.9696155060244163,
+      "rear": 0.34729635533386066,
+      "front_back_db": 15.073624579166701
+    },
+    {
+      "amplitude_ratio": 0.8,
+      "phase_error_deg": 20.0,
+      "front": 1.772994132324598,
+      "rear": 0.3694479756914991,
+      "front_back_db": 13.623080140738463
+    }
+  ],
+  "nominal_direction_samples": [
+    {
+      "theta_deg": 0,
+      "magnitude": 2.0
+    },
+    {
+      "theta_deg": 30,
+      "magnitude": 1.8660254037844388
+    },
+    {
+      "theta_deg": 60,
+      "magnitude": 1.5
+    },
+    {
+      "theta_deg": 90,
+      "magnitude": 1.0
+    },
+    {
+      "theta_deg": 120,
+      "magnitude": 0.5000000000000002
+    },
+    {
+      "theta_deg": 150,
+      "magnitude": 0.1339745962155613
+    },
+    {
+      "theta_deg": 180,
+      "magnitude": 0.0
+    },
+    {
+      "theta_deg": 210,
+      "magnitude": 0.1339745962155614
+    },
+    {
+      "theta_deg": 240,
+      "magnitude": 0.49999999999999956
+    },
+    {
+      "theta_deg": 270,
+      "magnitude": 0.9999999999999998
+    },
+    {
+      "theta_deg": 300,
+      "magnitude": 1.5
+    },
+    {
+      "theta_deg": 330,
+      "magnitude": 1.8660254037844384
+    },
+    {
+      "theta_deg": 360,
+      "magnitude": 2.0
+    }
+  ],
+  "pressed_integration_budget": {
+    "field_v_per_m_assumed": 1.0,
+    "setting": "maximum attenuation;1percent residual",
+    "magnetic_w_rx_open_peak_v": 0.08174396759248691,
+    "matched_constructive_total_peak_v": 0.16348793518497381,
+    "stage_peak_v": {
+      "qsd": 0.0013912078591351016,
+      "iq": 0.015240335868624803,
+      "phase_i": 0.010815716708580886,
+      "phase_q": 0.010737230064975603,
+      "sum": 0.08944720910095821,
+      "af_wiper": 0.0008472155315260349,
+      "driver": 0.043206624609737676
+    },
+    "min_rf_sweep_current_ratio_dc_to_peak": 2.3758600960562957,
+    "min_rf_sweep_jfet_vds_to_source_peak": 19.07827474596411,
+    "min_rf_sweep_cascode_vce_to_collector_peak": 9.682854003185076,
+    "scope": "Conditional plane-wave E/H and antenna model; not a receiver field-strength rating. Manual attenuation cannot prevent V/R-stage overload at arbitrarily larger E fields."
+  },
+  "inactive_loading": [
+    {
+      "open_contact_pf_assumed": 0.2,
+      "total_effective_secondary_pf": 1.196078431372549,
+      "primary_added_pf": 0.29880572892909313,
+      "primary_added_parallel_r_ohm": 5592315.805035876,
+      "resonance_shift_hz": -5972.514271527529,
+      "loaded_q_with_added_loss": 22.706637345090225,
+      "peak_loss_db": -0.017737891032111392
+    },
+    {
+      "open_contact_pf_assumed": 0.2,
+      "total_effective_secondary_pf": 1.196078431372549,
+      "primary_added_pf": 0.29880572892909313,
+      "primary_added_parallel_r_ohm": 5592315.805035876,
+      "resonance_shift_hz": -5972.514271527529,
+      "loaded_q_with_added_loss": 27.735874323497328,
+      "peak_loss_db": -0.021671517510543407
+    },
+    {
+      "open_contact_pf_assumed": 2.0,
+      "total_effective_secondary_pf": 2.666666666666667,
+      "primary_added_pf": 0.6643031237537707,
+      "primary_added_parallel_r_ohm": 1128249.7356476258,
+      "resonance_shift_hz": -13237.348030993715,
+      "loaded_q_with_added_loss": 22.570959379458696,
+      "peak_loss_db": -0.0875670938978603
+    },
+    {
+      "open_contact_pf_assumed": 2.0,
+      "total_effective_secondary_pf": 2.666666666666667,
+      "primary_added_pf": 0.6643031237537707,
+      "primary_added_parallel_r_ohm": 1128249.7356476258,
+      "resonance_shift_hz": -13237.348030993715,
+      "loaded_q_with_added_loss": 27.521336705763353,
+      "peak_loss_db": -0.10689137091451749
+    }
+  ],
+  "pressed_loading_bound": [
+    {
+      "collector_cap_pf_assumed": 3.0,
+      "primary_added_pf": 0.75,
+      "resonance_shift_hz": -14934.269976631085,
+      "loss_db_with_conservative_50k_output_r": -0.4828151712571476
+    },
+    {
+      "collector_cap_pf_assumed": 6.0,
+      "primary_added_pf": 1.5,
+      "resonance_shift_hz": -29682.154523910667,
+      "loss_db_with_conservative_50k_output_r": -0.4828151712571476
+    }
+  ],
+  "trimmer_tolerance": "Required rheostat resistance is10..542ohm; a -10percent 1k track still reaches900ohm. Fixed68ohm/source1k are1percent; actual RF envelope requires hardware.",
+  "current": {
+    "normal_parts_ma": {
+      "m1_battery_overhead_ma": 0.015,
+      "m2_qsd_and_bias_ma": 0.3,
+      "m3_vfo_clock_ma": 7.5,
+      "m4_idle_ma": 8.41,
+      "audio_average_ma": 1.0
+    },
+    "normal_total_ma": 17.225,
+    "m5_aligned_typical_ma": 1.7386497173422986,
+    "pressed_total_ma": 18.9636497173423,
+    "upper_parts_ma": {
+      "m1_battery_overhead_ma": 0.05,
+      "m2_qsd_and_bias_ma": 1.0,
+      "m3_vfo_clock_ma": 12.0,
+      "m4_idle_ma": 12.0,
+      "audio_average_ma": 4.6,
+      "m5_pressed_ma": 6.755170527190876
+    },
+    "upper_total_ma": 36.405170527190876,
+    "ldo_iq_typ_ua": 6.5,
+    "ldo_loss_mw_at_3v7_normal": 12.047,
+    "audio_max_0v8_peak_average_output_supply_ma": 4.588250611658244,
+    "note": "Design estimates, not guaranteed maxima. Linear LDO input current ~output current; no3/3.7 runtime multiplier."
+  },
+  "runtime": [
+    {
+      "cell_mah": 3000,
+      "usable_fraction_assumed": 0.75,
+      "normal_hours": 130.6240928882438,
+      "continuously_pressed_hours": 118.64804684418792,
+      "upper_budget_hours": 61.80440765466224
+    },
+    {
+      "cell_mah": 5000,
+      "usable_fraction_assumed": 0.75,
+      "normal_hours": 217.70682148040638,
+      "continuously_pressed_hours": 197.74674474031318,
+      "upper_budget_hours": 103.00734609110374
+    }
+  ],
+  "checks_passed": true
+}

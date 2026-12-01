@@ -1,0 +1,6 @@
+{
+  "native_reproduced_byte_for_byte": true,
+  "native_sha256": "04c29b725c571d3303bf94821b6caac3870f12fd8ed3bbdf8434d15da3da7a76",
+  "baseline": "44170f92d046bfc0ff0544e20b0cedc441654da7",
+  "script": "scripts/finalize-m7c.py"
+}

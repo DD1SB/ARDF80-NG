@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "report": "footprint-review.md",
+  "all_native_pin_maps_and_models_audited": true,
+  "source_patterns_unchanged": true,
+  "purchased_part_fit": "pending"
+}

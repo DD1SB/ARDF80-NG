@@ -1,0 +1,5 @@
+# Controlled J7 footprint review
+
+The only new assigned pattern/model is XKB PJ-324M0. Body-front/barrel datum, five terminal positions and recommended hole rectangles were checked against X-PJ-324M0 A1 and LCSC-associated CAD. Finished plated oval slots are 2.0×1.0 mm with 0.3 mm annulus. Pin1 ring/bushing GND, pin2 sleeve NC, pin3/4 switch NC, pin5 tip HP_AC use the project owner’s manufacturer/contact verification. All other assigned footprint geometry remains unchanged; see scope-audit.json and footprint-model-audit.json.
+
+PCB origin(99.75,254.3),0° keeps lower-left insertion. Barrel axis3.0 mm above F.Cu; M6 thread3.55 mm. Conservative original STEP envelope represents body/barrel/leads; SCAD supplies nut/panel and foil exclusion. No detailed thread model or measured fit is claimed. See ../../J7_PJ324M0_REVA.md for dimensions, source links and physical nut/cell-end checks. The local0.25 mm edge rule is J7-only, with clean complete DRC. Excellon slot sizes/orientation are independently checked by verify-release-j7-substitution.py.

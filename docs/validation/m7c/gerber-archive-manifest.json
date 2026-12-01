@@ -1,0 +1,54 @@
+{
+  "archive": "hardware/fabrication/rev-a/ARDF80-NG_RevA_Gerbers.zip",
+  "sha256": "1cf24a3cfb5b2696c1258e9a44dc193995b9edb07d8c611a64e3d4730cd82214",
+  "file_count": 9,
+  "contains_only_PCB_manufacturing_files": true,
+  "files": [
+    {
+      "name": "ardf80-ng-B_Cu.gbl",
+      "bytes": 384395,
+      "sha256": "4d52834e5822ca41ed286486ea1bec27c98b603c93971735aec9e87863dc1cb8"
+    },
+    {
+      "name": "ardf80-ng-B_Mask.gbs",
+      "bytes": 4001,
+      "sha256": "5547cfb09615d15a1b6a7aa956aefe4891e0c39185e0a5a34e963535a50dca34"
+    },
+    {
+      "name": "ardf80-ng-B_Silkscreen.gbo",
+      "bytes": 73071,
+      "sha256": "b96a0c4e95250d62c10b81d28c84e2659fec6a884971ca988e7e2ee9254c05dd"
+    },
+    {
+      "name": "ardf80-ng-Edge_Cuts.gm1",
+      "bytes": 851,
+      "sha256": "49548330e2f70a5bc4cbaec3293329fe98c436dc363eb2df85cc6883afd8127e"
+    },
+    {
+      "name": "ardf80-ng-F_Cu.gtl",
+      "bytes": 380070,
+      "sha256": "0032513c98b86be87eab4b330d7da00c69eb801b36e06f82857aab35351b311a"
+    },
+    {
+      "name": "ardf80-ng-F_Mask.gts",
+      "bytes": 18370,
+      "sha256": "230b7c02c55c23780fc6bde34015d7244dd19ec95407b98d007b91e1cdece135"
+    },
+    {
+      "name": "ardf80-ng-F_Silkscreen.gto",
+      "bytes": 33174,
+      "sha256": "0f01f374b084e9c257b13af7444d3076b4ef29024ddc958bd93078995d62e7e2"
+    },
+    {
+      "name": "ardf80-ng-NPTH.drl",
+      "bytes": 602,
+      "sha256": "8e72e3352464b2f3a6ea3d26783698591fad22f453ddf61c000784cbf7b843c5"
+    },
+    {
+      "name": "ardf80-ng-PTH.drl",
+      "bytes": 5648,
+      "sha256": "0c3ad07a588e19b46c91ca3871bdea9be0bf8284ea54ed41100377d351349d07"
+    }
+  ],
+  "CRC_and_content_verified": true
+}

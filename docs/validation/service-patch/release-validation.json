@@ -1,0 +1,8 @@
+{
+  "PASS": true,
+  "archive_CRC_content_verified": true,
+  "unaffected_release_files_sha256_verified": 22,
+  "assembly_pages": "4 front pad-map + 2 rear service pages; 1 back pad-map + 2 rear service pages",
+  "STEP_reimport": "PASS",
+  "no_BOM_CPL_drill_copper_change": true
+}

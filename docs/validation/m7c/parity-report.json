@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "numbered_pads": 447,
+  "nets": 103,
+  "native_schematic_parity_violations": 0,
+  "independent_pin_map_and_copper_checks": "verify-m7c.py; all-net-connectivity.json"
+}

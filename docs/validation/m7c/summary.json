@@ -1,0 +1,54 @@
+{
+  "baseline": "44170f92d046bfc0ff0544e20b0cedc441654da7",
+  "kicad_version": "10.0.6",
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "drc_physical_errors": 0,
+  "drc_physical_warnings": 0,
+  "drc_schematic_parity_errors": 0,
+  "native_cli_schematic_parity": true,
+  "critical_unconnected": 0,
+  "critical_pad_count": 252,
+  "critical_net_count": 56,
+  "global_unconnected_items": 0,
+  "track_segments_total": 1775,
+  "m7c_track_segments_added": 0,
+  "vias_total": 315,
+  "m7c_vias_added": 2,
+  "ground_vias": 72,
+  "track_length_mm": 3325.258,
+  "local_placement_changes": 0,
+  "zones": [
+    {
+      "name": "Clock corridor opposite-layer return",
+      "layer": "F.Cu",
+      "net": "/BATT_PROT_N",
+      "filled_area_mm2": 100.834
+    },
+    {
+      "name": "Rev A lower analogue and charger return",
+      "layer": "F.Cu",
+      "net": "/BATT_PROT_N",
+      "filled_area_mm2": 1119.941
+    },
+    {
+      "name": "Rev A protected receiver ground",
+      "layer": "B.Cu",
+      "net": "/BATT_PROT_N",
+      "filled_area_mm2": 4339.175
+    }
+  ],
+  "ground_keepouts": [
+    "VFO CT2 tank branch capacitance keepout",
+    "VFO local tank capacitance keepout",
+    "W1 capacitor branch capacitance keepout",
+    "W1 spine capacitance keepout",
+    "W1 capacitor drop capacitance keepout"
+  ],
+  "m7a_m7b_routed_copper_unchanged": true,
+  "schematic_feature_freeze": true,
+  "corrected_m6_mechanical_freeze": true,
+  "reference_unchanged": true,
+  "routing_and_domains_pass": true,
+  "hardware_validation_pending": true
+}

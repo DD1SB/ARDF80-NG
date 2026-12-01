@@ -1,0 +1,41 @@
+Net,Pending DRC connections
+/01 Power/3V0_RX,5
+/01 Power/BATT_PROT_P,5
+/01 Power/BATT_RAW_N,3
+/01 Power/BATT_SW,5
+/01 Power/CHRG_N,1
+/01 Power/PROG,1
+/01 Power/PROT_D_COMMON,1
+/01 Power/PROT_OC,1
+/01 Power/PROT_OD,1
+/01 Power/PROT_VCC,2
+/01 Power/PROT_VM,1
+/01 Power/STDBY_N,1
+/01 Power/TEMP_SENSE,3
+/01 Power/USB_5V,9
+/05 Fixed phasing / audio / headphone/AF_HP,1
+/05 Fixed phasing / audio / headphone/AF_LEVEL,1
+/05 Fixed phasing / audio / headphone/AUDIO_SUM,4
+/05 Fixed phasing / audio / headphone/HP_AC,1
+/05 Fixed phasing / audio / headphone/HP_COUPLING_P,1
+/05 Fixed phasing / audio / headphone/HP_DRIVER,2
+/05 Fixed phasing / audio / headphone/HP_FB,2
+/05 Fixed phasing / audio / headphone/HP_GAIN_RETURN,1
+/05 Fixed phasing / audio / headphone/I_LP,3
+/05 Fixed phasing / audio / headphone/I_LP_MINUS,3
+/05 Fixed phasing / audio / headphone/I_LP_PLUS,3
+/05 Fixed phasing / audio / headphone/Q_HP,2
+/05 Fixed phasing / audio / headphone/Q_HP_AC_N,1
+/05 Fixed phasing / audio / headphone/Q_HP_AC_P,1
+/05 Fixed phasing / audio / headphone/Q_HP_MINUS,2
+/05 Fixed phasing / audio / headphone/Q_HP_PLUS,2
+/05 Fixed phasing / audio / headphone/SUM_FB,4
+/05 Fixed phasing / audio / headphone/VREF_AUDIO,8
+/05 Fixed phasing / audio / headphone/VREF_DIV,4
+/3V0_A,10
+/3V0_CLK,2
+/BATT_PROT_N,35
+Net-(D1-A),1
+Net-(D2-A),1
+Net-(J1-CC1),1
+Net-(J1-CC2),1

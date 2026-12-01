@@ -1,0 +1,138 @@
+{
+  "current": {
+    "area_mm2": 91.63999999999997,
+    "centroid_r_mm": 9.46553906591008,
+    "centroid_z_mm": 3.591968572675688,
+    "I_r_out_of_plane_mm4": 760.782355536156,
+    "I_z_in_plane_mm4": 3319.384639036808
+  },
+  "candidate_bonded": {
+    "area_mm2": 60.800000000000004,
+    "centroid_r_mm": 5.647368421052632,
+    "centroid_z_mm": 7.010526315789472,
+    "I_r_out_of_plane_mm4": 1680.9319298245614,
+    "I_z_in_plane_mm4": 1156.0662456140353
+  },
+  "candidate_carrier_only": {
+    "area_mm2": 41.60000000000001,
+    "centroid_r_mm": 5.461538461538463,
+    "centroid_z_mm": 4.246153846153847,
+    "I_r_out_of_plane_mm4": 661.7140512820515,
+    "I_z_in_plane_mm4": 893.3251282051285
+  },
+  "candidate_unbonded_I_r": 674.2580512820515,
+  "candidate_uniform_volume_cm3": 41.12319650807811,
+  "candidate_I_r_ratio": 2.2094780689806304,
+  "candidate_I_z_ratio": 0.3482772776671923,
+  "cable_arc_m": 0.6886371096668825,
+  "cable_loop_6core_m": 4.131822658001295,
+  "cable_loop_Rideal": 0.2849304904957693,
+  "cable_loop_Rtable": 0.3264139899821023,
+  "cable_0_8m_Rtable": 0.3792,
+  "cul_W1_Rarc": 0.7378410772339964,
+  "cul_W1_Rall": 0.7563351716080771,
+  "skin_depth_um": 35.02384025534141,
+  "cul_skin_only_R": 1.8433470969286012,
+  "cable_solid_equiv_skin_only_R": 1.147467079572675,
+  "cul_mass_g": 5.99274097364538,
+  "cable_loop_mass_g": 39.940952360679184,
+  "cable_0_8m_mass_g": 46.400000000000006,
+  "paircap_pF": 82.63645316002591,
+  "cap_example_adjacent_5_pF": 11.47728516111471,
+  "cap_example_farthest_pF": 57.386425805573545,
+  "current_foil_005mm_g": 13.770740082895047,
+  "candidate_foil_005mm_g": 11.660433089711246,
+  "current_plastic_g": 77.77199139923451,
+  "candidate_uniform_plastic_g": 52.2264595652592,
+  "current_mass_scenario_g": 97.53547245577494,
+  "candidate_mass_scenario_g": 110.28689265497046,
+  "L_model_uH": [
+    27.11843840739661,
+    17.61397726821797
+  ],
+  "tuning": [
+    {
+      "L_uH": 18,
+      "Ctotal_pF": 111.03701092816057,
+      "P_max_pF": 49.53701092816057
+    },
+    {
+      "L_uH": 20,
+      "Ctotal_pF": 99.93330983534453,
+      "P_max_pF": 38.43330983534453
+    },
+    {
+      "L_uH": 22.5,
+      "Ctotal_pF": 88.82960874252846,
+      "P_max_pF": 27.329608742528464
+    },
+    {
+      "L_uH": 25,
+      "Ctotal_pF": 79.9466478682756,
+      "P_max_pF": 18.446647868275605
+    },
+    {
+      "L_uH": 27,
+      "Ctotal_pF": 74.02467395210707,
+      "P_max_pF": 12.524673952107065
+    }
+  ],
+  "SRF_scenarios_MHz": {
+    "10": 10.610329539459691,
+    "20": 7.502635967975884,
+    "30": 6.125876615797689,
+    "50": 4.745083622781181
+  },
+  "status": "Feasibility arithmetic; candidate geometry is not implemented, mass is an assumption scenario, RF results are not measurements.",
+  "candidate_normal_section_signed_rectangles_mm": [
+    [
+      0,
+      0,
+      12,
+      1.6,
+      1
+    ],
+    [
+      0,
+      1.6,
+      1.2,
+      12.8,
+      1
+    ],
+    [
+      11.2,
+      1.6,
+      12,
+      12.8,
+      1
+    ],
+    [
+      0,
+      12.8,
+      12,
+      14,
+      1
+    ],
+    [
+      1.4,
+      10.8,
+      2.6,
+      12.8,
+      1
+    ],
+    [
+      9.8,
+      10.8,
+      11,
+      12.8,
+      1
+    ]
+  ],
+  "mass_assumptions": {
+    "PETG_g_cm3": 1.27,
+    "copper_g_cm3": 8.94,
+    "foil_thickness_mm": 0.05,
+    "cable_total_length_m": 0.8,
+    "candidate_local_features_excluded": true
+  }
+}

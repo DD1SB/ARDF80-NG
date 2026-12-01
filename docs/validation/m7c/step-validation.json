@@ -1,0 +1,8 @@
+{
+  "export": "PASS",
+  "OCC_reimport": "PASS",
+  "component_instances_verified": 155,
+  "solid_BREP_count": 67,
+  "origin": "Existing drill origin (100,100), XY up; register X-20,Y+80 and front anchor Z to0 for corrected M6 CAD.",
+  "fit_model": "final-component-envelopes.scad and mechanical-fit.json; conservative envelopes, not cosmetic vendor models."
+}

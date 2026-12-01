@@ -1,0 +1,15 @@
+{
+  "manufacturer_datasheet": "https://www.umw-ic.com/static/pdf/f5956b63399d772bf88e62b3e89eb312.pdf",
+  "classification": "DESIGN CALCULATION; temperatures TO BE VERIFIED ON REV-A HARDWARE",
+  "rprog_ohm": 3300,
+  "nominal_charge_A": 0.36363636363636365,
+  "high_current_allowance_A": 0.40404040404040403,
+  "nominal_loss_5V_3V_W": 0.7272727272727273,
+  "high_loss_5_25V_2_9V_W": 0.9494949494949496,
+  "thermal_vias": 4,
+  "bottom_tented": true,
+  "EP_area_mm2": 7.953,
+  "paste_area_mm2": 5.1604,
+  "junction_temperature_claimed": false,
+  "review": "Grounded exposed pad, four plated thermal vias and both-layer lower protected copper. Hand-assemble U1 on a preheater with its exposed pad soldered; bottom tenting limits paste loss but does not replace filled vias. No guaranteed enclosure thermal resistance. Qualify current foldback and cell NTC before routine charging."
+}

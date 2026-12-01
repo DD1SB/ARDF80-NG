@@ -1,0 +1,85 @@
+{
+  "method": "Current whole closed-mesh facet audit, superseding the historical 71517 upper-wall footprint proof. Carrier base down; lid smooth face down. Every above-bed downward facet <=45.01 degrees from vertical; only explicit <=0.0001 mm numerical slivers excepted. Real roofs/bridges fail. No slicer toolpaths produced.",
+  "support_requirement": "NONE by geometry",
+  "slicer_validation": "PENDING",
+  "parts": [
+    {
+      "file": "build/antenna-reva-print/frame.stl",
+      "maximum_overhang_from_vertical_deg": 44.99969550611527,
+      "numerical_slivers": 0,
+      "unsupported_roofs_or_bridges": 0
+    },
+    {
+      "file": "build/antenna-reva-print/insulating-cover.stl",
+      "maximum_overhang_from_vertical_deg": 44.99914908785513,
+      "numerical_slivers": 0,
+      "unsupported_roofs_or_bridges": 0
+    },
+    {
+      "file": "build/antenna-reva-print/splice.stl",
+      "maximum_overhang_from_vertical_deg": 0,
+      "numerical_slivers": 0,
+      "unsupported_roofs_or_bridges": 0
+    },
+    {
+      "file": "build/antenna-reva-print/splice-cassette.stl",
+      "maximum_overhang_from_vertical_deg": 4.904024648805493e-06,
+      "numerical_slivers": 0,
+      "unsupported_roofs_or_bridges": 0
+    },
+    {
+      "file": "build/antenna-reva-print/entry-saddle.stl",
+      "maximum_overhang_from_vertical_deg": 45.00000551018796,
+      "numerical_slivers": 0,
+      "unsupported_roofs_or_bridges": 0
+    },
+    {
+      "file": "build/antenna-reva-print/frame-quadrant-0.stl",
+      "maximum_overhang_from_vertical_deg": 44.99969550611527,
+      "numerical_slivers": 0,
+      "unsupported_roofs_or_bridges": 0
+    },
+    {
+      "file": "build/antenna-reva-print/frame-quadrant-1.stl",
+      "maximum_overhang_from_vertical_deg": 44.99969550611527,
+      "numerical_slivers": 0,
+      "unsupported_roofs_or_bridges": 0
+    },
+    {
+      "file": "build/antenna-reva-print/frame-quadrant-2.stl",
+      "maximum_overhang_from_vertical_deg": 44.99969550611527,
+      "numerical_slivers": 0,
+      "unsupported_roofs_or_bridges": 0
+    },
+    {
+      "file": "build/antenna-reva-print/frame-quadrant-3.stl",
+      "maximum_overhang_from_vertical_deg": 44.99969550611527,
+      "numerical_slivers": 0,
+      "unsupported_roofs_or_bridges": 0
+    },
+    {
+      "file": "build/antenna-reva-print/cover-quadrant-0.stl",
+      "maximum_overhang_from_vertical_deg": 44.99914908785513,
+      "numerical_slivers": 0,
+      "unsupported_roofs_or_bridges": 0
+    },
+    {
+      "file": "build/antenna-reva-print/cover-quadrant-1.stl",
+      "maximum_overhang_from_vertical_deg": 44.99914908785513,
+      "numerical_slivers": 0,
+      "unsupported_roofs_or_bridges": 0
+    },
+    {
+      "file": "build/antenna-reva-print/cover-quadrant-2.stl",
+      "maximum_overhang_from_vertical_deg": 44.99914908785513,
+      "numerical_slivers": 0,
+      "unsupported_roofs_or_bridges": 0
+    },
+    {
+      "file": "build/antenna-reva-print/cover-quadrant-3.stl",
+      "maximum_overhang_from_vertical_deg": 44.99914908785513,
+      "numerical_slivers": 0,
+      "unsupported_roofs_or_bridges": 0
+    }
+  ]
+}

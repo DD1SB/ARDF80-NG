@@ -1,0 +1,1523 @@
+{
+  "source_commit": "bdd2a7eab5948d796d7e3a108d026ca0f8690a13",
+  "verified_against": "fresh schematic XML and native PCB pads",
+  "mappings": [
+    {
+      "reference": "J2",
+      "pin": "1",
+      "label": "CELL+",
+      "net": "/01 Power/BATT_PROT_P",
+      "description": "Positive cell terminal"
+    },
+    {
+      "reference": "J2",
+      "pin": "2",
+      "label": "CELL-RAW",
+      "net": "/01 Power/BATT_RAW_N",
+      "description": "Raw cell negative; NOT GND"
+    },
+    {
+      "reference": "J4",
+      "pin": "1",
+      "label": "W1•",
+      "net": "/02 Loop {slash} momentary V-R sense/LOOP_W1_P",
+      "description": "W1 dotted end"
+    },
+    {
+      "reference": "J4",
+      "pin": "2",
+      "label": "W1",
+      "net": "/BATT_PROT_N",
+      "description": "W1 other end"
+    },
+    {
+      "reference": "J4",
+      "pin": "3",
+      "label": "WRX1",
+      "net": "/RF_P",
+      "description": "W_RX end 1 (no dot assigned)"
+    },
+    {
+      "reference": "J4",
+      "pin": "4",
+      "label": "WRX2",
+      "net": "/RF_N",
+      "description": "W_RX end 2 (no dot assigned)"
+    },
+    {
+      "reference": "J4",
+      "pin": "5",
+      "label": "WVR•",
+      "net": "/02 Loop {slash} momentary V-R sense/VR_WIND_HI",
+      "description": "W_VR dotted end"
+    },
+    {
+      "reference": "J4",
+      "pin": "6",
+      "label": "WVR",
+      "net": "/02 Loop {slash} momentary V-R sense/VR_WIND_LO",
+      "description": "W_VR other end"
+    },
+    {
+      "reference": "J4",
+      "pin": "7",
+      "label": "SHLD",
+      "net": "/BATT_PROT_N",
+      "description": "Only loop shield return"
+    },
+    {
+      "reference": "J4",
+      "pin": "8",
+      "label": "NC",
+      "net": "unconnected-(J4-Pin_8-Pad8)",
+      "description": "Spare; leave unwired"
+    },
+    {
+      "reference": "J9",
+      "pin": "1",
+      "label": "E-ANT",
+      "net": "/02 Loop {slash} momentary V-R sense/E_ANT",
+      "description": "Electric antenna input"
+    },
+    {
+      "reference": "J9",
+      "pin": "2",
+      "label": "GND",
+      "net": "/BATT_PROT_N",
+      "description": "Protected receiver ground"
+    },
+    {
+      "reference": "J10",
+      "pin": "1",
+      "label": "3V_A",
+      "net": "/3V0_A",
+      "description": "Analog 3.0 V to switch"
+    },
+    {
+      "reference": "J10",
+      "pin": "2",
+      "label": "VR_F",
+      "net": "/02 Loop {slash} momentary V-R sense/VR_FEED",
+      "description": "Switched V/R feed"
+    },
+    {
+      "reference": "J10",
+      "pin": "3",
+      "label": "VR_W",
+      "net": "/02 Loop {slash} momentary V-R sense/VR_WIND_HI",
+      "description": "Injection high to switch"
+    },
+    {
+      "reference": "J10",
+      "pin": "4",
+      "label": "VR_3V",
+      "net": "/02 Loop {slash} momentary V-R sense/VR_3V",
+      "description": "V/R switched supply return"
+    },
+    {
+      "reference": "J7",
+      "pin": "1",
+      "label": "RING/GND",
+      "net": "/BATT_PROT_N",
+      "description": "Ring and threaded bushing: GND"
+    },
+    {
+      "reference": "J7",
+      "pin": "2",
+      "label": "SLEEVE-NC",
+      "net": "unconnected-(J7-SLEEVE-Pad2)",
+      "description": "Floating sleeve"
+    },
+    {
+      "reference": "J7",
+      "pin": "3",
+      "label": "SW-NC",
+      "net": "unconnected-(J7-SLEEVE_NC-Pad3)",
+      "description": "Sleeve NC switch unused"
+    },
+    {
+      "reference": "J7",
+      "pin": "4",
+      "label": "SW-NC",
+      "net": "unconnected-(J7-TIP_NC-Pad4)",
+      "description": "Tip NC switch unused"
+    },
+    {
+      "reference": "J7",
+      "pin": "5",
+      "label": "TIP/HP",
+      "net": "/05 Fixed phasing {slash} audio {slash} headphone/HP_AC",
+      "description": "Tip: headphone AC output"
+    },
+    {
+      "reference": "TP1",
+      "pin": "1",
+      "label": "USB5V",
+      "net": "/01 Power/USB_5V",
+      "description": "Test node USB5V"
+    },
+    {
+      "reference": "TP2",
+      "pin": "1",
+      "label": "BATT+",
+      "net": "/01 Power/BATT_PROT_P",
+      "description": "Test node BATT+"
+    },
+    {
+      "reference": "TP3",
+      "pin": "1",
+      "label": "3V0",
+      "net": "/01 Power/3V0_RX",
+      "description": "Test node 3V0"
+    },
+    {
+      "reference": "TP4",
+      "pin": "1",
+      "label": "GND/SHIELD",
+      "net": "/BATT_PROT_N",
+      "description": "Test node GND/SHIELD"
+    },
+    {
+      "reference": "TP5",
+      "pin": "1",
+      "label": "S0",
+      "net": "/QSD_S0",
+      "description": "Test node S0"
+    },
+    {
+      "reference": "TP6",
+      "pin": "1",
+      "label": "S1",
+      "net": "/QSD_S1",
+      "description": "Test node S1"
+    },
+    {
+      "reference": "TP7",
+      "pin": "1",
+      "label": "VCM",
+      "net": "/04 QSD {slash} attenuation {slash} I-Q preamp/QSD_VCM",
+      "description": "Test node VCM"
+    },
+    {
+      "reference": "TP8",
+      "pin": "1",
+      "label": "I+",
+      "net": "/04 QSD {slash} attenuation {slash} I-Q preamp/I_BB_P",
+      "description": "Test node I+"
+    },
+    {
+      "reference": "TP9",
+      "pin": "1",
+      "label": "I-",
+      "net": "/04 QSD {slash} attenuation {slash} I-Q preamp/I_BB_N",
+      "description": "Test node I-"
+    },
+    {
+      "reference": "TP10",
+      "pin": "1",
+      "label": "Q+",
+      "net": "/04 QSD {slash} attenuation {slash} I-Q preamp/Q_BB_P",
+      "description": "Test node Q+"
+    },
+    {
+      "reference": "TP11",
+      "pin": "1",
+      "label": "Q-",
+      "net": "/04 QSD {slash} attenuation {slash} I-Q preamp/Q_BB_N",
+      "description": "Test node Q-"
+    },
+    {
+      "reference": "TP12",
+      "pin": "1",
+      "label": "GND",
+      "net": "/BATT_PROT_N",
+      "description": "Test node GND"
+    },
+    {
+      "reference": "TP13",
+      "pin": "1",
+      "label": "CLK4X",
+      "net": "/03 Analog VFO {slash} quadrature clock/VFO_MASTER",
+      "description": "Test node CLK4X"
+    },
+    {
+      "reference": "TP14",
+      "pin": "1",
+      "label": "TUNE",
+      "net": "/03 Analog VFO {slash} quadrature clock/TUNE_V",
+      "description": "Test node TUNE"
+    },
+    {
+      "reference": "TP15",
+      "pin": "1",
+      "label": "AVREF",
+      "net": "/05 Fixed phasing {slash} audio {slash} headphone/VREF_AUDIO",
+      "description": "Test node AVREF"
+    },
+    {
+      "reference": "TP16",
+      "pin": "1",
+      "label": "SUM",
+      "net": "/05 Fixed phasing {slash} audio {slash} headphone/AUDIO_SUM",
+      "description": "Test node SUM"
+    },
+    {
+      "reference": "TP17",
+      "pin": "1",
+      "label": "VR_V",
+      "net": "/02 Loop {slash} momentary V-R sense/VR_3V",
+      "description": "Test node VR_V"
+    },
+    {
+      "reference": "TP18",
+      "pin": "1",
+      "label": "JFET_S",
+      "net": "/02 Loop {slash} momentary V-R sense/E_BUFFER",
+      "description": "Test node JFET_S"
+    },
+    {
+      "reference": "J3",
+      "pin": "1",
+      "label": "BATT_SW",
+      "net": "/01 Power/BATT_SW",
+      "description": "DNP debug interface"
+    },
+    {
+      "reference": "J3",
+      "pin": "2",
+      "label": "BATT_PROT_N",
+      "net": "/BATT_PROT_N",
+      "description": "DNP debug interface"
+    },
+    {
+      "reference": "J3",
+      "pin": "3",
+      "label": "3V0_CLK",
+      "net": "/3V0_CLK",
+      "description": "DNP debug interface"
+    },
+    {
+      "reference": "J1",
+      "pin": "A1",
+      "label": "GND",
+      "net": "/BATT_PROT_N",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "A12",
+      "label": "GND",
+      "net": "/BATT_PROT_N",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "A4",
+      "label": "USB5V",
+      "net": "/01 Power/USB_5V",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "A5",
+      "label": "CC1",
+      "net": "Net-(J1-CC1)",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "A6",
+      "label": "NC",
+      "net": "unconnected-(J1-D+-PadA6)",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "A7",
+      "label": "NC",
+      "net": "unconnected-(J1-D--PadA7)",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "A8",
+      "label": "NC",
+      "net": "unconnected-(J1-SBU1-PadA8)",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "A9",
+      "label": "USB5V",
+      "net": "/01 Power/USB_5V",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "B1",
+      "label": "GND",
+      "net": "/BATT_PROT_N",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "B12",
+      "label": "GND",
+      "net": "/BATT_PROT_N",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "B4",
+      "label": "USB5V",
+      "net": "/01 Power/USB_5V",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "B5",
+      "label": "CC2",
+      "net": "Net-(J1-CC2)",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "B6",
+      "label": "NC",
+      "net": "unconnected-(J1-D+-PadB6)",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "B7",
+      "label": "NC",
+      "net": "unconnected-(J1-D--PadB7)",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "B8",
+      "label": "NC",
+      "net": "unconnected-(J1-SBU2-PadB8)",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "B9",
+      "label": "USB5V",
+      "net": "/01 Power/USB_5V",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "J1",
+      "pin": "SH",
+      "label": "GND",
+      "net": "/BATT_PROT_N",
+      "description": "USB charging-only contact"
+    },
+    {
+      "reference": "SW1",
+      "pin": "1",
+      "label": "BATT_SW",
+      "net": "/01 Power/BATT_SW",
+      "description": "Receiver switched positive"
+    },
+    {
+      "reference": "SW1",
+      "pin": "2",
+      "label": "CELL+",
+      "net": "/01 Power/BATT_PROT_P",
+      "description": "Cell positive common"
+    },
+    {
+      "reference": "SW1",
+      "pin": "3",
+      "label": "NC",
+      "net": "unconnected-(SW1-C-Pad3)",
+      "description": "Unused switch throw"
+    }
+  ],
+  "control_labels": {
+    "RV1": "TUNE",
+    "RV3": "ATTEN",
+    "CT1": "LOOP",
+    "CT2": "FREQ HI",
+    "RV2": "SPAN",
+    "RV4": "V/R"
+  },
+  "silk_service_face": "B.SilkS; rear cover removed, PCB/battery/controls remain installed",
+  "new_texts": [
+    {
+      "text": "1",
+      "layer": "B.SilkS",
+      "x": 113,
+      "y": 102.1,
+      "size_mm": 0.9,
+      "uuid": "e1047663-27ad-5b6a-b062-a65c60e274de",
+      "requested_xy": [
+        113,
+        102.1
+      ]
+    },
+    {
+      "text": "J4 LOOP",
+      "layer": "B.SilkS",
+      "x": 121,
+      "y": 102.5,
+      "size_mm": 1.0,
+      "uuid": "ba677805-7bcb-52b8-9893-7119e9a0e266",
+      "requested_xy": [
+        121,
+        102.5
+      ]
+    },
+    {
+      "text": "1 W1•",
+      "layer": "B.SilkS",
+      "x": 121,
+      "y": 105,
+      "size_mm": 1.0,
+      "uuid": "6438e87c-5732-558b-aa74-6bc017c78514",
+      "requested_xy": [
+        121,
+        105
+      ]
+    },
+    {
+      "text": "2 W1",
+      "layer": "B.SilkS",
+      "x": 121,
+      "y": 107,
+      "size_mm": 1.0,
+      "uuid": "18131121-bf46-5cfb-a52b-e7a982c08f4f",
+      "requested_xy": [
+        121,
+        107
+      ]
+    },
+    {
+      "text": "3 WRX1",
+      "layer": "B.SilkS",
+      "x": 121,
+      "y": 109,
+      "size_mm": 1.0,
+      "uuid": "087bddc8-96db-5e8f-a1a1-9263611c9f1f",
+      "requested_xy": [
+        121,
+        109
+      ]
+    },
+    {
+      "text": "4 WRX2",
+      "layer": "B.SilkS",
+      "x": 121,
+      "y": 111,
+      "size_mm": 1.0,
+      "uuid": "1848969a-78fc-52e7-9110-9dc6e358b839",
+      "requested_xy": [
+        121,
+        111
+      ]
+    },
+    {
+      "text": "5 WVR•",
+      "layer": "B.SilkS",
+      "x": 121,
+      "y": 113,
+      "size_mm": 1.0,
+      "uuid": "d55b748b-5f72-5fe1-bc6f-ded91ede720e",
+      "requested_xy": [
+        121,
+        113
+      ]
+    },
+    {
+      "text": "6 WVR",
+      "layer": "B.SilkS",
+      "x": 121,
+      "y": 115,
+      "size_mm": 1.0,
+      "uuid": "0cdbe8d6-20e9-5ec8-b2ee-56c9deb6dbd9",
+      "requested_xy": [
+        121,
+        115
+      ]
+    },
+    {
+      "text": "7 SHLD",
+      "layer": "B.SilkS",
+      "x": 121,
+      "y": 117,
+      "size_mm": 1.0,
+      "uuid": "be50d409-ad6b-573f-8da5-ff1933ee1652",
+      "requested_xy": [
+        121,
+        117
+      ]
+    },
+    {
+      "text": "8 NC",
+      "layer": "B.SilkS",
+      "x": 121,
+      "y": 119,
+      "size_mm": 1.0,
+      "uuid": "8691e701-945b-5bf9-8a83-f13e89784066",
+      "requested_xy": [
+        121,
+        119
+      ]
+    },
+    {
+      "text": "1",
+      "layer": "B.SilkS",
+      "x": 129.0,
+      "y": 103.8,
+      "size_mm": 1,
+      "uuid": "2a3837d6-2172-5897-91df-c3d1c7e9837e",
+      "requested_xy": [
+        129,
+        104.3
+      ]
+    },
+    {
+      "text": "J9",
+      "layer": "B.SilkS",
+      "x": 134,
+      "y": 112.3,
+      "size_mm": 1.0,
+      "uuid": "d3648bc5-8231-5eda-8fe8-3f3e5b48f2dc",
+      "requested_xy": [
+        134,
+        112.3
+      ]
+    },
+    {
+      "text": "1 E-ANT",
+      "layer": "B.SilkS",
+      "x": 134,
+      "y": 114.5,
+      "size_mm": 1.0,
+      "uuid": "64c1f8f2-8158-565a-9180-57450c310eba",
+      "requested_xy": [
+        134,
+        114.5
+      ]
+    },
+    {
+      "text": "2 GND",
+      "layer": "B.SilkS",
+      "x": 134,
+      "y": 116.5,
+      "size_mm": 1.0,
+      "uuid": "349f230c-158e-5f0e-9b47-8b685338b127",
+      "requested_xy": [
+        134,
+        116.5
+      ]
+    },
+    {
+      "text": "J10 V/R",
+      "layer": "B.SilkS",
+      "x": 108.5,
+      "y": 145,
+      "size_mm": 1.0,
+      "uuid": "e59b3e58-7c6c-5305-8924-3beaec4facc8",
+      "requested_xy": [
+        108.5,
+        145
+      ]
+    },
+    {
+      "text": "1",
+      "layer": "B.SilkS",
+      "x": 104,
+      "y": 148,
+      "size_mm": 1.0,
+      "uuid": "7ac5ad52-5fc6-5de0-a130-5c0bf03b725d",
+      "requested_xy": [
+        104,
+        148
+      ]
+    },
+    {
+      "text": "1 3V_A",
+      "layer": "B.SilkS",
+      "x": 116,
+      "y": 148.0,
+      "size_mm": 1.0,
+      "uuid": "88cac291-dd29-5168-a8e3-29983f603757",
+      "requested_xy": [
+        116,
+        148.0
+      ]
+    },
+    {
+      "text": "2 VR_F",
+      "layer": "B.SilkS",
+      "x": 116,
+      "y": 150.54,
+      "size_mm": 1.0,
+      "uuid": "a5d46082-a65e-535b-89cb-693b0c3c7a6b",
+      "requested_xy": [
+        116,
+        150.54
+      ]
+    },
+    {
+      "text": "3 VR_W",
+      "layer": "B.SilkS",
+      "x": 116,
+      "y": 153.08,
+      "size_mm": 1.0,
+      "uuid": "625cef26-6bd7-5d4b-bd34-9ab31e8e30c6",
+      "requested_xy": [
+        116,
+        153.08
+      ]
+    },
+    {
+      "text": "4 VR_3V",
+      "layer": "B.SilkS",
+      "x": 116,
+      "y": 155.62,
+      "size_mm": 1.0,
+      "uuid": "b3e7bd8e-5279-5202-b399-877c98ac0084",
+      "requested_xy": [
+        116,
+        155.62
+      ]
+    },
+    {
+      "text": "J2",
+      "layer": "B.SilkS",
+      "x": 136,
+      "y": 231.5,
+      "size_mm": 1.0,
+      "uuid": "6a99209d-95cd-5ec9-93ad-ab11742c313c",
+      "requested_xy": [
+        136,
+        231.5
+      ]
+    },
+    {
+      "text": "1",
+      "layer": "B.SilkS",
+      "x": 134.0,
+      "y": 232.3,
+      "size_mm": 1.0,
+      "uuid": "c7e3f139-5afb-5320-bf6b-01718e09ae6b",
+      "requested_xy": [
+        135,
+        232.8
+      ]
+    },
+    {
+      "text": "1 CELL+",
+      "layer": "B.SilkS",
+      "x": 125.5,
+      "y": 237.5,
+      "size_mm": 1.0,
+      "uuid": "445f1d48-7f6f-50b6-8a00-7ec55bc6dd5d",
+      "requested_xy": [
+        125.5,
+        237.5
+      ]
+    },
+    {
+      "text": "2 CELL-RAW",
+      "layer": "B.SilkS",
+      "x": 125.5,
+      "y": 239.8,
+      "size_mm": 1.0,
+      "uuid": "3317988a-6bba-5fb9-a175-4e4f9f85d056",
+      "requested_xy": [
+        125.5,
+        239.8
+      ]
+    },
+    {
+      "text": "J7 HEADPHONES",
+      "layer": "B.SilkS",
+      "x": 117,
+      "y": 243.5,
+      "size_mm": 1.0,
+      "uuid": "96993ac4-adf5-5653-90df-66ee35c1d163",
+      "requested_xy": [
+        117,
+        243.5
+      ]
+    },
+    {
+      "text": "USB CHARGE",
+      "layer": "B.SilkS",
+      "x": 124.5,
+      "y": 251,
+      "size_mm": 1.0,
+      "uuid": "d0b9eeb6-83aa-52b4-ac19-c27dbee8bcbe",
+      "requested_xy": [
+        124.5,
+        251
+      ]
+    },
+    {
+      "text": "A1",
+      "layer": "B.SilkS",
+      "x": 127,
+      "y": 248,
+      "size_mm": 1.0,
+      "uuid": "995f72b4-bb8a-550c-8fe9-53400a9f4373",
+      "requested_xy": [
+        127,
+        248
+      ]
+    },
+    {
+      "text": "J3 DNP",
+      "layer": "B.SilkS",
+      "x": 109.0,
+      "y": 174.5,
+      "size_mm": 1.0,
+      "uuid": "dcfe5d2b-1995-5123-84b0-839fd8186f87",
+      "requested_xy": [
+        109,
+        174
+      ]
+    },
+    {
+      "text": "1",
+      "layer": "B.SilkS",
+      "x": 111.5,
+      "y": 172.5,
+      "size_mm": 1,
+      "uuid": "81d8be9b-a19b-5887-af80-9e15bbfc0564",
+      "requested_xy": [
+        111,
+        173
+      ]
+    },
+    {
+      "text": "J3 1 BATT_SW",
+      "layer": "B.Fab",
+      "x": 118,
+      "y": 176,
+      "size_mm": 1,
+      "uuid": "5cac7123-f8fe-5218-bf3d-ba06dc383e41",
+      "requested_xy": [
+        118,
+        176
+      ]
+    },
+    {
+      "text": "J3 2 BATT_PROT_N",
+      "layer": "B.Fab",
+      "x": 118,
+      "y": 178,
+      "size_mm": 1,
+      "uuid": "97027d6d-8de1-51b8-b161-95d5e8b44010",
+      "requested_xy": [
+        118,
+        178
+      ]
+    },
+    {
+      "text": "J3 3 3V0_CLK",
+      "layer": "B.Fab",
+      "x": 118,
+      "y": 180,
+      "size_mm": 1,
+      "uuid": "b00d52fe-4b7b-55b6-83df-29a0bb8ee585",
+      "requested_xy": [
+        118,
+        180
+      ]
+    },
+    {
+      "text": "RV1 TUNE",
+      "layer": "B.SilkS",
+      "x": 128.4,
+      "y": 121.0,
+      "size_mm": 1.0,
+      "uuid": "7c2f3ec7-0bd1-501d-851b-0d75317fc867",
+      "requested_xy": [
+        128.4,
+        121.0
+      ]
+    },
+    {
+      "text": "RV3 ATTEN",
+      "layer": "B.SilkS",
+      "x": 128.2,
+      "y": 146.5,
+      "size_mm": 1.0,
+      "uuid": "43e821b2-f99a-5767-9bee-b4b4b82147ae",
+      "requested_xy": [
+        128.2,
+        147.0
+      ]
+    },
+    {
+      "text": "CT1 LOOP",
+      "layer": "B.SilkS",
+      "x": 109.0,
+      "y": 116.0,
+      "size_mm": 1.0,
+      "uuid": "601bccc2-cac7-57cb-b32c-637eebb981d7",
+      "requested_xy": [
+        109.0,
+        115.0
+      ]
+    },
+    {
+      "text": "CT2 FREQ HI",
+      "layer": "B.SilkS",
+      "x": 109.0,
+      "y": 160.0,
+      "size_mm": 1.0,
+      "uuid": "52c37cc6-c995-5009-9e45-f995fbe4b241",
+      "requested_xy": [
+        109.0,
+        160.0
+      ]
+    },
+    {
+      "text": "RV2 SPAN",
+      "layer": "B.SilkS",
+      "x": 108.0,
+      "y": 169.5,
+      "size_mm": 1.0,
+      "uuid": "a2be82f5-08b6-5864-97b1-6ec344cc267c",
+      "requested_xy": [
+        108.0,
+        170.5
+      ]
+    },
+    {
+      "text": "RV4 V/R",
+      "layer": "B.SilkS",
+      "x": 116.0,
+      "y": 128.0,
+      "size_mm": 1.0,
+      "uuid": "6ac6a164-51b8-5df7-8711-9c1f114b7587",
+      "requested_xy": [
+        116.0,
+        128.0
+      ]
+    },
+    {
+      "text": "TP1 USB5V",
+      "layer": "B.SilkS",
+      "x": 120.0,
+      "y": 249.0,
+      "size_mm": 1.0,
+      "uuid": "adafd2a7-d62a-5253-93f0-77ef66f7bae6",
+      "requested_xy": [
+        120.0,
+        249.0
+      ]
+    },
+    {
+      "text": "TP2 BATT+",
+      "layer": "B.SilkS",
+      "x": 128.5,
+      "y": 232.0,
+      "size_mm": 1.0,
+      "uuid": "61977f2e-562a-520b-abe5-162d08626be0",
+      "requested_xy": [
+        132.0,
+        232.0
+      ]
+    },
+    {
+      "text": "TP3 3V0",
+      "layer": "B.SilkS",
+      "x": 129.0,
+      "y": 235.5,
+      "size_mm": 1.0,
+      "uuid": "cdef623b-3a44-5365-8451-005227e8f289",
+      "requested_xy": [
+        130.5,
+        235.5
+      ]
+    },
+    {
+      "text": "TP4 GND/SHIELD",
+      "layer": "B.SilkS",
+      "x": 125.5,
+      "y": 256.8,
+      "size_mm": 1.0,
+      "uuid": "25023f5d-6f57-50ef-a250-7400e552f143",
+      "requested_xy": [
+        130.5,
+        256.8
+      ]
+    },
+    {
+      "text": "TP5 S0",
+      "layer": "B.SilkS",
+      "x": 133.5,
+      "y": 171.3,
+      "size_mm": 1.0,
+      "uuid": "5e67c667-2ebf-5cd3-9aa8-7e392a97f073",
+      "requested_xy": [
+        133.5,
+        171.3
+      ]
+    },
+    {
+      "text": "TP6 S1",
+      "layer": "B.SilkS",
+      "x": 136.0,
+      "y": 173.5,
+      "size_mm": 1.0,
+      "uuid": "2b43c4d6-58c7-5d52-a393-036e5b3c0df7",
+      "requested_xy": [
+        137.0,
+        172.0
+      ]
+    },
+    {
+      "text": "TP7 VCM",
+      "layer": "B.SilkS",
+      "x": 104.5,
+      "y": 162.0,
+      "size_mm": 1.0,
+      "uuid": "f2736f89-9e1d-52b4-96a8-bd905e882f08",
+      "requested_xy": [
+        103.0,
+        161.5
+      ]
+    },
+    {
+      "text": "TP8 I+",
+      "layer": "B.SilkS",
+      "x": 104.5,
+      "y": 198.0,
+      "size_mm": 1.0,
+      "uuid": "5e966079-dc50-599c-a3dc-d059c05657d4",
+      "requested_xy": [
+        104.5,
+        198.0
+      ]
+    },
+    {
+      "text": "TP9 I-",
+      "layer": "B.SilkS",
+      "x": 115.5,
+      "y": 209.0,
+      "size_mm": 1.0,
+      "uuid": "66848494-3166-5484-81ac-c929336802da",
+      "requested_xy": [
+        115.5,
+        209.0
+      ]
+    },
+    {
+      "text": "TP10 Q+",
+      "layer": "B.SilkS",
+      "x": 105.0,
+      "y": 212.0,
+      "size_mm": 1.0,
+      "uuid": "486545e4-10ea-5b20-84b1-f2515081060d",
+      "requested_xy": [
+        105.0,
+        212.0
+      ]
+    },
+    {
+      "text": "TP11 Q-",
+      "layer": "B.SilkS",
+      "x": 116.0,
+      "y": 216.0,
+      "size_mm": 1.0,
+      "uuid": "95814cd4-faee-5135-a19e-c824ce026ae5",
+      "requested_xy": [
+        116.0,
+        216.0
+      ]
+    },
+    {
+      "text": "TP12 GND",
+      "layer": "B.SilkS",
+      "x": 120.5,
+      "y": 160.5,
+      "size_mm": 1.0,
+      "uuid": "5c6f841e-3876-55ef-a480-71971ff984a3",
+      "requested_xy": [
+        120.5,
+        160.5
+      ]
+    },
+    {
+      "text": "TP13 CLK4X",
+      "layer": "B.SilkS",
+      "x": 134.0,
+      "y": 185.5,
+      "size_mm": 1.0,
+      "uuid": "a227fff7-f407-530c-8d61-fcaa4218e2c9",
+      "requested_xy": [
+        137.5,
+        185.5
+      ]
+    },
+    {
+      "text": "TP14 TUNE",
+      "layer": "B.SilkS",
+      "x": 127.0,
+      "y": 169.0,
+      "size_mm": 1.0,
+      "uuid": "e5d4077c-8d21-5564-aa0b-663715390490",
+      "requested_xy": [
+        127.0,
+        169.0
+      ]
+    },
+    {
+      "text": "TP15 AVREF",
+      "layer": "B.SilkS",
+      "x": 131.5,
+      "y": 219.0,
+      "size_mm": 1.0,
+      "uuid": "c30eecd1-eddf-5405-931a-8c2d0aa68b90",
+      "requested_xy": [
+        131.5,
+        219.0
+      ]
+    },
+    {
+      "text": "TP16 SUM",
+      "layer": "B.SilkS",
+      "x": 105.0,
+      "y": 228.0,
+      "size_mm": 1.0,
+      "uuid": "8e7011b4-a7fd-5ebe-bace-e9da06a68654",
+      "requested_xy": [
+        104.0,
+        228.0
+      ]
+    },
+    {
+      "text": "TP17 VR_V",
+      "layer": "B.SilkS",
+      "x": 131.0,
+      "y": 143.5,
+      "size_mm": 1.0,
+      "uuid": "3c888f9b-dd06-524f-8d25-5f738f8c9e3b",
+      "requested_xy": [
+        131.0,
+        143.5
+      ]
+    },
+    {
+      "text": "TP18 JFET_S",
+      "layer": "B.SilkS",
+      "x": 133.0,
+      "y": 118.5,
+      "size_mm": 1.0,
+      "uuid": "c43de43f-c875-56a4-8bbe-86a6082d60fe",
+      "requested_xy": [
+        133.0,
+        115.0
+      ]
+    },
+    {
+      "text": "J2 PIN FUNCTIONS",
+      "layer": "B.Fab",
+      "x": 113,
+      "y": 231,
+      "size_mm": 1.1,
+      "uuid": "3bb03a93-18bb-58e8-9e9a-ef14131b01e5",
+      "requested_xy": [
+        113,
+        231
+      ]
+    },
+    {
+      "text": "J2 1 CELL+",
+      "layer": "B.Fab",
+      "x": 113,
+      "y": 233.8,
+      "size_mm": 1,
+      "uuid": "e4a8b6d6-5deb-5acc-864a-a848f0a8bf67",
+      "requested_xy": [
+        113,
+        233.8
+      ]
+    },
+    {
+      "text": "J2 2 CELL-RAW",
+      "layer": "B.Fab",
+      "x": 113,
+      "y": 236.6,
+      "size_mm": 1,
+      "uuid": "f4191f8d-b82a-5807-a1dd-fadda55a154e",
+      "requested_xy": [
+        113,
+        236.6
+      ]
+    },
+    {
+      "text": "J4 PIN FUNCTIONS",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 184,
+      "size_mm": 1.1,
+      "uuid": "75fa5285-785b-5fc1-adb2-6060b35dae04",
+      "requested_xy": [
+        119.5,
+        184
+      ]
+    },
+    {
+      "text": "J4 1 W1 dotted",
+      "layer": "B.Fab",
+      "x": 123.5,
+      "y": 186.8,
+      "size_mm": 1,
+      "uuid": "1df89e83-d8cd-5587-801b-f1cb7da5f849",
+      "requested_xy": [
+        119.5,
+        186.8
+      ]
+    },
+    {
+      "text": "J4 2 W1 other",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 192.1,
+      "size_mm": 1,
+      "uuid": "076fcb31-1512-5059-b163-eae17de567e2",
+      "requested_xy": [
+        119.5,
+        189.6
+      ]
+    },
+    {
+      "text": "J4 3 W_RX end 1",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 194.4,
+      "size_mm": 1,
+      "uuid": "577f2c4e-531a-50da-85ca-5cd97e4598f3",
+      "requested_xy": [
+        119.5,
+        192.4
+      ]
+    },
+    {
+      "text": "J4 4 W_RX end 2",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 196.7,
+      "size_mm": 1,
+      "uuid": "93fc5f86-4d71-521d-8ace-83eb78c06601",
+      "requested_xy": [
+        119.5,
+        195.2
+      ]
+    },
+    {
+      "text": "J4 5 W_VR dotted",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 199.0,
+      "size_mm": 1,
+      "uuid": "23a42ff6-959a-548d-bfd9-ff18199ffbb8",
+      "requested_xy": [
+        119.5,
+        198.0
+      ]
+    },
+    {
+      "text": "J4 6 W_VR other",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 201.3,
+      "size_mm": 1,
+      "uuid": "6165b19c-cf06-5c9a-96c8-be7f4115451e",
+      "requested_xy": [
+        119.5,
+        200.8
+      ]
+    },
+    {
+      "text": "J4 7 LOOP SHIELD ONLY",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 203.6,
+      "size_mm": 1,
+      "uuid": "e958a567-f250-5607-b152-407593150042",
+      "requested_xy": [
+        119.5,
+        203.6
+      ]
+    },
+    {
+      "text": "J4 8 NC / UNWIRED",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 206.4,
+      "size_mm": 1,
+      "uuid": "f3b1078a-78a4-5156-b8dd-e2011720ed71",
+      "requested_xy": [
+        119.5,
+        206.4
+      ]
+    },
+    {
+      "text": "J9 PIN FUNCTIONS",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 141,
+      "size_mm": 1.1,
+      "uuid": "1e5a45e9-d8c8-544b-8c8e-c1c8d2df3d51",
+      "requested_xy": [
+        119.5,
+        141
+      ]
+    },
+    {
+      "text": "J9 1 E-ANT",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 143.8,
+      "size_mm": 1,
+      "uuid": "86876fe1-b00a-5c3c-8cac-815cae9cdf77",
+      "requested_xy": [
+        119.5,
+        143.8
+      ]
+    },
+    {
+      "text": "J9 2 GND",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 146.6,
+      "size_mm": 1,
+      "uuid": "223ffa58-7404-5062-a941-48261eba5983",
+      "requested_xy": [
+        119.5,
+        146.6
+      ]
+    },
+    {
+      "text": "J10 PIN FUNCTIONS",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 151,
+      "size_mm": 1.1,
+      "uuid": "586212ad-9a1d-5465-a20c-71e11d52efee",
+      "requested_xy": [
+        119.5,
+        151
+      ]
+    },
+    {
+      "text": "J10 1 3V0_A",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 153.8,
+      "size_mm": 1,
+      "uuid": "07eb4312-39aa-57b5-a511-7278baf822e3",
+      "requested_xy": [
+        119.5,
+        153.8
+      ]
+    },
+    {
+      "text": "J10 2 VR_FEED",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 156.6,
+      "size_mm": 1,
+      "uuid": "be271963-d9f7-5011-ba39-8c1f145dbfdc",
+      "requested_xy": [
+        119.5,
+        156.6
+      ]
+    },
+    {
+      "text": "J10 3 VR_WIND_HI",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 159.4,
+      "size_mm": 1,
+      "uuid": "23e0b77b-91a8-5276-bf25-6bf8beb28ab6",
+      "requested_xy": [
+        119.5,
+        159.4
+      ]
+    },
+    {
+      "text": "J10 4 VR_3V",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 162.2,
+      "size_mm": 1,
+      "uuid": "f4f788a6-24c9-5911-9394-f51ef977ec56",
+      "requested_xy": [
+        119.5,
+        162.2
+      ]
+    },
+    {
+      "text": "J7 PIN FUNCTIONS",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 240,
+      "size_mm": 1.1,
+      "uuid": "fddf2f4d-9891-5485-93bb-64a86cd3c9a3",
+      "requested_xy": [
+        119.5,
+        240
+      ]
+    },
+    {
+      "text": "J7 1 RING/GND",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 242.8,
+      "size_mm": 1,
+      "uuid": "5d00ef73-be09-51b9-9554-11b39e6b4115",
+      "requested_xy": [
+        119.5,
+        242.8
+      ]
+    },
+    {
+      "text": "J7 2 SLEEVE-NC",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 245.6,
+      "size_mm": 1,
+      "uuid": "83645c0f-f456-53ce-b792-59ccc3c94f11",
+      "requested_xy": [
+        119.5,
+        245.6
+      ]
+    },
+    {
+      "text": "J7 3 SW-NC",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 248.4,
+      "size_mm": 1,
+      "uuid": "04bf9339-c369-5816-afe8-90ebd2cd6335",
+      "requested_xy": [
+        119.5,
+        248.4
+      ]
+    },
+    {
+      "text": "J7 4 SW-NC",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 251.2,
+      "size_mm": 1,
+      "uuid": "e34a9156-5d6d-5c46-95f8-0b8871c1944a",
+      "requested_xy": [
+        119.5,
+        251.2
+      ]
+    },
+    {
+      "text": "J7 5 TIP/HP",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 254.0,
+      "size_mm": 1,
+      "uuid": "7d5c7be9-e646-5fd8-a186-6e5f046c4ae6",
+      "requested_xy": [
+        119.5,
+        254.0
+      ]
+    },
+    {
+      "text": "J1 CHARGING ONLY",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 211,
+      "size_mm": 1.1,
+      "uuid": "4d4613b7-3025-50a5-8d05-e052425a3b95",
+      "requested_xy": [
+        119.5,
+        211
+      ]
+    },
+    {
+      "text": "A1/A12/B1/B12/SH GND",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 213.3,
+      "size_mm": 1,
+      "uuid": "71bdb108-de57-54e9-9faf-6d7b8cdfbf06",
+      "requested_xy": [
+        119.5,
+        213.3
+      ]
+    },
+    {
+      "text": "A4/A9/B4/B9 USB5V",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 215.60000000000002,
+      "size_mm": 1,
+      "uuid": "ba99789e-7b1f-52da-b7da-bbcffc6313c0",
+      "requested_xy": [
+        119.5,
+        215.60000000000002
+      ]
+    },
+    {
+      "text": "A5 CC1 / B5 CC2",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 217.9,
+      "size_mm": 1,
+      "uuid": "122ac17a-c30e-5a4c-a763-afe02251155c",
+      "requested_xy": [
+        119.5,
+        217.9
+      ]
+    },
+    {
+      "text": "DATA/SBU PINS NC",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 220.20000000000002,
+      "size_mm": 1,
+      "uuid": "1cef95ab-a814-58b5-a341-cec4b16d2618",
+      "requested_xy": [
+        119.5,
+        220.20000000000002
+      ]
+    },
+    {
+      "text": "SW1 1 BATT_SW",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 116,
+      "size_mm": 1,
+      "uuid": "b2bdc193-0a02-573d-8e8a-584f6befa3a1",
+      "requested_xy": [
+        119.5,
+        116
+      ]
+    },
+    {
+      "text": "SW1 2 CELL+ / 3 NC",
+      "layer": "B.Fab",
+      "x": 119.5,
+      "y": 118.5,
+      "size_mm": 1,
+      "uuid": "5de90bb7-d608-5aab-82cb-d078512180ce",
+      "requested_xy": [
+        119.5,
+        118.5
+      ]
+    }
+  ],
+  "pin1": "existing rectangular lands plus rear-side numeral 1 for J2/J3/J4/J9/J10; J7 Fab pad identities; USB native A1 land and legend",
+  "M5_dot_rule": "J4.1 W1 and J4.5 W_VR dots, same winding circulation; W_RX has no invented dot",
+  "J7": "1 RING/bushing GND; 2 floating SLEEVE, 3/4 unused NC switches, 5 TIP HP_AC",
+  "same_side_bodies_pads_edges_text_checked": true
+}

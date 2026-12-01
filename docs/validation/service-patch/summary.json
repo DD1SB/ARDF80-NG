@@ -1,0 +1,13 @@
+{
+  "PASS": true,
+  "ERC_errors": 0,
+  "ERC_warnings": 0,
+  "DRC_errors": 0,
+  "DRC_warnings": 0,
+  "unrouted": 0,
+  "parity": "PASS",
+  "routing_and_connectivity_unchanged": true,
+  "reference_unchanged": true,
+  "battery_nominal_end_clearance_mm": 2.0,
+  "hardware_fit_pending": true
+}

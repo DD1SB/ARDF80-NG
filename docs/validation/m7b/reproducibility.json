@@ -1,0 +1,10 @@
+{
+  "baseline": "e094ef40b88e79c1e09c440218af19eb7e0bb917",
+  "generator": "scripts/route-m7b.py",
+  "reviewed_plan": "scripts/m7b-route-plan.json",
+  "native_board": "hardware/kicad/ardf80-ng.kicad_pcb",
+  "board_sha256": "79012276f074ee38f26d80d84a291129bbf624a7b01e10b6ac089a4765bbb0dc",
+  "plan_sha256": "212dff2d01b1d262a01fe49091db33c0b742a2270b89d33038a26e4d23f58489",
+  "byte_for_byte_reproduction": true,
+  "kicad_version": "10.0.6"
+}

@@ -1,0 +1,3145 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-08T18:56:24",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "ardf80-ng.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 8 [/3V0_A] of U10 on F.Cu",
+                    "pos": {
+                        "x": 118.475,
+                        "y": 234.095
+                    },
+                    "uuid": "a83a0bdd-4d31-463c-a537-8c5fbea70bd0"
+                },
+                {
+                    "description": "Pad 1 [/3V0_A] of C50 on F.Cu",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 236.95
+                    },
+                    "uuid": "c71079d6-114d-4731-a971-260c98dd746c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/3V0_A] of C49 on F.Cu",
+                    "pos": {
+                        "x": 119.95,
+                        "y": 221.5
+                    },
+                    "uuid": "9f084b70-619d-482d-9039-b6a35f01eba3"
+                },
+                {
+                    "description": "Pad 8 [/3V0_A] of U9 on F.Cu",
+                    "pos": {
+                        "x": 115.475,
+                        "y": 216.095
+                    },
+                    "uuid": "e7a5e858-b9ad-40a0-a511-8ed727fe8c80"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/3V0_A] of C9 on F.Cu",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 226.95
+                    },
+                    "uuid": "bddf3ba1-7edd-4d28-ae64-b17d4c9d73f5"
+                },
+                {
+                    "description": "Pad 1 [/3V0_A] of C49 on F.Cu",
+                    "pos": {
+                        "x": 119.95,
+                        "y": 221.5
+                    },
+                    "uuid": "9f084b70-619d-482d-9039-b6a35f01eba3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/3V0_A] of C9 on F.Cu",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 226.95
+                    },
+                    "uuid": "bddf3ba1-7edd-4d28-ae64-b17d4c9d73f5"
+                },
+                {
+                    "description": "Pad 8 [/3V0_A] of U10 on F.Cu",
+                    "pos": {
+                        "x": 118.475,
+                        "y": 234.095
+                    },
+                    "uuid": "a83a0bdd-4d31-463c-a537-8c5fbea70bd0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/3V0_A] on F.Cu, length 1.1314 mm",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 206.95
+                    },
+                    "uuid": "acf231ee-c32b-576e-84ad-114b4e802c1c"
+                },
+                {
+                    "description": "Pad 8 [/3V0_A] of U9 on F.Cu",
+                    "pos": {
+                        "x": 115.475,
+                        "y": 216.095
+                    },
+                    "uuid": "e7a5e858-b9ad-40a0-a511-8ed727fe8c80"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/3V0_A] of R41 on F.Cu",
+                    "pos": {
+                        "x": 129.5,
+                        "y": 207.9125
+                    },
+                    "uuid": "f5f8374e-cd0b-4cf1-a88a-4a79a9ed9b33"
+                },
+                {
+                    "description": "Track [/3V0_A] on B.Cu, length 5.4500 mm",
+                    "pos": {
+                        "x": 128.5,
+                        "y": 202.3
+                    },
+                    "uuid": "fb8921e6-2d72-538b-8459-f088b9af4476"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/3V0_A] of R10 on F.Cu",
+                    "pos": {
+                        "x": 130.4125,
+                        "y": 226.0
+                    },
+                    "uuid": "7417c265-fada-4de6-987b-9595e0bfaca2"
+                },
+                {
+                    "description": "Pad 1 [/3V0_A] of C9 on F.Cu",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 226.95
+                    },
+                    "uuid": "bddf3ba1-7edd-4d28-ae64-b17d4c9d73f5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [/3V0_A] of U11 on F.Cu",
+                    "pos": {
+                        "x": 134.1375,
+                        "y": 211.05
+                    },
+                    "uuid": "04995cb7-79b3-40aa-bc3d-79961ebd1974"
+                },
+                {
+                    "description": "Pad 1 [/3V0_A] of R41 on F.Cu",
+                    "pos": {
+                        "x": 129.5,
+                        "y": 207.9125
+                    },
+                    "uuid": "f5f8374e-cd0b-4cf1-a88a-4a79a9ed9b33"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/3V0_A] of C51 on F.Cu",
+                    "pos": {
+                        "x": 137.95,
+                        "y": 210.0
+                    },
+                    "uuid": "a9795a71-50db-4d97-b92d-194166c3d9ab"
+                },
+                {
+                    "description": "Pad 5 [/3V0_A] of U11 on F.Cu",
+                    "pos": {
+                        "x": 134.1375,
+                        "y": 211.05
+                    },
+                    "uuid": "04995cb7-79b3-40aa-bc3d-79961ebd1974"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/3V0_A] of C48 on F.Cu",
+                    "pos": {
+                        "x": 137.95,
+                        "y": 212.5
+                    },
+                    "uuid": "4ed874af-4329-48fa-9289-6aae2439519c"
+                },
+                {
+                    "description": "Pad 1 [/3V0_A] of C51 on F.Cu",
+                    "pos": {
+                        "x": 137.95,
+                        "y": 210.0
+                    },
+                    "uuid": "a9795a71-50db-4d97-b92d-194166c3d9ab"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad R [/BATT_PROT_N] of J7",
+                    "pos": {
+                        "x": 109.6,
+                        "y": 253.5
+                    },
+                    "uuid": "6f09bd47-9265-43c3-a335-4c68677cc3f2"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of R1 on F.Cu",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 255.0875
+                    },
+                    "uuid": "0dc626a2-67d0-43cb-90a3-c0052a0d4905"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/BATT_PROT_N] of U9 on F.Cu",
+                    "pos": {
+                        "x": 110.525,
+                        "y": 219.905
+                    },
+                    "uuid": "307f5dbc-8857-48a2-aeb8-ebf2bde26d2e"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C49 on F.Cu",
+                    "pos": {
+                        "x": 118.05,
+                        "y": 221.5
+                    },
+                    "uuid": "f0640157-e918-45ce-a612-bd921c61faf5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C49 on F.Cu",
+                    "pos": {
+                        "x": 118.05,
+                        "y": 221.5
+                    },
+                    "uuid": "f0640157-e918-45ce-a612-bd921c61faf5"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of RT1 on F.Cu",
+                    "pos": {
+                        "x": 120.9125,
+                        "y": 215.5
+                    },
+                    "uuid": "3ece51e2-8559-4b8d-95f8-66571ba315a0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [/BATT_PROT_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 119.525,
+                        "y": 208.704999
+                    },
+                    "uuid": "0268faed-97ef-551e-9a23-c991932f8cac"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of RT1 on F.Cu",
+                    "pos": {
+                        "x": 120.9125,
+                        "y": 215.5
+                    },
+                    "uuid": "3ece51e2-8559-4b8d-95f8-66571ba315a0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C50 on F.Cu",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 235.05
+                    },
+                    "uuid": "36d6083f-8df0-47f6-bdb5-aba288e46a61"
+                },
+                {
+                    "description": "Pad 4 [/BATT_PROT_N] of U10 on F.Cu",
+                    "pos": {
+                        "x": 113.525,
+                        "y": 237.905
+                    },
+                    "uuid": "1d67aa8a-4d93-42b1-925e-8f5dc42a34cb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C1 on F.Cu",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 250.05
+                    },
+                    "uuid": "88330c71-6f05-4e5f-a419-42a09602a37a"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of R1 on F.Cu",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 255.0875
+                    },
+                    "uuid": "0dc626a2-67d0-43cb-90a3-c0052a0d4905"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of R3 on F.Cu",
+                    "pos": {
+                        "x": 123.0875,
+                        "y": 250.0
+                    },
+                    "uuid": "763118d9-ea54-40ae-bc20-e2081055b4b7"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C1 on F.Cu",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 250.05
+                    },
+                    "uuid": "88330c71-6f05-4e5f-a419-42a09602a37a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of R3 on F.Cu",
+                    "pos": {
+                        "x": 123.0875,
+                        "y": 250.0
+                    },
+                    "uuid": "763118d9-ea54-40ae-bc20-e2081055b4b7"
+                },
+                {
+                    "description": "Pad 3 [/BATT_PROT_N] of U1 on F.Cu",
+                    "pos": {
+                        "x": 123.525,
+                        "y": 246.635
+                    },
+                    "uuid": "1899c1eb-095c-4edb-b42c-1d3d8f6ba47d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C5 on B.Cu",
+                    "pos": {
+                        "x": 125.05,
+                        "y": 223.0
+                    },
+                    "uuid": "db7b5b23-23c6-4e9f-b75c-c05931960af7"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C9 on F.Cu",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 225.05
+                    },
+                    "uuid": "c95398d3-0117-459a-8e3e-872f0f7dc44c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C6 on B.Cu",
+                    "pos": {
+                        "x": 125.05,
+                        "y": 227.0
+                    },
+                    "uuid": "4edc644b-771f-4c01-96de-8c4669df3513"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C9 on F.Cu",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 225.05
+                    },
+                    "uuid": "c95398d3-0117-459a-8e3e-872f0f7dc44c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/BATT_PROT_N] of U1 on F.Cu",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 246.0
+                    },
+                    "uuid": "ad441c9d-9189-42f5-9845-c440fe4f70e3"
+                },
+                {
+                    "description": "Pad 3 [/BATT_PROT_N] of U1 on F.Cu",
+                    "pos": {
+                        "x": 123.525,
+                        "y": 246.635
+                    },
+                    "uuid": "1899c1eb-095c-4edb-b42c-1d3d8f6ba47d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C10 on F.Cu",
+                    "pos": {
+                        "x": 126.05,
+                        "y": 239.0
+                    },
+                    "uuid": "98531a04-c464-4257-850e-e98ca5d655ae"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C50 on F.Cu",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 235.05
+                    },
+                    "uuid": "36d6083f-8df0-47f6-bdb5-aba288e46a61"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C10 on F.Cu",
+                    "pos": {
+                        "x": 126.05,
+                        "y": 239.0
+                    },
+                    "uuid": "98531a04-c464-4257-850e-e98ca5d655ae"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of R9 on F.Cu",
+                    "pos": {
+                        "x": 127.9125,
+                        "y": 232.0
+                    },
+                    "uuid": "de8a9e65-69d2-4492-b8a0-13f2a45322c7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of R9 on F.Cu",
+                    "pos": {
+                        "x": 127.9125,
+                        "y": 232.0
+                    },
+                    "uuid": "de8a9e65-69d2-4492-b8a0-13f2a45322c7"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C6 on B.Cu",
+                    "pos": {
+                        "x": 125.05,
+                        "y": 227.0
+                    },
+                    "uuid": "4edc644b-771f-4c01-96de-8c4669df3513"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of R5 on F.Cu",
+                    "pos": {
+                        "x": 127.9125,
+                        "y": 252.5
+                    },
+                    "uuid": "607eedb6-51ed-4d22-a443-a2795c79691b"
+                },
+                {
+                    "description": "Pad 1 [/BATT_PROT_N] of TP4 on F.Cu",
+                    "pos": {
+                        "x": 130.5,
+                        "y": 253.8
+                    },
+                    "uuid": "68f93abf-1f40-43e5-b02c-1a243c9d471e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C3 on F.Cu",
+                    "pos": {
+                        "x": 127.95,
+                        "y": 242.0
+                    },
+                    "uuid": "7ef6b01d-6c8d-4f4e-9736-23ead7b5ec46"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of R2 on F.Cu",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 240.0875
+                    },
+                    "uuid": "c1f5fc5f-8a2f-49de-9cfe-f2808116dd7e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C3 on F.Cu",
+                    "pos": {
+                        "x": 127.95,
+                        "y": 242.0
+                    },
+                    "uuid": "7ef6b01d-6c8d-4f4e-9736-23ead7b5ec46"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C10 on F.Cu",
+                    "pos": {
+                        "x": 126.05,
+                        "y": 239.0
+                    },
+                    "uuid": "98531a04-c464-4257-850e-e98ca5d655ae"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C3 on F.Cu",
+                    "pos": {
+                        "x": 127.95,
+                        "y": 242.0
+                    },
+                    "uuid": "7ef6b01d-6c8d-4f4e-9736-23ead7b5ec46"
+                },
+                {
+                    "description": "Pad 9 [/BATT_PROT_N] of U1 on F.Cu",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 246.0
+                    },
+                    "uuid": "ad441c9d-9189-42f5-9845-c440fe4f70e3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C2 on F.Cu",
+                    "pos": {
+                        "x": 128.55,
+                        "y": 250.0
+                    },
+                    "uuid": "985d74f2-da40-470a-8ec7-e564d939feba"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of R5 on F.Cu",
+                    "pos": {
+                        "x": 127.9125,
+                        "y": 252.5
+                    },
+                    "uuid": "607eedb6-51ed-4d22-a443-a2795c79691b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C2 on F.Cu",
+                    "pos": {
+                        "x": 128.55,
+                        "y": 250.0
+                    },
+                    "uuid": "985d74f2-da40-470a-8ec7-e564d939feba"
+                },
+                {
+                    "description": "Pad 9 [/BATT_PROT_N] of U1 on F.Cu",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 246.0
+                    },
+                    "uuid": "ad441c9d-9189-42f5-9845-c440fe4f70e3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C38 on F.Cu",
+                    "pos": {
+                        "x": 129.5,
+                        "y": 210.05
+                    },
+                    "uuid": "70782f71-02a6-40df-b85c-31a21d811138"
+                },
+                {
+                    "description": "Via [/BATT_PROT_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 127.8,
+                        "y": 205.05
+                    },
+                    "uuid": "4097e66d-1253-5eb4-abe1-e9f99e696800"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/BATT_PROT_N] of TP4 on F.Cu",
+                    "pos": {
+                        "x": 130.5,
+                        "y": 253.8
+                    },
+                    "uuid": "68f93abf-1f40-43e5-b02c-1a243c9d471e"
+                },
+                {
+                    "description": "PTH pad SH [/BATT_PROT_N] of J1",
+                    "pos": {
+                        "x": 133.095,
+                        "y": 250.82
+                    },
+                    "uuid": "80cf4419-2e86-4898-81f6-4dcfcd888470"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of U3 on B.Cu",
+                    "pos": {
+                        "x": 131.1375,
+                        "y": 225.0
+                    },
+                    "uuid": "bbc7ed75-e5d9-460d-a703-a3c39e54f71e"
+                },
+                {
+                    "description": "Zone 'M7A protected return, provisional lower boundary' [/BATT_PROT_N] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 100.3
+                    },
+                    "uuid": "63b0e6be-f5be-5555-9acc-cd9afe1dc057"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of U3 on B.Cu",
+                    "pos": {
+                        "x": 131.1375,
+                        "y": 225.0
+                    },
+                    "uuid": "bbc7ed75-e5d9-460d-a703-a3c39e54f71e"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C8 on B.Cu",
+                    "pos": {
+                        "x": 133.05,
+                        "y": 227.0
+                    },
+                    "uuid": "ced52bdc-d63a-4556-92d9-7d914feb3fb0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C39 on F.Cu",
+                    "pos": {
+                        "x": 131.55,
+                        "y": 209.0
+                    },
+                    "uuid": "c6fa8f68-b17d-40d9-964b-0f65c257a257"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C38 on F.Cu",
+                    "pos": {
+                        "x": 129.5,
+                        "y": 210.05
+                    },
+                    "uuid": "70782f71-02a6-40df-b85c-31a21d811138"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C39 on F.Cu",
+                    "pos": {
+                        "x": 131.55,
+                        "y": 209.0
+                    },
+                    "uuid": "c6fa8f68-b17d-40d9-964b-0f65c257a257"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of U11 on F.Cu",
+                    "pos": {
+                        "x": 131.8625,
+                        "y": 212.0
+                    },
+                    "uuid": "ef360381-114e-431b-b283-a8d88cee99f3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C39 on F.Cu",
+                    "pos": {
+                        "x": 131.55,
+                        "y": 209.0
+                    },
+                    "uuid": "c6fa8f68-b17d-40d9-964b-0f65c257a257"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of R42 on F.Cu",
+                    "pos": {
+                        "x": 133.9125,
+                        "y": 206.5
+                    },
+                    "uuid": "bd2fccb8-a227-41be-8b34-324357407d71"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A12 [/BATT_PROT_N] of J1 on F.Cu",
+                    "pos": {
+                        "x": 132.52,
+                        "y": 243.3
+                    },
+                    "uuid": "3731bc5c-7ef2-47e3-9183-0609b71d344d"
+                },
+                {
+                    "description": "PTH pad SH [/BATT_PROT_N] of J1",
+                    "pos": {
+                        "x": 133.095,
+                        "y": 242.18
+                    },
+                    "uuid": "5f6cf01a-0e47-479b-9419-7fc868ff9ba1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A1 [/BATT_PROT_N] of J1 on F.Cu",
+                    "pos": {
+                        "x": 132.52,
+                        "y": 249.7
+                    },
+                    "uuid": "3196b203-a9db-44e2-b2b5-f6d68d62a87c"
+                },
+                {
+                    "description": "PTH pad SH [/BATT_PROT_N] of J1",
+                    "pos": {
+                        "x": 133.095,
+                        "y": 250.82
+                    },
+                    "uuid": "80cf4419-2e86-4898-81f6-4dcfcd888470"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C8 on B.Cu",
+                    "pos": {
+                        "x": 133.05,
+                        "y": 227.0
+                    },
+                    "uuid": "ced52bdc-d63a-4556-92d9-7d914feb3fb0"
+                },
+                {
+                    "description": "Pad 3 [/BATT_PROT_N] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 134.8625,
+                        "y": 229.95
+                    },
+                    "uuid": "ee79b853-361f-48cf-b386-34fa773c7b9d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad SH [/BATT_PROT_N] of J1",
+                    "pos": {
+                        "x": 133.095,
+                        "y": 242.18
+                    },
+                    "uuid": "5f6cf01a-0e47-479b-9419-7fc868ff9ba1"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of R2 on F.Cu",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 240.0875
+                    },
+                    "uuid": "c1f5fc5f-8a2f-49de-9cfe-f2808116dd7e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad SH [/BATT_PROT_N] of J1",
+                    "pos": {
+                        "x": 133.095,
+                        "y": 242.18
+                    },
+                    "uuid": "5f6cf01a-0e47-479b-9419-7fc868ff9ba1"
+                },
+                {
+                    "description": "PTH pad SH [/BATT_PROT_N] of J1",
+                    "pos": {
+                        "x": 137.275,
+                        "y": 242.18
+                    },
+                    "uuid": "0eadcd17-d3b7-43fc-88fe-80b402207792"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C51 on F.Cu",
+                    "pos": {
+                        "x": 136.05,
+                        "y": 210.0
+                    },
+                    "uuid": "a97704f6-10ac-4175-b9f3-df0e65fcd0e2"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C48 on F.Cu",
+                    "pos": {
+                        "x": 136.05,
+                        "y": 212.5
+                    },
+                    "uuid": "ed429e27-1dff-4625-950b-d05a7cae13e3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of C51 on F.Cu",
+                    "pos": {
+                        "x": 136.05,
+                        "y": 210.0
+                    },
+                    "uuid": "a97704f6-10ac-4175-b9f3-df0e65fcd0e2"
+                },
+                {
+                    "description": "Pad 2 [/BATT_PROT_N] of R42 on F.Cu",
+                    "pos": {
+                        "x": 133.9125,
+                        "y": 206.5
+                    },
+                    "uuid": "bd2fccb8-a227-41be-8b34-324357407d71"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad SH [/BATT_PROT_N] of J1",
+                    "pos": {
+                        "x": 137.275,
+                        "y": 250.82
+                    },
+                    "uuid": "f33114e2-ec2d-4a0d-adb0-dab8d6b265db"
+                },
+                {
+                    "description": "PTH pad SH [/BATT_PROT_N] of J1",
+                    "pos": {
+                        "x": 133.095,
+                        "y": 250.82
+                    },
+                    "uuid": "80cf4419-2e86-4898-81f6-4dcfcd888470"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/SUM_FB] of R53 on F.Cu",
+                    "pos": {
+                        "x": 111.0,
+                        "y": 235.9125
+                    },
+                    "uuid": "74364398-9c60-431e-a713-97a3b40a33d2"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/SUM_FB] of U10 on F.Cu",
+                    "pos": {
+                        "x": 113.525,
+                        "y": 235.365
+                    },
+                    "uuid": "ccef4558-fc84-4a36-8e2d-f9e4c92c9716"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/SUM_FB] of R53 on F.Cu",
+                    "pos": {
+                        "x": 111.0,
+                        "y": 235.9125
+                    },
+                    "uuid": "74364398-9c60-431e-a713-97a3b40a33d2"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/SUM_FB] of C44 on F.Cu",
+                    "pos": {
+                        "x": 111.05,
+                        "y": 232.0
+                    },
+                    "uuid": "8f0d6ac2-eb82-4416-a15c-923800989fc9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/SUM_FB] of C44 on F.Cu",
+                    "pos": {
+                        "x": 111.05,
+                        "y": 232.0
+                    },
+                    "uuid": "8f0d6ac2-eb82-4416-a15c-923800989fc9"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/SUM_FB] of R52 on F.Cu",
+                    "pos": {
+                        "x": 112.9125,
+                        "y": 228.0
+                    },
+                    "uuid": "316ec0d9-2a13-47fd-a8e4-95e9835aee27"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/SUM_FB] of R52 on F.Cu",
+                    "pos": {
+                        "x": 112.9125,
+                        "y": 228.0
+                    },
+                    "uuid": "316ec0d9-2a13-47fd-a8e4-95e9835aee27"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/SUM_FB] of R51 on F.Cu",
+                    "pos": {
+                        "x": 108.9125,
+                        "y": 227.0
+                    },
+                    "uuid": "a5f3b5b7-0ce4-47e7-9a2c-432866948722"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/AUDIO_SUM] of R53 on F.Cu",
+                    "pos": {
+                        "x": 111.0,
+                        "y": 234.0875
+                    },
+                    "uuid": "10e161d4-230c-4e56-ad39-c3612555a624"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/AUDIO_SUM] of U10 on F.Cu",
+                    "pos": {
+                        "x": 113.525,
+                        "y": 234.095
+                    },
+                    "uuid": "b3b19440-bab3-467f-b3f5-3d76ba416675"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/AUDIO_SUM] of C44 on F.Cu",
+                    "pos": {
+                        "x": 112.95,
+                        "y": 232.0
+                    },
+                    "uuid": "cb9cad8e-bb95-49f1-87c5-08ff019900bd"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/AUDIO_SUM] of C45 on F.Cu",
+                    "pos": {
+                        "x": 123.05,
+                        "y": 229.0
+                    },
+                    "uuid": "6dccb562-b0e6-496d-9edc-1727ac8f78a2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/AUDIO_SUM] of C44 on F.Cu",
+                    "pos": {
+                        "x": 112.95,
+                        "y": 232.0
+                    },
+                    "uuid": "cb9cad8e-bb95-49f1-87c5-08ff019900bd"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/AUDIO_SUM] of TP16 on F.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 225.0
+                    },
+                    "uuid": "acc2fe31-1a86-446e-a0df-55b53fcc99fc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/AUDIO_SUM] of U10 on F.Cu",
+                    "pos": {
+                        "x": 113.525,
+                        "y": 234.095
+                    },
+                    "uuid": "b3b19440-bab3-467f-b3f5-3d76ba416675"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/AUDIO_SUM] of C44 on F.Cu",
+                    "pos": {
+                        "x": 112.95,
+                        "y": 232.0
+                    },
+                    "uuid": "cb9cad8e-bb95-49f1-87c5-08ff019900bd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/HP_GAIN_RETURN] of R55 on F.Cu",
+                    "pos": {
+                        "x": 116.5,
+                        "y": 240.0875
+                    },
+                    "uuid": "b1b28b6a-fcba-408e-907e-aabb3e349732"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/HP_GAIN_RETURN] of C46 on F.Cu",
+                    "pos": {
+                        "x": 121.05,
+                        "y": 241.0
+                    },
+                    "uuid": "f66bdd36-3b0a-42a8-9b7c-45d0e608d047"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of C41 on F.Cu",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 217.05
+                    },
+                    "uuid": "2320427e-21b0-401a-8f1e-fbab4427e187"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of R46 on F.Cu",
+                    "pos": {
+                        "x": 112.9125,
+                        "y": 223.0
+                    },
+                    "uuid": "6c5e1583-1257-49ee-a830-ed0d237aa340"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of U10 on F.Cu",
+                    "pos": {
+                        "x": 113.525,
+                        "y": 236.635
+                    },
+                    "uuid": "4d5d4271-108b-4644-87c4-db428ca61bb0"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of C46 on F.Cu",
+                    "pos": {
+                        "x": 122.95,
+                        "y": 241.0
+                    },
+                    "uuid": "81fcf06f-b12e-47d6-b6fd-8bf70f412d35"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of U10 on F.Cu",
+                    "pos": {
+                        "x": 113.525,
+                        "y": 236.635
+                    },
+                    "uuid": "4d5d4271-108b-4644-87c4-db428ca61bb0"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of R46 on F.Cu",
+                    "pos": {
+                        "x": 112.9125,
+                        "y": 223.0
+                    },
+                    "uuid": "6c5e1583-1257-49ee-a830-ed0d237aa340"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of R50 on F.Cu",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 222.0875
+                    },
+                    "uuid": "14ac9ee8-6af8-464b-a12f-b84edffd8868"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of TP15 on F.Cu",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 216.0
+                    },
+                    "uuid": "8a0bd9d1-cc54-4142-a209-5a34a98cc541"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of R50 on F.Cu",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 222.0875
+                    },
+                    "uuid": "14ac9ee8-6af8-464b-a12f-b84edffd8868"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of R46 on F.Cu",
+                    "pos": {
+                        "x": 112.9125,
+                        "y": 223.0
+                    },
+                    "uuid": "6c5e1583-1257-49ee-a830-ed0d237aa340"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of TP15 on F.Cu",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 216.0
+                    },
+                    "uuid": "8a0bd9d1-cc54-4142-a209-5a34a98cc541"
+                },
+                {
+                    "description": "Pad 4 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of U11 on F.Cu",
+                    "pos": {
+                        "x": 134.1375,
+                        "y": 212.95
+                    },
+                    "uuid": "aa5c2ffb-1820-4845-8f27-1693c768f8d2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of U11 on F.Cu",
+                    "pos": {
+                        "x": 131.8625,
+                        "y": 211.05
+                    },
+                    "uuid": "1fc020fb-fabc-461b-a713-eb469c996273"
+                },
+                {
+                    "description": "PTH pad 4 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of RV3",
+                    "pos": {
+                        "x": 131.2,
+                        "y": 159.0
+                    },
+                    "uuid": "5f2b2ab6-00b9-4cb8-9f3c-97260af7fed8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of U11 on F.Cu",
+                    "pos": {
+                        "x": 134.1375,
+                        "y": 212.95
+                    },
+                    "uuid": "aa5c2ffb-1820-4845-8f27-1693c768f8d2"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/VREF_AUDIO] of U11 on F.Cu",
+                    "pos": {
+                        "x": 131.8625,
+                        "y": 211.05
+                    },
+                    "uuid": "1fc020fb-fabc-461b-a713-eb469c996273"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/3V0_CLK] of R11 on F.Cu",
+                    "pos": {
+                        "x": 127.9125,
+                        "y": 223.0
+                    },
+                    "uuid": "402f8fc0-57b8-49ba-bc72-a35f31a7be88"
+                },
+                {
+                    "description": "Track [/3V0_CLK] on B.Cu, length 2.1213 mm",
+                    "pos": {
+                        "x": 129.0,
+                        "y": 194.0
+                    },
+                    "uuid": "0b0dd989-1fb7-5e59-8830-a6dea843650a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/3V0_CLK] of C10 on F.Cu",
+                    "pos": {
+                        "x": 127.95,
+                        "y": 239.0
+                    },
+                    "uuid": "e0479cd2-a425-494e-8655-5fb027d6986e"
+                },
+                {
+                    "description": "Pad 2 [/3V0_CLK] of R11 on F.Cu",
+                    "pos": {
+                        "x": 127.9125,
+                        "y": 223.0
+                    },
+                    "uuid": "402f8fc0-57b8-49ba-bc72-a35f31a7be88"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/USB_5V] of R6 on F.Cu",
+                    "pos": {
+                        "x": 118.9125,
+                        "y": 249.5
+                    },
+                    "uuid": "697d671e-5190-4428-9a5d-75be77e6407d"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/USB_5V] of R7 on F.Cu",
+                    "pos": {
+                        "x": 118.9125,
+                        "y": 252.0
+                    },
+                    "uuid": "bb001fb8-4b77-48cf-baa6-6de04bf768dd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/USB_5V] of TP1 on F.Cu",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 246.0
+                    },
+                    "uuid": "4ada9b84-4b3c-4d45-8009-f725f72598e4"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/USB_5V] of R6 on F.Cu",
+                    "pos": {
+                        "x": 118.9125,
+                        "y": 249.5
+                    },
+                    "uuid": "697d671e-5190-4428-9a5d-75be77e6407d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/USB_5V] of C1 on F.Cu",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 251.95
+                    },
+                    "uuid": "09cb7a78-13a9-46ed-aa99-71c746a5ad4a"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/USB_5V] of R7 on F.Cu",
+                    "pos": {
+                        "x": 118.9125,
+                        "y": 252.0
+                    },
+                    "uuid": "bb001fb8-4b77-48cf-baa6-6de04bf768dd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/USB_5V] of R4 on F.Cu",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 253.9125
+                    },
+                    "uuid": "4600ba08-2a09-42cc-9077-cc1826647263"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/USB_5V] of C1 on F.Cu",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 251.95
+                    },
+                    "uuid": "09cb7a78-13a9-46ed-aa99-71c746a5ad4a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/01 Power/USB_5V] of U1 on F.Cu",
+                    "pos": {
+                        "x": 123.525,
+                        "y": 247.905
+                    },
+                    "uuid": "5fd12165-8d85-4762-9350-f76c3a0bd5e1"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/USB_5V] of TP1 on F.Cu",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 246.0
+                    },
+                    "uuid": "4ada9b84-4b3c-4d45-8009-f725f72598e4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 8 [/01 Power/USB_5V] of U1 on F.Cu",
+                    "pos": {
+                        "x": 128.475,
+                        "y": 244.095
+                    },
+                    "uuid": "f63a8d24-ddf0-4384-804c-3ea15ade0db2"
+                },
+                {
+                    "description": "Pad 4 [/01 Power/USB_5V] of U1 on F.Cu",
+                    "pos": {
+                        "x": 123.525,
+                        "y": 247.905
+                    },
+                    "uuid": "5fd12165-8d85-4762-9350-f76c3a0bd5e1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/USB_5V] of C2 on F.Cu",
+                    "pos": {
+                        "x": 130.45,
+                        "y": 250.0
+                    },
+                    "uuid": "9ad66370-7f13-4fb2-9a7b-153a9c8a1088"
+                },
+                {
+                    "description": "Pad A4 [/01 Power/USB_5V] of J1 on F.Cu",
+                    "pos": {
+                        "x": 132.52,
+                        "y": 248.9
+                    },
+                    "uuid": "bfac308f-b9cc-485b-9b55-797259f55714"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A9 [/01 Power/USB_5V] of J1 on F.Cu",
+                    "pos": {
+                        "x": 132.52,
+                        "y": 244.1
+                    },
+                    "uuid": "26f178db-d446-4481-94dd-9ac235a88898"
+                },
+                {
+                    "description": "Pad 8 [/01 Power/USB_5V] of U1 on F.Cu",
+                    "pos": {
+                        "x": 128.475,
+                        "y": 244.095
+                    },
+                    "uuid": "f63a8d24-ddf0-4384-804c-3ea15ade0db2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A4 [/01 Power/USB_5V] of J1 on F.Cu",
+                    "pos": {
+                        "x": 132.52,
+                        "y": 248.9
+                    },
+                    "uuid": "bfac308f-b9cc-485b-9b55-797259f55714"
+                },
+                {
+                    "description": "Pad A9 [/01 Power/USB_5V] of J1 on F.Cu",
+                    "pos": {
+                        "x": 132.52,
+                        "y": 244.1
+                    },
+                    "uuid": "26f178db-d446-4481-94dd-9ac235a88898"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/I_LP_PLUS] of C41 on F.Cu",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 218.95
+                    },
+                    "uuid": "466d93a1-f515-423b-bdf8-45dd11db3de4"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/I_LP_PLUS] of R45 on F.Cu",
+                    "pos": {
+                        "x": 108.9125,
+                        "y": 223.0
+                    },
+                    "uuid": "b743cd17-2cec-41bd-bfc1-4b476fdcf0ff"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/I_LP_PLUS] of R45 on F.Cu",
+                    "pos": {
+                        "x": 108.9125,
+                        "y": 223.0
+                    },
+                    "uuid": "b743cd17-2cec-41bd-bfc1-4b476fdcf0ff"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/I_LP_PLUS] of R46 on F.Cu",
+                    "pos": {
+                        "x": 111.0875,
+                        "y": 223.0
+                    },
+                    "uuid": "05089e7f-fa18-4f0b-9d83-7e23eab1ad85"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [/05 Fixed phasing / audio / headphone/I_LP_PLUS] of U9 on F.Cu",
+                    "pos": {
+                        "x": 110.525,
+                        "y": 218.635
+                    },
+                    "uuid": "2de0c666-14dc-4d3d-8152-67949a6e8036"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/I_LP_PLUS] of C41 on F.Cu",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 218.95
+                    },
+                    "uuid": "466d93a1-f515-423b-bdf8-45dd11db3de4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/01 Power/PROG] of U1 on F.Cu",
+                    "pos": {
+                        "x": 123.525,
+                        "y": 245.365
+                    },
+                    "uuid": "c654cd19-a822-4cc5-b8b7-741b2e37aea0"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/PROG] of R3 on F.Cu",
+                    "pos": {
+                        "x": 124.9125,
+                        "y": 250.0
+                    },
+                    "uuid": "be976d11-2c54-4b4e-940a-88bb156fcf53"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/BATT_PROT_P] of C3 on F.Cu",
+                    "pos": {
+                        "x": 126.05,
+                        "y": 242.0
+                    },
+                    "uuid": "fa86cc7a-e797-4129-94da-765d43adff4c"
+                },
+                {
+                    "description": "Pad 5 [/01 Power/BATT_PROT_P] of U1 on F.Cu",
+                    "pos": {
+                        "x": 128.475,
+                        "y": 247.905
+                    },
+                    "uuid": "58367985-e346-4f23-b59d-5c7a8aedf479"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/BATT_PROT_P] of TP2 on F.Cu",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 229.0
+                    },
+                    "uuid": "213b811f-2fa6-4dfc-a948-8d4d128ed0e5"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/BATT_PROT_P] of R8 on F.Cu",
+                    "pos": {
+                        "x": 129.0,
+                        "y": 229.9125
+                    },
+                    "uuid": "93fab3c6-7c1d-4a33-a4ac-88fdc1d92fa3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [/01 Power/BATT_PROT_P] of J2",
+                    "pos": {
+                        "x": 135.0,
+                        "y": 236.0
+                    },
+                    "uuid": "87bd0633-2137-4c69-87ab-0a6a6704f2bb"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/BATT_PROT_P] of TP2 on F.Cu",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 229.0
+                    },
+                    "uuid": "213b811f-2fa6-4dfc-a948-8d4d128ed0e5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [/01 Power/BATT_PROT_P] of J2",
+                    "pos": {
+                        "x": 135.0,
+                        "y": 236.0
+                    },
+                    "uuid": "87bd0633-2137-4c69-87ab-0a6a6704f2bb"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/BATT_PROT_P] of C3 on F.Cu",
+                    "pos": {
+                        "x": 126.05,
+                        "y": 242.0
+                    },
+                    "uuid": "fa86cc7a-e797-4129-94da-765d43adff4c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/01 Power/BATT_PROT_P] of SW1 on F.Cu",
+                    "pos": {
+                        "x": 135.25,
+                        "y": 219.0
+                    },
+                    "uuid": "0264d7ab-1694-468d-a24e-7250e5a4d82c"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/BATT_PROT_P] of TP2 on F.Cu",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 229.0
+                    },
+                    "uuid": "213b811f-2fa6-4dfc-a948-8d4d128ed0e5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [/05 Fixed phasing / audio / headphone/AF_LEVEL] of U10 on F.Cu",
+                    "pos": {
+                        "x": 118.475,
+                        "y": 237.905
+                    },
+                    "uuid": "b999ea0b-df0e-4c32-8701-b72fa1b662f3"
+                },
+                {
+                    "description": "PTH pad 5 [/05 Fixed phasing / audio / headphone/AF_LEVEL] of RV3",
+                    "pos": {
+                        "x": 131.2,
+                        "y": 154.0
+                    },
+                    "uuid": "0fe0dd21-1ca5-4bf0-964f-7d50d2d0eb42"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/AF_HP] of C45 on F.Cu",
+                    "pos": {
+                        "x": 124.95,
+                        "y": 229.0
+                    },
+                    "uuid": "9e9ac4b3-c99d-42ef-8c83-f37adfd7f3f8"
+                },
+                {
+                    "description": "PTH pad 6 [/05 Fixed phasing / audio / headphone/AF_HP] of RV3",
+                    "pos": {
+                        "x": 131.2,
+                        "y": 149.0
+                    },
+                    "uuid": "0a0ffd88-a0bc-49e7-83a5-ec890d42725b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/TEMP_SENSE] of RT1 on F.Cu",
+                    "pos": {
+                        "x": 119.0875,
+                        "y": 215.5
+                    },
+                    "uuid": "9628cc77-7813-490e-9834-0b871491f947"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/TEMP_SENSE] of U1 on F.Cu",
+                    "pos": {
+                        "x": 123.525,
+                        "y": 244.095
+                    },
+                    "uuid": "6b8734cf-96ec-448a-b505-3af39351d085"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/01 Power/TEMP_SENSE] of R4 on F.Cu",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 252.0875
+                    },
+                    "uuid": "0ed2771f-ab65-4465-8865-00a0c25399e4"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/TEMP_SENSE] of R5 on F.Cu",
+                    "pos": {
+                        "x": 126.0875,
+                        "y": 252.5
+                    },
+                    "uuid": "ef4b3d8c-0fd1-463c-b2f0-d12971098173"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/TEMP_SENSE] of U1 on F.Cu",
+                    "pos": {
+                        "x": 123.525,
+                        "y": 244.095
+                    },
+                    "uuid": "6b8734cf-96ec-448a-b505-3af39351d085"
+                },
+                {
+                    "description": "Pad 2 [/01 Power/TEMP_SENSE] of R4 on F.Cu",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 252.0875
+                    },
+                    "uuid": "0ed2771f-ab65-4465-8865-00a0c25399e4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/Q_HP_AC_P] of R49 on F.Cu",
+                    "pos": {
+                        "x": 119.0875,
+                        "y": 224.0
+                    },
+                    "uuid": "1b617440-596b-47b9-b37b-2c1d2a17efa1"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/Q_HP_AC_P] of C43 on F.Cu",
+                    "pos": {
+                        "x": 124.95,
+                        "y": 219.0
+                    },
+                    "uuid": "f2810f24-c3fc-40ce-bcfb-bcdc73f8579b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [/05 Fixed phasing / audio / headphone/Q_HP_PLUS] of U9 on F.Cu",
+                    "pos": {
+                        "x": 115.475,
+                        "y": 219.905
+                    },
+                    "uuid": "2470ce8e-b5b0-401d-85dc-a3f6e918ef28"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/Q_HP_PLUS] of R49 on F.Cu",
+                    "pos": {
+                        "x": 120.9125,
+                        "y": 224.0
+                    },
+                    "uuid": "6f84dda8-f4fa-4488-920a-efb698b1f247"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/Q_HP_PLUS] of R49 on F.Cu",
+                    "pos": {
+                        "x": 120.9125,
+                        "y": 224.0
+                    },
+                    "uuid": "6f84dda8-f4fa-4488-920a-efb698b1f247"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/Q_HP_PLUS] of R50 on F.Cu",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 223.9125
+                    },
+                    "uuid": "17e8d428-3cc7-4f95-87d0-aa1d6960bf32"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/STDBY_N] of D2 on F.Cu",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 247.4375
+                    },
+                    "uuid": "ead5d1e6-bcab-48f9-93c4-838cd803f56e"
+                },
+                {
+                    "description": "Pad 6 [/01 Power/STDBY_N] of U1 on F.Cu",
+                    "pos": {
+                        "x": 128.475,
+                        "y": 246.635
+                    },
+                    "uuid": "cb5e67e9-d2b0-4407-8fa6-9ecd52d29b28"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/CHRG_N] of D1 on F.Cu",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 243.4375
+                    },
+                    "uuid": "2176a91c-564c-46bb-90ca-a1d5aa950006"
+                },
+                {
+                    "description": "Pad 7 [/01 Power/CHRG_N] of U1 on F.Cu",
+                    "pos": {
+                        "x": 128.475,
+                        "y": 245.365
+                    },
+                    "uuid": "923d793d-93a3-49a0-bf4b-08d67ac3d8ab"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/HP_AC] of C47 on F.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 230.3
+                    },
+                    "uuid": "28eacbff-48ee-47ef-89c1-0593f412ce57"
+                },
+                {
+                    "description": "PTH pad T [/05 Fixed phasing / audio / headphone/HP_AC] of J7",
+                    "pos": {
+                        "x": 104.1,
+                        "y": 253.5
+                    },
+                    "uuid": "62a01f7d-9f05-4b33-80a8-0cdeac57c6ec"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/HP_DRIVER] of R54 on F.Cu",
+                    "pos": {
+                        "x": 112.9125,
+                        "y": 241.0
+                    },
+                    "uuid": "b846c381-732c-4b04-a53d-1ae553258596"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/HP_DRIVER] of R56 on F.Cu",
+                    "pos": {
+                        "x": 110.0875,
+                        "y": 245.0
+                    },
+                    "uuid": "4346539d-4869-4ccf-8ea7-de1b8d5d52da"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/05 Fixed phasing / audio / headphone/HP_DRIVER] of U10 on F.Cu",
+                    "pos": {
+                        "x": 118.475,
+                        "y": 235.365
+                    },
+                    "uuid": "897cb159-427f-4913-acc5-33a2cc0012df"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/HP_DRIVER] of R54 on F.Cu",
+                    "pos": {
+                        "x": 112.9125,
+                        "y": 241.0
+                    },
+                    "uuid": "b846c381-732c-4b04-a53d-1ae553258596"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/HP_COUPLING_P] of C47 on F.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 235.7
+                    },
+                    "uuid": "06d69ddd-a4e5-414a-be11-b38d1bba57c1"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/HP_COUPLING_P] of R56 on F.Cu",
+                    "pos": {
+                        "x": 111.9125,
+                        "y": 245.0
+                    },
+                    "uuid": "e9e74fa1-dc3d-43af-8945-cfca16da36e9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(J1-CC1)] of R1 on F.Cu",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 256.9125
+                    },
+                    "uuid": "849f033b-f467-4246-9bd1-01c9b6077de1"
+                },
+                {
+                    "description": "Pad A5 [Net-(J1-CC1)] of J1 on F.Cu",
+                    "pos": {
+                        "x": 132.52,
+                        "y": 247.75
+                    },
+                    "uuid": "3de4e73d-2c17-40c6-b1a2-08a6f2112aba"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(J1-CC2)] of R2 on F.Cu",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 241.9125
+                    },
+                    "uuid": "1d422029-d76e-4b4f-a216-59c3c1ef195c"
+                },
+                {
+                    "description": "Pad B5 [Net-(J1-CC2)] of J1 on F.Cu",
+                    "pos": {
+                        "x": 132.52,
+                        "y": 244.75
+                    },
+                    "uuid": "a3aff949-5a5f-4cca-9be8-1d8b3db23657"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/I_LP_MINUS] of C40 on F.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 218.95
+                    },
+                    "uuid": "0dbc8615-9b09-4214-87ff-de69c659a197"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/I_LP_MINUS] of U9 on F.Cu",
+                    "pos": {
+                        "x": 110.525,
+                        "y": 217.365
+                    },
+                    "uuid": "0df20aa7-c1cd-4306-9aa1-4e871495b34f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/I_LP_MINUS] of U9 on F.Cu",
+                    "pos": {
+                        "x": 110.525,
+                        "y": 217.365
+                    },
+                    "uuid": "0df20aa7-c1cd-4306-9aa1-4e871495b34f"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/I_LP_MINUS] of R44 on F.Cu",
+                    "pos": {
+                        "x": 111.0875,
+                        "y": 213.0
+                    },
+                    "uuid": "d798f886-efea-4d77-b8e2-905e0773fda1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/I_LP_MINUS] of R44 on F.Cu",
+                    "pos": {
+                        "x": 111.0875,
+                        "y": 213.0
+                    },
+                    "uuid": "d798f886-efea-4d77-b8e2-905e0773fda1"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/I_LP_MINUS] of R43 on F.Cu",
+                    "pos": {
+                        "x": 108.9125,
+                        "y": 213.0
+                    },
+                    "uuid": "b977327c-1cf7-4eaf-bae0-ed7e0a262f54"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/I_LP] of C40 on F.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 217.05
+                    },
+                    "uuid": "fa2a53e7-0d84-4413-a6f3-c9535ee23a49"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/I_LP] of U9 on F.Cu",
+                    "pos": {
+                        "x": 110.525,
+                        "y": 216.095
+                    },
+                    "uuid": "3e60a38a-e11a-4e1a-aa8b-fd1437cb8582"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/I_LP] of C40 on F.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 217.05
+                    },
+                    "uuid": "fa2a53e7-0d84-4413-a6f3-c9535ee23a49"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/I_LP] of R51 on F.Cu",
+                    "pos": {
+                        "x": 107.0875,
+                        "y": 227.0
+                    },
+                    "uuid": "2f247549-5248-40e7-8e39-5c7457ed5a74"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/I_LP] of U9 on F.Cu",
+                    "pos": {
+                        "x": 110.525,
+                        "y": 216.095
+                    },
+                    "uuid": "3e60a38a-e11a-4e1a-aa8b-fd1437cb8582"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/I_LP] of R44 on F.Cu",
+                    "pos": {
+                        "x": 112.9125,
+                        "y": 213.0
+                    },
+                    "uuid": "32bf9d9d-8790-4896-b2c9-4675f00f0845"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/HP_FB] of R54 on F.Cu",
+                    "pos": {
+                        "x": 111.0875,
+                        "y": 241.0
+                    },
+                    "uuid": "8bf44f56-833f-4793-80a9-7c1856d1009d"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/HP_FB] of R55 on F.Cu",
+                    "pos": {
+                        "x": 116.5,
+                        "y": 241.9125
+                    },
+                    "uuid": "02dd2949-b5a8-4799-8660-29968f4ef3de"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/HP_FB] of R55 on F.Cu",
+                    "pos": {
+                        "x": 116.5,
+                        "y": 241.9125
+                    },
+                    "uuid": "02dd2949-b5a8-4799-8660-29968f4ef3de"
+                },
+                {
+                    "description": "Pad 6 [/05 Fixed phasing / audio / headphone/HP_FB] of U10 on F.Cu",
+                    "pos": {
+                        "x": 118.475,
+                        "y": 236.635
+                    },
+                    "uuid": "337aa31f-c32b-4a4a-ab6c-2ec13bda7e4f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D1-A)] of R6 on F.Cu",
+                    "pos": {
+                        "x": 117.0875,
+                        "y": 249.5
+                    },
+                    "uuid": "ca579f23-fc56-4bfa-bb39-c6ee92f5df57"
+                },
+                {
+                    "description": "Pad 2 [Net-(D1-A)] of D1 on F.Cu",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 241.5625
+                    },
+                    "uuid": "cab7200e-dce6-4a54-b2a1-1cdba9834099"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/VREF_DIV] of C38 on F.Cu",
+                    "pos": {
+                        "x": 129.5,
+                        "y": 211.95
+                    },
+                    "uuid": "a064fd5e-e03d-4326-8042-b4807b1b9a2b"
+                },
+                {
+                    "description": "Pad 3 [/05 Fixed phasing / audio / headphone/VREF_DIV] of U11 on F.Cu",
+                    "pos": {
+                        "x": 131.8625,
+                        "y": 212.95
+                    },
+                    "uuid": "1a2d55de-6d5d-4d20-810d-b732cfaca0d7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [/05 Fixed phasing / audio / headphone/VREF_DIV] of U11 on F.Cu",
+                    "pos": {
+                        "x": 131.8625,
+                        "y": 212.95
+                    },
+                    "uuid": "1a2d55de-6d5d-4d20-810d-b732cfaca0d7"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/VREF_DIV] of C39 on F.Cu",
+                    "pos": {
+                        "x": 133.45,
+                        "y": 209.0
+                    },
+                    "uuid": "2c3a8061-05d2-4b90-828e-d1dda35c04f6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/VREF_DIV] of R42 on F.Cu",
+                    "pos": {
+                        "x": 132.0875,
+                        "y": 206.5
+                    },
+                    "uuid": "baf32876-9905-4c64-bdc8-768d21689330"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/VREF_DIV] of R41 on F.Cu",
+                    "pos": {
+                        "x": 129.5,
+                        "y": 206.0875
+                    },
+                    "uuid": "1bb29bb4-986d-4dfd-97d4-b3139cf7d697"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/VREF_DIV] of C39 on F.Cu",
+                    "pos": {
+                        "x": 133.45,
+                        "y": 209.0
+                    },
+                    "uuid": "2c3a8061-05d2-4b90-828e-d1dda35c04f6"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/VREF_DIV] of R42 on F.Cu",
+                    "pos": {
+                        "x": 132.0875,
+                        "y": 206.5
+                    },
+                    "uuid": "baf32876-9905-4c64-bdc8-768d21689330"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [/01 Power/PROT_VCC] of U2 on F.Cu",
+                    "pos": {
+                        "x": 130.1375,
+                        "y": 236.0
+                    },
+                    "uuid": "a2216f03-37df-4f76-a0a6-3686b02f13b4"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/PROT_VCC] of C4 on F.Cu",
+                    "pos": {
+                        "x": 134.95,
+                        "y": 232.5
+                    },
+                    "uuid": "b3d6e3a3-d5fd-435c-a826-b00f36277711"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/PROT_VCC] of C4 on F.Cu",
+                    "pos": {
+                        "x": 134.95,
+                        "y": 232.5
+                    },
+                    "uuid": "b3d6e3a3-d5fd-435c-a826-b00f36277711"
+                },
+                {
+                    "description": "Pad 2 [/01 Power/PROT_VCC] of R8 on F.Cu",
+                    "pos": {
+                        "x": 129.0,
+                        "y": 228.0875
+                    },
+                    "uuid": "1c588fed-eecc-44a6-882b-99556f2cff86"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/PROT_OD] of U2 on F.Cu",
+                    "pos": {
+                        "x": 127.8625,
+                        "y": 235.05
+                    },
+                    "uuid": "88d43247-b0dc-4f63-9883-5c0daa594b7a"
+                },
+                {
+                    "description": "Pad 6 [/01 Power/PROT_OD] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 137.1375,
+                        "y": 228.05
+                    },
+                    "uuid": "0ffea3ef-095b-4c33-9415-ecd3fa95359f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/PROT_VM] of R9 on F.Cu",
+                    "pos": {
+                        "x": 126.0875,
+                        "y": 232.0
+                    },
+                    "uuid": "830b9ce3-2028-41be-9f34-fcd256d0a8ed"
+                },
+                {
+                    "description": "Pad 2 [/01 Power/PROT_VM] of U2 on F.Cu",
+                    "pos": {
+                        "x": 127.8625,
+                        "y": 236.0
+                    },
+                    "uuid": "b993c5a8-a11f-45b9-8769-1474f4631ff8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [/01 Power/PROT_OC] of U2 on F.Cu",
+                    "pos": {
+                        "x": 127.8625,
+                        "y": 236.95
+                    },
+                    "uuid": "78b17dce-b52c-4f22-8492-f0e3948999e9"
+                },
+                {
+                    "description": "Pad 4 [/01 Power/PROT_OC] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 137.1375,
+                        "y": 229.95
+                    },
+                    "uuid": "06a092f8-bbf3-40c6-8b3a-dbeb1d102afc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/01 Power/BATT_RAW_N] of C4 on F.Cu",
+                    "pos": {
+                        "x": 133.05,
+                        "y": 232.5
+                    },
+                    "uuid": "70ef37b9-e785-42e6-b383-95be8e77bb6e"
+                },
+                {
+                    "description": "Pad 6 [/01 Power/BATT_RAW_N] of U2 on F.Cu",
+                    "pos": {
+                        "x": 130.1375,
+                        "y": 235.05
+                    },
+                    "uuid": "a587afd2-488f-43fe-b42d-06611155f776"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/01 Power/BATT_RAW_N] of C4 on F.Cu",
+                    "pos": {
+                        "x": 133.05,
+                        "y": 232.5
+                    },
+                    "uuid": "70ef37b9-e785-42e6-b383-95be8e77bb6e"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/BATT_RAW_N] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 134.8625,
+                        "y": 228.05
+                    },
+                    "uuid": "54fafd05-ac89-4478-8bae-6a6ae7b8e63b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 2 [/01 Power/BATT_RAW_N] of J2",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 236.0
+                    },
+                    "uuid": "bfac30bb-8c5e-450a-98cd-e32bbfd02744"
+                },
+                {
+                    "description": "Pad 2 [/01 Power/BATT_RAW_N] of C4 on F.Cu",
+                    "pos": {
+                        "x": 133.05,
+                        "y": 232.5
+                    },
+                    "uuid": "70ef37b9-e785-42e6-b383-95be8e77bb6e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/05 Fixed phasing / audio / headphone/Q_HP] of U9 on F.Cu",
+                    "pos": {
+                        "x": 115.475,
+                        "y": 217.365
+                    },
+                    "uuid": "6ada859d-b3b8-48cf-a4c2-158e3e26cac2"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/Q_HP] of R52 on F.Cu",
+                    "pos": {
+                        "x": 111.0875,
+                        "y": 228.0
+                    },
+                    "uuid": "955775e9-40d8-48af-9cfa-103e8ab05a29"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/Q_HP] of R48 on F.Cu",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 214.0875
+                    },
+                    "uuid": "9865221d-9ce8-4c38-9d2d-07823dd0bedd"
+                },
+                {
+                    "description": "Pad 7 [/05 Fixed phasing / audio / headphone/Q_HP] of U9 on F.Cu",
+                    "pos": {
+                        "x": 115.475,
+                        "y": 217.365
+                    },
+                    "uuid": "6ada859d-b3b8-48cf-a4c2-158e3e26cac2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/01 Power/PROT_D_COMMON] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 134.8625,
+                        "y": 229.0
+                    },
+                    "uuid": "440ecc26-e58e-4746-980f-099afa16607d"
+                },
+                {
+                    "description": "Pad 5 [/01 Power/PROT_D_COMMON] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 137.1375,
+                        "y": 229.0
+                    },
+                    "uuid": "e393f6a3-e389-46fe-b279-438cb18418ab"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/Q_HP_AC_N] of C42 on F.Cu",
+                    "pos": {
+                        "x": 120.95,
+                        "y": 219.0
+                    },
+                    "uuid": "e5c5d3ac-62f1-46c8-b488-9472aaa1ea6c"
+                },
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/Q_HP_AC_N] of R47 on F.Cu",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 215.9125
+                    },
+                    "uuid": "be16ccc0-cad3-40b9-896c-c8583a39294a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D2-A)] of D2 on F.Cu",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 245.5625
+                    },
+                    "uuid": "18d14420-f141-43a9-9d98-9ecc5ca5bdcc"
+                },
+                {
+                    "description": "Pad 2 [Net-(D2-A)] of R7 on F.Cu",
+                    "pos": {
+                        "x": 117.0875,
+                        "y": 252.0
+                    },
+                    "uuid": "ff430b53-5ae7-48c9-a817-7f15169223f1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/3V0_RX] of R11 on F.Cu",
+                    "pos": {
+                        "x": 126.0875,
+                        "y": 223.0
+                    },
+                    "uuid": "0e31a3ad-1a18-48da-97ad-4134587b95c2"
+                },
+                {
+                    "description": "Pad 5 [/01 Power/3V0_RX] of U3 on B.Cu",
+                    "pos": {
+                        "x": 128.8625,
+                        "y": 224.05
+                    },
+                    "uuid": "1a4c8de8-be4c-43cb-93aa-45ac2680b685"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/3V0_RX] of R10 on F.Cu",
+                    "pos": {
+                        "x": 128.5875,
+                        "y": 226.0
+                    },
+                    "uuid": "b4551147-9452-4b10-a4e0-9e17b4f9868a"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/3V0_RX] of TP3 on F.Cu",
+                    "pos": {
+                        "x": 130.5,
+                        "y": 232.5
+                    },
+                    "uuid": "e19aba23-340f-4053-bace-567e537ebf2f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [/01 Power/3V0_RX] of U3 on B.Cu",
+                    "pos": {
+                        "x": 128.8625,
+                        "y": 224.05
+                    },
+                    "uuid": "1a4c8de8-be4c-43cb-93aa-45ac2680b685"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/3V0_RX] of R10 on F.Cu",
+                    "pos": {
+                        "x": 128.5875,
+                        "y": 226.0
+                    },
+                    "uuid": "b4551147-9452-4b10-a4e0-9e17b4f9868a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/3V0_RX] of C7 on B.Cu",
+                    "pos": {
+                        "x": 134.95,
+                        "y": 223.0
+                    },
+                    "uuid": "ece017f1-0f57-4eb3-8780-d88a1221dc6e"
+                },
+                {
+                    "description": "Pad 5 [/01 Power/3V0_RX] of U3 on B.Cu",
+                    "pos": {
+                        "x": 128.8625,
+                        "y": 224.05
+                    },
+                    "uuid": "1a4c8de8-be4c-43cb-93aa-45ac2680b685"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/3V0_RX] of C8 on B.Cu",
+                    "pos": {
+                        "x": 134.95,
+                        "y": 227.0
+                    },
+                    "uuid": "7b1fc473-dc20-455b-b4c0-a3317c722bd4"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/3V0_RX] of C7 on B.Cu",
+                    "pos": {
+                        "x": 134.95,
+                        "y": 223.0
+                    },
+                    "uuid": "ece017f1-0f57-4eb3-8780-d88a1221dc6e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/BATT_SW] of C5 on B.Cu",
+                    "pos": {
+                        "x": 126.95,
+                        "y": 223.0
+                    },
+                    "uuid": "e4fa840c-88d6-4440-9b1d-ee73128355e2"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/BATT_SW] of C6 on B.Cu",
+                    "pos": {
+                        "x": 126.95,
+                        "y": 227.0
+                    },
+                    "uuid": "a354709c-cebd-4c43-8010-db9b77cbd27f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/BATT_SW] of C5 on B.Cu",
+                    "pos": {
+                        "x": 126.95,
+                        "y": 223.0
+                    },
+                    "uuid": "e4fa840c-88d6-4440-9b1d-ee73128355e2"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/BATT_SW] of U3 on B.Cu",
+                    "pos": {
+                        "x": 131.1375,
+                        "y": 224.05
+                    },
+                    "uuid": "b99daa86-d417-49da-90b8-c2bb5fd89a85"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/BATT_SW] of C5 on B.Cu",
+                    "pos": {
+                        "x": 126.95,
+                        "y": 223.0
+                    },
+                    "uuid": "e4fa840c-88d6-4440-9b1d-ee73128355e2"
+                },
+                {
+                    "description": "PTH pad 1 [/01 Power/BATT_SW] of J3",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 189.0
+                    },
+                    "uuid": "304ddd88-cebb-41be-a092-7df5be520e48"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [/01 Power/BATT_SW] of U3 on B.Cu",
+                    "pos": {
+                        "x": 131.1375,
+                        "y": 225.95
+                    },
+                    "uuid": "b202f356-2160-4e07-bcdd-4d0524fb6842"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/BATT_SW] of U3 on B.Cu",
+                    "pos": {
+                        "x": 131.1375,
+                        "y": 224.05
+                    },
+                    "uuid": "b99daa86-d417-49da-90b8-c2bb5fd89a85"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/01 Power/BATT_SW] of SW1 on F.Cu",
+                    "pos": {
+                        "x": 135.25,
+                        "y": 221.5
+                    },
+                    "uuid": "f9772a43-fabe-49bf-ae6d-884faeae2df1"
+                },
+                {
+                    "description": "Pad 1 [/01 Power/BATT_SW] of U3 on B.Cu",
+                    "pos": {
+                        "x": 131.1375,
+                        "y": 224.05
+                    },
+                    "uuid": "b99daa86-d417-49da-90b8-c2bb5fd89a85"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/Q_HP_MINUS] of R47 on F.Cu",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 214.0875
+                    },
+                    "uuid": "85e05f49-133f-44d3-b12c-9579c96b33e5"
+                },
+                {
+                    "description": "Pad 6 [/05 Fixed phasing / audio / headphone/Q_HP_MINUS] of U9 on F.Cu",
+                    "pos": {
+                        "x": 115.475,
+                        "y": 218.635
+                    },
+                    "uuid": "4a896192-0d9b-46ac-aa82-c1b41fe83c06"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/05 Fixed phasing / audio / headphone/Q_HP_MINUS] of R48 on F.Cu",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 215.9125
+                    },
+                    "uuid": "7a3d2dd8-e184-4326-8793-541ea14050d3"
+                },
+                {
+                    "description": "Pad 2 [/05 Fixed phasing / audio / headphone/Q_HP_MINUS] of R47 on F.Cu",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 214.0875
+                    },
+                    "uuid": "85e05f49-133f-44d3-b12c-9579c96b33e5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": []
+}

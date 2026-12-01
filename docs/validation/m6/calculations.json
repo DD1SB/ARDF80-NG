@@ -1,0 +1,79 @@
+{
+  "classification": "CONFIRMED conditional geometry arithmetic; dimensions are DESIGN ASSUMPTIONS until physical fit",
+  "board_mm": [
+    90,
+    100,
+    1.6
+  ],
+  "case_mm": [
+    98,
+    108,
+    56
+  ],
+  "board_to_case_internal_side_clearance_mm": [
+    1.5,
+    1.5
+  ],
+  "case_corner_to_loop_inner_clearance_mm": 31.08223810346344,
+  "knob_to_loop_radial_clearance_lower_bound_mm": 16.074402124532497,
+  "knob_edge_to_edge_clearance_mm": 28,
+  "cell_envelope_mm": [
+    18.8,
+    65.5
+  ],
+  "cell_to_rear_wall_clearance_mm": 4.100000000000001,
+  "cell_to_trimmed_tail_min_clearance_mm": 1.1999999999999993,
+  "ntc_thermal_pad_compressed_mm": 1.0999999999999996,
+  "ntc_pad_nominal_compression_percent": 26.666666666666693,
+  "attenuation_pot_to_internal_roof_mm": 3.5,
+  "attenuation_pot_exposed_thread_mm": 3.5,
+  "loop_lead_geometric_path_mm": 63.293791288154594,
+  "loop_lead_with_bend_slack_design_limit_mm": 80,
+  "shield_gap_degrees": 3.0914988945907727,
+  "groove_stack_width_mm": 11.6,
+  "groove_wire_clearance_mm": 0.20000000000000007,
+  "mean_w1_diameter_mm": 219.6,
+  "mass_model_assumptions_g": {
+    "cell": 47,
+    "pcb": 27,
+    "components_controls": 35,
+    "frame_case_foil_wires": 170
+  },
+  "rough_mass_g": 279,
+  "rough_centre_of_mass_z_mm": -2.249462365591398,
+  "battery_comparison": {
+    "18650": {
+      "envelope_mm": [
+        18.8,
+        65.5
+      ],
+      "cell_mass_g": 47,
+      "selected": true
+    },
+    "21700": {
+      "envelope_mm": [
+        21.7,
+        70.5
+      ],
+      "cell_mass_g_assumption": [
+        70,
+        75
+      ],
+      "selected": false,
+      "extra_depth_mm": 2.9,
+      "extra_length_mm": 5,
+      "note": "planning envelope only; not an alternative pack validated in this enclosure"
+    }
+  },
+  "unchanged_m5_current_ma_estimates": {
+    "normal": 17.225,
+    "sense_pressed": 18.964,
+    "upper": 36.405
+  },
+  "runtime_18650_hours_75_percent_capacity": {
+    "normal": 130.6240928882438,
+    "sense_pressed": 118.64585530478803,
+    "upper": 61.80469715698393
+  },
+  "layer_decision": "two layers, substantially continuous B.Cu protected-ground plane planned; no copper implemented"
+}

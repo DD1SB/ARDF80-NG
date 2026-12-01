@@ -1,0 +1,166 @@
+{
+  "classification": "CONFIRMED arithmetic; DESIGN ASSUMPTION: typical C/V shape, curve scaling, effective parasitics and current. No measured performance.",
+  "l_uh": 1.8,
+  "feedback_upper_pf": 27.0,
+  "feedback_lower_pf": 220.0,
+  "feedback_series_pf": 24.048582995951417,
+  "dc_block_pf": 100.0,
+  "effective_parasitic_pf_assumed": 18.0,
+  "required_total_pf": {
+    "14.0": 71.79789090301713,
+    "14.24": 69.39813183010034,
+    "14.48": 67.11670611107414
+  },
+  "required_capacitance_swing_pf": 4.6811847919429965,
+  "nominal_alignment": {
+    "trim_pf": 12.538131835882586,
+    "span_r_ohm": 5913.788202204791,
+    "bias_low_v": 1.5395145430473578,
+    "bias_high_v": 2.99,
+    "junction_low_pf": 41.578501189922854,
+    "junction_high_pf": 28.6498,
+    "effective_tuning_low_pf": 17.21117607118313,
+    "effective_tuning_high_pf": 12.52999127924013
+  },
+  "tuning_law": [
+    {
+      "rotation_fraction_cw": 0.0,
+      "tuning_v": 1.5395145430473578,
+      "master_mhz": 14.0,
+      "receive_mhz": 3.5
+    },
+    {
+      "rotation_fraction_cw": 0.125,
+      "tuning_v": 1.720825225166438,
+      "master_mhz": 14.067179549896256,
+      "receive_mhz": 3.516794887474064
+    },
+    {
+      "rotation_fraction_cw": 0.25,
+      "tuning_v": 1.9021359072855184,
+      "master_mhz": 14.136479766828403,
+      "receive_mhz": 3.5341199417071008
+    },
+    {
+      "rotation_fraction_cw": 0.375,
+      "tuning_v": 2.083446589404599,
+      "master_mhz": 14.199017996558702,
+      "receive_mhz": 3.5497544991396754
+    },
+    {
+      "rotation_fraction_cw": 0.5,
+      "tuning_v": 2.264757271523679,
+      "master_mhz": 14.252543223324965,
+      "receive_mhz": 3.5631358058312412
+    },
+    {
+      "rotation_fraction_cw": 0.625,
+      "tuning_v": 2.446067953642759,
+      "master_mhz": 14.30735459961019,
+      "receive_mhz": 3.5768386499025473
+    },
+    {
+      "rotation_fraction_cw": 0.75,
+      "tuning_v": 2.62737863576184,
+      "master_mhz": 14.3635003023056,
+      "receive_mhz": 3.5908750755764
+    },
+    {
+      "rotation_fraction_cw": 0.875,
+      "tuning_v": 2.80868931788092,
+      "master_mhz": 14.421030996320997,
+      "receive_mhz": 3.6052577490802493
+    },
+    {
+      "rotation_fraction_cw": 1.0,
+      "tuning_v": 2.99,
+      "master_mhz": 14.480000000000002,
+      "receive_mhz": 3.6200000000000006
+    }
+  ],
+  "conditional_corners": {
+    "count": 2048,
+    "all_alignable": true,
+    "trim_pf": [
+      7.15110021725021,
+      21.6496719289863
+    ],
+    "span_ohm": [
+      490.60389434762374,
+      10273.408204349551
+    ],
+    "low_bias_v": [
+      1.2742906936945577,
+      1.6851962057788603
+    ],
+    "warning": "Not a guaranteed production envelope: +/-10% below 3V C/V scaling and 12..20pF parasitic range need hardware qualification."
+  },
+  "receive_hz_per_tuning_volt": [
+    91214.19527691188,
+    82326.40965610827
+  ],
+  "johnson_startup_cycles": [
+    {
+      "initial": "00",
+      "cycle": [
+        "00",
+        "01",
+        "11",
+        "10"
+      ]
+    },
+    {
+      "initial": "01",
+      "cycle": [
+        "01",
+        "11",
+        "10",
+        "00"
+      ]
+    },
+    {
+      "initial": "10",
+      "cycle": [
+        "10",
+        "00",
+        "01",
+        "11"
+      ]
+    },
+    {
+      "initial": "11",
+      "cycle": [
+        "11",
+        "10",
+        "00",
+        "01"
+      ]
+    }
+  ],
+  "select_mhz": [
+    3.5,
+    3.62
+  ],
+  "decoded_state_ns": [
+    69.06077348066299,
+    71.42857142857143
+  ],
+  "feedback_rc_earliest_threshold_delay_ns": 1.2832239302905595,
+  "feedback_setup_margin_ns_conservative": 36.75623748066299,
+  "dynamic_current_ma_typical_estimate": {
+    "buffer_internal": 0.6689759999999999,
+    "buffer_load_12pf": 0.5212800000000001,
+    "divider_internal_two_clock_inputs": 1.659408,
+    "divider_outputs_assumed_40pf_total": 0.4344
+  },
+  "m3_total_current_ma_design_allowance": [
+    5,
+    10
+  ],
+  "tuning_filter_hz_unloaded": 15.915494309189533,
+  "sources": {
+    "varactor": "https://cdn.macom.com/datasheets/MAVR-000400%20Series.pdf",
+    "divider": "https://assets.nexperia.com/documents/data-sheet/74LVC74A.pdf",
+    "buffer": "https://assets.nexperia.com/documents/data-sheet/74LVC1G14.pdf"
+  }
+}

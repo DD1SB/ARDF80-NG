@@ -1,0 +1,42 @@
+{
+  "validation": "PASS",
+  "scope": "Controlled J7 substitution; all unrelated purchasing lines unchanged",
+  "baseline": "2122d7bda4f28ca187db1694b3999d369bd96f54",
+  "counts": {
+    "total_CSV_lines": 78,
+    "fitted_purchasing_lines": 73,
+    "generic_fitted_lines": 29,
+    "exact_fitted_lines": 44,
+    "fitted_purchased_references": 156,
+    "DNP_lines": 4,
+    "DNP_references": 4,
+    "offboard_fitted_lines": 1,
+    "PCB_feature_lines": 1,
+    "PCB_feature_references": 18,
+    "total_source_references": 178,
+    "source_purchase_quantity": 156
+  },
+  "every_source_reference_once": true,
+  "fitted_and_DNP_decisions_preserved": true,
+  "critical_and_mechanical_identity_preserved": true,
+  "reference_unchanged": true,
+  "pricing_verified": false,
+  "no_full_reel_orders": true,
+  "reel_packaging_never_used_as_quantity": true,
+  "unresolved_small_quantity_sources": [
+    {
+      "references": [
+        "R37",
+        "R40"
+      ],
+      "source_mpn": "RT0805BRD07442RL",
+      "issue": "SMALL_QUANTITY_SOURCE_UNRESOLVED"
+    }
+  ],
+  "source_BOM_sha256": "a2fbccf7670b349fc29bb5cefb95c93be22885a902faa9bd6df134a2e03fab7b",
+  "procurement_BOM_sha256": "8427486f34d1e1f2637e421184c3d2b2911cf4fb7bf26784fa0f0ea4cd53edd5",
+  "authorized_reference": "J7",
+  "unrelated_BOM_rows_unchanged": true,
+  "quantities_unchanged": true,
+  "supplier_order_placed": false
+}

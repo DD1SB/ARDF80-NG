@@ -1,0 +1,118 @@
+{
+  "classification": "deterministic calculations conditional on explicit antenna/model assumptions",
+  "loop_assumptions": {
+    "nominal_l_uh": 22.5,
+    "unloaded_q": 150.0,
+    "main_turns": 6,
+    "rx_turns": 1,
+    "ideal_coupling_k": 1,
+    "damping_ohm": 18000.0
+  },
+  "resonance": [
+    {
+      "l_uh": 18,
+      "capacitance_pf": {
+        "3.5": 114.87662544482743,
+        "3.56": 111.03701092816054,
+        "3.62": 107.38672977771863
+      }
+    },
+    {
+      "l_uh": 20,
+      "capacitance_pf": {
+        "3.5": 103.38896290034468,
+        "3.56": 99.93330983534449,
+        "3.62": 96.64805679994677
+      }
+    },
+    {
+      "l_uh": 22.5,
+      "capacitance_pf": {
+        "3.5": 91.90130035586195,
+        "3.56": 88.82960874252844,
+        "3.62": 85.9093838221749
+      }
+    },
+    {
+      "l_uh": 25,
+      "capacitance_pf": {
+        "3.5": 82.71117032027576,
+        "3.56": 79.94664786827559,
+        "3.62": 77.31844543995742
+      }
+    },
+    {
+      "l_uh": 27,
+      "capacitance_pf": {
+        "3.5": 76.58441696321827,
+        "3.56": 74.02467395210702,
+        "3.62": 71.59115318514577
+      }
+    }
+  ],
+  "tuning": {
+    "fixed_pf": 56,
+    "fixed_tolerance_percent": 2,
+    "trimmer_pf": [
+      5.5,
+      65
+    ],
+    "assumed_stray_pf": [
+      2,
+      8
+    ],
+    "nominal_total_with_5pf_stray": [
+      66.5,
+      126
+    ],
+    "conditional_worst_case_adjustable_interval_pf": [
+      70.62,
+      121.88
+    ],
+    "nominal_22_5uh_frequency_range_mhz": [
+      2.9891217181153396,
+      4.11450931553919
+    ]
+  },
+  "coupling": {
+    "main_reactance_ohm": 503.2831431050849,
+    "unloaded_parallel_r_ohm": 75492.47146576273,
+    "damped_primary_r_ohm": 14534.480317822701,
+    "q_before_qsd": 28.879330684810796,
+    "bandwidth_before_qsd_hz": 123271.55496967236,
+    "rx_source_differential_r_ohm": 402.9221942863988,
+    "conditional_qsd_loading": {
+      "rf_input_real_ohm": 1776.9005297476028,
+      "rf_input_imag_ohm": -0.14287775632508906,
+      "model": "ideal two-bank commutator; broadband resistive source; high-Z outputs",
+      "large_c_limit_real_ohm": 1776.885846207047
+    },
+    "conditional_loaded_q": 23.53244456087611,
+    "conditional_loaded_bandwidth_hz": 151280.50087574334
+  },
+  "baseband": {
+    "duty_per_capacitor": 0.5,
+    "assumed_switch_r_ohm_each": 5.0,
+    "effective_source_r_ohm_per_output_differential_mode": 412.9221942863988,
+    "differential_source_r_ohm_per_pair": 825.8443885727976,
+    "nominal_pole_hz": 1427.5395228171226,
+    "alternative_capacitors_pole_hz": {
+      "220": 1751.9803234573778,
+      "270": 1427.5395228171226,
+      "330": 1167.9868823049185,
+      "470": 820.0758960864321
+    },
+    "coupling_assumption_sweep_pole_hz": {
+      "0.6": 3797.124346923945,
+      "0.8": 2199.017201264859,
+      "1": 1427.5395228171226
+    },
+    "switch_resistance_assumption_sweep_pole_hz": {
+      "5": 1427.5395228171226,
+      "10": 1393.7853348813055,
+      "15": 1361.590512040709
+    },
+    "common_mode_v": 1.5
+  },
+  "limits": "No prediction of sensitivity, noise figure, image rejection or field strength."
+}

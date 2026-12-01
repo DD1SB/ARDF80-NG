@@ -1,0 +1,155 @@
+{
+  "classification": "CONFIRMED BY CAD: nominal geometry arithmetic; DESIGN ASSUMPTION: bodies/materials/mass; TO BE VERIFIED ON PHYSICAL PROTOTYPE: grip/thermal/RF",
+  "rejected_board_mm": [
+    90,
+    100
+  ],
+  "board_mm": [
+    40,
+    160,
+    1.6
+  ],
+  "case_mm": [
+    47,
+    168,
+    33
+  ],
+  "alternative_envelope_comparison": [
+    {
+      "pcb_mm": [
+        35,
+        170
+      ],
+      "area_mm2": 5950,
+      "case_xy_mm": [
+        42,
+        178
+      ],
+      "loop_corner_clearance_mm": 12.556028082765351,
+      "assessment": "Envelope comparison only;40x160 is the populated/DRC-verified selection."
+    },
+    {
+      "pcb_mm": [
+        38,
+        164
+      ],
+      "area_mm2": 6232,
+      "case_xy_mm": [
+        45,
+        172
+      ],
+      "loop_corner_clearance_mm": 15.105399489057831,
+      "assessment": "Envelope comparison only;40x160 is the populated/DRC-verified selection."
+    },
+    {
+      "pcb_mm": [
+        40,
+        160
+      ],
+      "area_mm2": 6400,
+      "case_xy_mm": [
+        47,
+        168
+      ],
+      "loop_corner_clearance_mm": 16.7747169680717,
+      "assessment": "Envelope comparison only;40x160 is the populated/DRC-verified selection."
+    }
+  ],
+  "case_corner_to_loop_inner_clearance_mm": 16.7747169680717,
+  "board_to_case_internal_side_clearance_mm": [
+    1.0,
+    1.5
+  ],
+  "rotary_body_front_axes_cad_xyz_mm": [
+    [
+      20.0,
+      52.0,
+      12.5
+    ],
+    [
+      20.000000000000004,
+      26.0,
+      12.5
+    ]
+  ],
+  "shaft_direction": "+X, ONE narrow primary control face; +Z adjacent thumb face",
+  "pot_body_diameter_mm": 17,
+  "pot_body_depths_mm": [
+    9.5,
+    11.5
+  ],
+  "body_to_body_vertical_clearance_mm": 9.0,
+  "knob_diameter_mm": 18,
+  "knob_edge_to_edge_clearance_mm": 8.0,
+  "shaft_tip_x_mm": 40,
+  "knob_envelope_x_mm": [
+    32,
+    44
+  ],
+  "pot_body_to_inner_roof_mm": 2.5,
+  "pot_body_front_to_inner_control_wall_mm": 1.0,
+  "pot_panel_hole_mm": 8.5,
+  "pot_exposed_thread_mm": 4.0,
+  "knob_to_loop_radial_clearance_mm": 28.78696921410493,
+  "headphone_plug_to_loop_clearance_mm": 9.759615875146181,
+  "usb_plug_to_loop_clearance_mm": 15.07025244610216,
+  "fork_to_pcb_edge_clearance_mm": 3.5,
+  "usb_shroud_to_lower_fork_z_clearance_mm": 3.3,
+  "headphone_shroud_to_lower_fork_y_clearance_mm": 0.5,
+  "bottom_facing_usb_rejected": "28mm plug would cross the frame: bottom84+28=112mm >104mm clear radius; lower-right exit selected",
+  "battery_centre_cad_xyz_mm": [
+    0,
+    -35.5,
+    12.9
+  ],
+  "cell_envelope_mm": [
+    18.8,
+    65.5
+  ],
+  "cell_bottom_above_FCu_mm": 3.5,
+  "cell_top_to_inner_front_wall_mm": 1.1999999999999993,
+  "smd_to_cradle_floor_min_mm": 0.8,
+  "back_smd_to_inner_rear_wall_min_mm": 1.0999999999999996,
+  "ntc_thermal_pad_compressed_mm": 2.6,
+  "ntc_pad_nominal_compression_percent": 25.71428571428571,
+  "cell_component_collisions": [],
+  "cradle_component_collisions": [],
+  "rough_mass_g": 274,
+  "mass_assumptions_g": {
+    "cell": 47,
+    "pcb": 22,
+    "controls_knobs": 28,
+    "other_components": 17,
+    "case_foil_wires": 70,
+    "frame_windings": 90
+  },
+  "rough_centre_of_mass_cad_xyz_mm": [
+    2.5547445255474455,
+    -2.6003649635036497,
+    5.0208029197080295
+  ],
+  "natural_grip_region_cad_y_mm": [
+    -55,
+    20
+  ],
+  "ergonomics": "Dimensional sanity only. Same-hand tuning/level and offset momentarybutton need a printed mockup, including youth/small hands.",
+  "loop_lead_design_limit_mm": 55,
+  "e_input_lead_design_limit_mm": 20,
+  "vr_harness_design_limit_mm": 25,
+  "mean_w1_diameter_mm": 219.6,
+  "shield_gap_degrees": 3.0914988945907727,
+  "groove_stack_width_mm": 11.6,
+  "groove_wire_clearance_mm": 0.20000000000000007,
+  "unchanged_m5_current_ma_estimates": {
+    "normal": 17.225,
+    "sense_pressed": 18.964,
+    "upper": 36.405
+  },
+  "runtime_18650_hours_75_percent_capacity": {
+    "normal": 130.6240928882438,
+    "sense_pressed": 118.64585530478803,
+    "upper": 61.80469715698393
+  },
+  "layer_decision": "Two layers; final protected ground, five backside LDO/bypass parts; routed PCB.",
+  "final_native_placement_used": true
+}

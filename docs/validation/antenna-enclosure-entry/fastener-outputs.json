@@ -1,0 +1,185 @@
+{
+  "CAD_PASS": true,
+  "baseline": "47473a954cf22485a9777441398b0632c21675db",
+  "new_fork_support_footprint": false,
+  "method": "Native difference of XY projections of all above-bed downward facets >45.01deg; current footprint contained in baseline with0.01mm float allowance. Existing fork steep surfaces remain inherited; no new support locations, no slicer qualification.",
+  "carrier_and_entry_support_free_evidence": "../antenna-fdm/validation.json",
+  "body_pocket_support_evidence": "print-support-comparison.json",
+  "local_fork_change": "D9.4 underside nut/tool spotfaces terminating at existing Z-3 pad underside; arm profiles, all mounting axes and Z3 mating faces retained",
+  "body_nut_pockets": "Standard M3 full nuts recessed1.0 into body inner walls,1.5 wall remaining;45deg pocket roofs; external2.5mm screw drive accessible",
+  "assembly_mesh_before_sha256": "b32b83c53186bcaaed75cde52af40eeaf708011c57c32f0c431bad87d621dcc1",
+  "assembly_mesh_current_sha256": "817974fa15c2353d2ebe5373fec97a5b5f62d4efe1f887a44b192c73ce5f3fd3",
+  "model_sha256": "8531a5de28068655fe1d25ae20c35d553529a87f5faaace4c06318238d530878",
+  "footprint_probe_sha256": "71dfa9aea689e0ba0efce4940ce4efb2ca099a58681cd1869c6574254c1659dc",
+  "footprint_log_sha256": "02781f498b00b9bb621a60e23d6ab2f4872c8863540269aa760d7a5e0d0d21c8",
+  "native_fork_outputs": [
+    {
+      "file": "build/antenna-reva-print/fork--1--1-native.stl",
+      "triangles": 778,
+      "vertices": 387,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -47.0,
+          0.5
+        ],
+        [
+          -101.17586517333984,
+          -62.0
+        ],
+        [
+          -18.0,
+          3.0
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 387,
+          "bounds_mm": [
+            [
+              -47.0,
+              0.5
+            ],
+            [
+              -101.17586517333984,
+              -62.0
+            ],
+            [
+              -18.0,
+              3.0
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "6e1e26e231da78ee044f9f4b39dae6943a1e613f5edc0bf5b3d826faddf7f336",
+      "stl_sha256": "b3d2856b2250838f16fa4a2eb41928f78973ccb1e1b0d11dcb623eecf8bf3c1b"
+    },
+    {
+      "file": "build/antenna-reva-print/fork--1-+1-native.stl",
+      "triangles": 778,
+      "vertices": 387,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -47.0,
+          0.5
+        ],
+        [
+          62.0,
+          101.17586517333984
+        ],
+        [
+          -18.0,
+          3.0
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 387,
+          "bounds_mm": [
+            [
+              -47.0,
+              0.5
+            ],
+            [
+              62.0,
+              101.17586517333984
+            ],
+            [
+              -18.0,
+              3.0
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "77d302b5bda02a286f27032583bdc315656c99feea707dbd7a6c1d0bbb8a6a5b",
+      "stl_sha256": "89c8a19e214ba9edd1c30a4726e83cdb39d481c95419d74dc11a723b79199c6b"
+    },
+    {
+      "file": "build/antenna-reva-print/fork-+1--1-native.stl",
+      "triangles": 712,
+      "vertices": 354,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -5.5,
+          47.0
+        ],
+        [
+          -101.19730377197266,
+          -50.0
+        ],
+        [
+          -3.0,
+          37.0
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 354,
+          "bounds_mm": [
+            [
+              -5.5,
+              47.0
+            ],
+            [
+              -101.19730377197266,
+              -50.0
+            ],
+            [
+              -3.0,
+              37.0
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "41463de039d9440d62b9a2c94a68709105aa995c1ba3e72dcd16dd6bf0157f3d",
+      "stl_sha256": "46eceee4cf8a6f89448e0fd41b690199b22839b76e30678fa677e7c05ecbfe49"
+    },
+    {
+      "file": "build/antenna-reva-print/fork-+1-+1-native.stl",
+      "triangles": 704,
+      "vertices": 350,
+      "closed_manifold": true,
+      "bounds_mm": [
+        [
+          -5.5,
+          47.0
+        ],
+        [
+          62.0,
+          101.19730377197266
+        ],
+        [
+          -3.0,
+          37.0
+        ]
+      ],
+      "closed_shell_count": 1,
+      "shells": [
+        {
+          "vertices": 350,
+          "bounds_mm": [
+            [
+              -5.5,
+              47.0
+            ],
+            [
+              62.0,
+              101.19730377197266
+            ],
+            [
+              -3.0,
+              37.0
+            ]
+          ]
+        }
+      ],
+      "canonical_mesh_sha256": "7026fdb55930dc578d42802a7830c5528800611861cfc79d44054f29e7704470",
+      "stl_sha256": "47554b81fcb225e7211600312f15d0f4d455410e6396c6748561066914283bb0"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "PASS": true,
+  "existing_STEP_byte_unchanged": true,
+  "OCC_reimport": "PASS",
+  "solid_BREPs": 72,
+  "board_footprints_and_placements_byte_equivalent": true,
+  "mechanical_clearance_report": "mechanical-fit.json",
+  "registration": "Existing drill origin (100,100), XY up; X-20,Y+80 and front anchor Z=0; then rigid -90deg Y roll about Z9.5."
+}

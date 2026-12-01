@@ -1,0 +1,882 @@
+{
+  "project": "ARDF80-NG",
+  "owner": "DD1SB",
+  "license": "MIT",
+  "repository": "https://github.com/DD1SB/ARDF80-NG",
+  "scope": "Historical engineering state through the Rev-A service patch. Current objectives and antenna build are indexed in docs/README.md.",
+  "revision": "Rev-A-M7C-prototype-release",
+  "date": "2026-10-08",
+  "goal": "simple reproducible PRX80/PRX80S-class 80m ARDF/Foxoring receiver",
+  "architecture": "double-balanced Tayloe/QSD direct conversion",
+  "power": {
+    "cell": "1S Li-ion 18650/21700",
+    "charger": "TP4056",
+    "protection": "DW01A+FS8205A",
+    "rprog_ohm": 3300,
+    "ldo": "TPS7A2030PDBVR",
+    "rail_v": 3.0,
+    "charge_current_a_nominal": 0.363636,
+    "protection_fet_package": "SOT-23-6",
+    "protection_fet_lcsc": "C908265",
+    "ntc_mpn": "NTCS0805E3103JMT",
+    "ntc_feed_ohm": 4700,
+    "ntc_parallel_ohm": 51000,
+    "protection_vm_resistor_ohm": 47000,
+    "distribution_links": [
+      "R10:3V0_A",
+      "R11:3V0_CLK"
+    ],
+    "second_regulator_populated": false,
+    "future_clock_supply_interface": "Original J3 DNP reservation; no additional regulator planned before prototype",
+    "primary_prototype_cell": "Insulated pre-tabbed Molicel INR-18650-P30B 3000mAh pack with keyed JST-PH"
+  },
+  "core_parts": [
+    "SN74CBTLV3253D",
+    "BC847B,215",
+    "MAVR-000405-0287FT",
+    "74LVC1G14GV,125",
+    "74LVC74AD,118",
+    "OPA2320AID",
+    "TS912IDT",
+    "TS922IDT",
+    "TLV9001IDBVR",
+    "PDB182-K420K-103A2",
+    "MMBF4393LT1G",
+    "TL2230OAF140",
+    "TPD1E01B04DPYR",
+    "3296W-1-102LF",
+    "PDB181-K420K-103B",
+    "M20-9990446"
+  ],
+  "controls": [
+    "tuning",
+    "attenuation",
+    "momentary F/B sense",
+    "headphone"
+  ],
+  "no": [
+    "microcontroller",
+    "display",
+    "switching regulator in receive mode",
+    "obsolete dual-gate MOSFET",
+    "SA612",
+    "ferrite rod as main antenna"
+  ],
+  "open_items": [
+    "measure loop L/Q/parasitics, shield gap effects and one-turn W_RX coupling",
+    "verify loop loading/detuning and QSD pole across RF attenuation with actual PCB-mounted pot/interconnect",
+    "verify raw common-mode settling, I/Q balance and clock artifacts",
+    "qualify >=10dB image rejection over 700-1400Hz with real clock/sample mismatch",
+    "measure actual A2 taper/gang tracking and useful 70-80dB attenuation range",
+    "measure baseband/reference noise, DC offsets and all-stage strong-signal headroom",
+    "verify complete audio response and headphone stability/power/distortion/leakage/transients",
+    "measure completed receiver current and clock/audio antenna feedthrough",
+    "confirm source 47k VM resistor population/protection behavior",
+    "cell charging limits and thermal coupling of NTC",
+    "qualify VFO startup, actual low-voltage varactor CV and two-control alignment",
+    "measure VFO warm-up/field drift, supply pulling and buffer duty/current",
+    "qualify V/R bias/phase across device spread at3V, actual E-whip effective height and W_VR coupling",
+    "measure normal/pressed loop loading/detuning, rear-null balance, switching pops, static protection and E-input clock pickup/re-radiation",
+    "physical footprint/shaft/plug/button fit and FDM carrier/knob/quarter-joint tolerance; RV3 remains directly PCB mounted",
+    "qualify grip/reach/rapid-rotation ergonomics, mass and balance on printed fit prototype",
+    "verify cell insulation, restraint, trimmed tails and compliant NTC thermal interface",
+    "qualify complete loop/frame/case/ground/shield geometry; route with continuous protected-ground returns"
+  ],
+  "milestone": 7,
+  "implemented_blocks": [
+    "power",
+    "antenna_interface",
+    "tuned_loop_input",
+    "passive_magnetic_coupling",
+    "double_balanced_qsd",
+    "raw_differential_iq",
+    "analog_lc_vfo",
+    "analog_varactor_tuning",
+    "vfo_buffer",
+    "johnson_quadrature_clock",
+    "rf_voltage_divider_attenuation",
+    "high_impedance_differential_iq_amplifiers",
+    "fixed_rc_image_rejection",
+    "audio_reference",
+    "fixed_audio_filtering",
+    "ganged_af_attenuation",
+    "ac_coupled_headphone_output",
+    "e_field_antenna_interface",
+    "momentary_vr_current_injection",
+    "vr_balance_alignment"
+  ],
+  "placeholder_blocks": [],
+  "kicad_project": "hardware/kicad/ardf80-ng.kicad_pro",
+  "pcb_status": "Rev-A PROTOTYPE fully routed; final copper and fabrication package frozen; hardware validation pending",
+  "validation": {
+    "kicad_version": "10.0.6",
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "erc_exclusions": 0,
+    "disabled_erc_checks": 0,
+    "reference_unchanged": true,
+    "m1_power_unchanged": true,
+    "m2_antenna_unchanged": false,
+    "m3_clock_unchanged": true,
+    "m2_qsd_core_values_and_sampling_mapping_unchanged": true,
+    "m2_input_extension": "U4.7 and R15.1 now RX_ATT_P downstream of RF divider; other old pin connections unchanged",
+    "report": "docs/validation/m7c/release-summary.json",
+    "intentional_warnings": [],
+    "warning_policy": "All checks enabled; no warnings or exclusions; off-board SW2 represented without phantom footprint",
+    "m2_tuning_and_rx_coupling_values_unchanged": true,
+    "m4_values_and_pin_connections_unchanged": true,
+    "m5_extension": "J4.5/6 reserved NC become VR_WIND_HI/LO; all other old component pins unchanged",
+    "native_gui_opened": true,
+    "native_footprints_parsed_by_pcbnew": true,
+    "drc_physical_violations": 0,
+    "drc_parity_violations": 0,
+    "drc_unconnected_items": 0,
+    "drc_disabled_checks": 0,
+    "drc_exclusions": 0,
+    "m1_power_sheet_byte_unchanged": false,
+    "footprint_only_changes": [
+      "Retained M6 J1 outer-ground-land DFM trim",
+      "Retained M6 J7 front-lip silk to F.Fab",
+      "RV3 corrected mirrored pad labels1/3 and4/6 only",
+      "RV1 new matching single-gang PDB181 footprint"
+    ],
+    "no_final_pcb_routing": false,
+    "native_step_export": true,
+    "openscad_fit_parts_manifold": true,
+    "m1_m5_values_and_original_pin_nets_unchanged": true,
+    "m6_mechanical_substitution": "RV1 PDB181-K420K-103B, same10k linear; J5 DNP and SW2 off-board; passive J10",
+    "m6_baseline": "a9f047f0354ad055fcf7e5d693e06740ade33d61",
+    "m6_power_sheet_byte_unchanged_from_original_m6": true,
+    "m6_vfo_circuit_unchanged": true,
+    "final_STEP_export_and_reimport": true,
+    "final_mechanical_fit": true
+  },
+  "m2": {
+    "antenna": {
+      "classification": "DESIGN ASSUMPTION; not measured",
+      "diameter_mm_hypothesis": 220,
+      "main_turns": 6,
+      "rx_turns": 1,
+      "l_uh_nominal": 22.5,
+      "l_uh_starting_range": [
+        20,
+        25
+      ],
+      "calculation_l_uh_corners": [
+        18,
+        27
+      ],
+      "unloaded_q_assumed": 150,
+      "shield": "electrostatic copper; deliberate gap; single-point protected ground",
+      "connector": "J4 Harwin M20-9980446; W1=1/2,W_RX=3/4,W_VR=5/6,gapped shield=7,spare8NC"
+    },
+    "tuning": {
+      "fixed_capacitor": "C11 C0805C560G5GACTU",
+      "fixed_pf": 56,
+      "fixed_tolerance_percent": 2,
+      "fixed_dielectric": "C0G/NP0",
+      "trimmer": "CT1 BFC280832659",
+      "trimmer_pf": [
+        5.5,
+        65
+      ],
+      "stray_pf_assumed": [
+        2,
+        8
+      ],
+      "alignment_mhz": 3.56,
+      "receive_band_mhz": [
+        3.5,
+        3.62
+      ],
+      "control": "construction alignment only"
+    },
+    "coupling": {
+      "topology": "external air-core W_RX coupling only; no PCB transformer",
+      "main_to_rx_turns_ratio": 6,
+      "ideal_impedance_ratio": 36,
+      "damping_resistor_ohm": 18000,
+      "differential_bias_loading_ohm": 200000,
+      "unity_coupling_source_r_ohm_estimate": 402.92,
+      "qsd_rf_input_r_ohm_conditional_model": 1776.9,
+      "conditional_loaded_q": 23.53,
+      "verification": "actual coupling, impedances and bandwidth require hardware",
+      "model_scope": "original M2 calculation before RF divider; M4 loading values are recorded separately"
+    },
+    "qsd": {
+      "switch": "SN74CBTLV3253D",
+      "manufacturer": "Texas Instruments",
+      "status": "ACTIVE",
+      "supply_v_nominal": 3.0,
+      "supply_net": "3V0_A",
+      "guaranteed_supply_v": [
+        2.3,
+        3.6
+      ],
+      "datasheet": "https://www.ti.com/lit/ds/symlink/sn74cbtlv3253.pdf",
+      "package": "SOIC-16",
+      "select_sequence_s1_s0": [
+        "00",
+        "01",
+        "11",
+        "10"
+      ],
+      "select_duty": 0.5,
+      "decoded_state_duty": 0.25,
+      "sampling_capacitor_duty": 0.5,
+      "clock_generator_implemented": true,
+      "sample_capacitance_nf": 270,
+      "sample_mpn": "C0805C274K5RACTU",
+      "sample_dielectric": "X7R",
+      "sample_voltage_rating_v": 50,
+      "local_bypass": "100nF + 1uF"
+    },
+    "outputs": {
+      "nets": [
+        "I_BB_P",
+        "I_BB_N",
+        "Q_BB_P",
+        "Q_BB_N"
+      ],
+      "reference": "QSD_VCM",
+      "common_mode_v_nominal": 1.5,
+      "source_r_ohm_per_node_differential_mode_estimate": 412.92,
+      "pole_hz_unity_coupling_estimate": 1427.54,
+      "first_amplifier": "M4 U7/U8 OPA2320 MOS differential inputs, gain 10.95475; no raw-node ground shunts",
+      "image_rejection_implemented": true,
+      "image_rejection_location": "M4 downstream fixed RC phasing/sum, lower RF sideband; QSD core itself preserves raw differential outputs",
+      "pole_estimate_scope": "original M2 unity-coupling model; M4 RF divider makes pole attenuation-dependent"
+    },
+    "classification": "CONFIRMED: datasheet supply/pinout and conditional arithmetic. DESIGN ASSUMPTION: loop/model inputs. TO BE VERIFIED ON HARDWARE: L/Q/parasitics/coupling/loading/pole/balance/artifacts.",
+    "report": "docs/MILESTONE_2.md",
+    "m1_power_unchanged": true,
+    "no_claims": [
+      "sensitivity",
+      "noise figure",
+      "image rejection",
+      "field strength"
+    ]
+  },
+  "m3": {
+    "report": "docs/MILESTONE_3.md",
+    "classification": "CONFIRMED: supply/pinout, arithmetic, Johnson sequence. DESIGN ASSUMPTION: typical CV/parasitics/current. TO BE VERIFIED ON HARDWARE: startup, tuning, drift, buffer margins/current and antenna interference.",
+    "vfo": {
+      "topology": "BC847B common-base Colpitts",
+      "transistor": "BC847B,215",
+      "inductor": "1008CS-182XGRC",
+      "l_uh": 1.8,
+      "l_tolerance_percent": 2,
+      "feedback_capacitors_pf": [
+        27,
+        220
+      ],
+      "dc_block_pf": 100,
+      "varactor": "MAVR-000405-0287FT",
+      "varactor_topology": "dual common cathode3, anodes1/2; two RF series junctions; shared cathode not bypassed",
+      "master_mhz": [
+        14,
+        14.48
+      ],
+      "receive_mhz": [
+        3.5,
+        3.62
+      ],
+      "calculated_bias_v": [
+        1.539515,
+        2.99
+      ],
+      "effective_parasitic_pf_nominal_assumed": 18,
+      "parasitic_corners_pf_assumed": [
+        12,
+        20
+      ]
+    },
+    "controls": {
+      "normal": "RV1 directly PCB-mounted PDB181-K420K-103B 10k linear after M6 correction; J5 DNP map; CW raises frequency",
+      "internal": [
+        "CT2 BFC280832659 5.5-65pF: CW high endpoint",
+        "RV2 3296W-1-203LF 20k: CCW low endpoint/span"
+      ],
+      "alignment_adjustments": 2
+    },
+    "buffer": {
+      "part": "74LVC1G14GV,125",
+      "input_bias_v_nominal": 1.304348,
+      "coupling_pf": 22,
+      "input_shunt_pf": 10,
+      "input_series_ohm": 470,
+      "master_series_ohm": 100,
+      "testpoint": "TP13"
+    },
+    "divider": {
+      "part": "74LVC74AD,118",
+      "topology": "two positive-edge FF Johnson ring",
+      "equations": "S0_next = NOT S1; S1_next = S0",
+      "sequence_s1_s0": [
+        "00",
+        "01",
+        "11",
+        "10"
+      ],
+      "all_binary_startup_states_valid": true,
+      "asynchronous_inputs": "all tied HIGH",
+      "feedback_ohm": 470,
+      "feedback_shunt_pf": 10,
+      "select_series_ohm": 220,
+      "select_mhz": [
+        3.5,
+        3.62
+      ],
+      "select_duty": 0.5,
+      "decoded_slot_duty": 0.25,
+      "m2_capacitor_sampling_duty": 0.5,
+      "testpoints": [
+        "TP5=S0",
+        "TP6=S1"
+      ]
+    },
+    "power": {
+      "rail": "3V0_CLK; existing one M1 LDO",
+      "vfo_isolation": "R19=10ohm, C20/C21=10uF+100nF",
+      "logic_local_bypass": "each 100nF+1uF",
+      "additional_current_ma_design_allowance": [
+        5,
+        10
+      ]
+    },
+    "validation": {
+      "conditional_tolerance_corners": 2048,
+      "spice": "ngspice42; typical BJT, constant small-signal CV; nine conditional startup/buffer/reverse-bias cases",
+      "no_hardware_performance_guarantee": true,
+      "native_gui_opened": true
+    },
+    "deferred_at_m3_completion": [
+      "attenuation",
+      "V/R",
+      "image rejection",
+      "baseband amplifier",
+      "audio/headphone",
+      "PCB routing",
+      "mechanics",
+      "MCU/firmware/display",
+      "PLL/DDS"
+    ],
+    "sheet_unchanged_by_m4": true
+  },
+  "implemented_controls": [
+    "RV1 tuning: CW raises frequency",
+    "RV3 attenuation: CW raises sensitivity/level; one shaft, two gangs",
+    "SW2 momentary V/R: released magnetic loop; pressed electric contribution"
+  ],
+  "future_controls": [],
+  "m4": {
+    "report": "docs/MILESTONE_4.md",
+    "classification": "CONFIRMED: supply/pinout and conditional arithmetic. DESIGN ASSUMPTION: M2 coupling/source model, approximate taper, ideal op amps and current/headroom. TO BE VERIFIED ON HARDWARE: actual image rejection, noise, dynamic range, loading, offsets and headphone performance.",
+    "iq": {
+      "parts": [
+        "U7 OPA2320AID",
+        "U8 OPA2320AID"
+      ],
+      "differential_gain": 10.95475113122172,
+      "common_mode_gain": 1,
+      "feedback_ohm": 2200,
+      "bridge_ohm": 442,
+      "gain_resistor_tolerance_percent": 0.1,
+      "raw_input_loading": "only four noninverting MOS inputs; QSD_VCM unused by M4"
+    },
+    "reference": {
+      "part": "U11 TLV9001IDBVR",
+      "divider_ohm_each": 10000,
+      "divider_dc_thevenin_ohm": 5000,
+      "bypass": "10uF+100nF at input; no large direct output capacitor",
+      "nominal_v": 1.5,
+      "signal_load_ma_assumed_max": 0.3
+    },
+    "image_rejection": {
+      "part": "U9 TS912IDT",
+      "topology": "matched differential complementary LP/HP followed by equal positive summing",
+      "r_ohm": 15800,
+      "r_tolerance_percent": 1,
+      "c_nf": 10,
+      "c_dielectric": "C0G",
+      "c_tolerance_percent": 2,
+      "centre_hz": 1007.309766,
+      "sum_weight_tolerance_percent": 0.1,
+      "selected_rf_sideband": "lower",
+      "rejection_db_nominal_700_1000_1400": [
+        14.894719243091302,
+        48.77421798086918,
+        15.749637549632657
+      ],
+      "conservative_tolerance_sweep_min_db": 10.207861911929514,
+      "hardware_guarantee": false,
+      "m4_alignment_controls": 0
+    },
+    "audio_response": {
+      "minus_3db_hz_nominal": [
+        273.81240578864083,
+        1470.6656861473348
+      ],
+      "minus_6db_hz_nominal": [
+        178.00718669538065,
+        2005.357697260412
+      ],
+      "one_side_enbw_hz_conditional": 1433.1785126903314,
+      "qsd_pole_hz_weak_conditional": 1450.1123663343608,
+      "scope": "complete weak-setting nominal cascade; attenuation and part tolerance alter response; no measured sensitivity claim"
+    },
+    "attenuation": {
+      "pot": "RV3 PDB182-K420K-103A2",
+      "topology": "RF floating voltage divider + AF voltage divider before headphone gain; same shaft",
+      "track_ohm_each": 10000,
+      "track_tolerance_percent": 20,
+      "taper": "A2 10 percent midpoint; two-segment approximation in model",
+      "direction": "CW louder/more sensitive",
+      "range_db_1khz_with_max_1percent_residual": 77.7029958094093,
+      "practical_target_db": [
+        70,
+        80
+      ],
+      "loaded_loop_q_nominal_conditional": [
+        22.71488291244663,
+        27.75851448573009
+      ],
+      "loaded_q_with_track_tolerance_conditional": [
+        22.47476867229502,
+        27.939228444842545
+      ],
+      "rf_harness_stray_pf_assumed_max": 20,
+      "r12_ohm_unchanged": 18000,
+      "physical_requirement_m5": "RV3 directly receiverPCB behind frontpanel near QSD/coupling; nearest-shaft R1=RF pads1/2/3; R2=AF pads4/5/6; J6/J8 DNP and board excluded; no RF harness",
+      "stray_model_note": "Historical M4 20pF bound retained for comparison; M5 requires direct PCB mounting and hardware measurement"
+    },
+    "headphone": {
+      "part": "U10 TS922IDT (also summer)",
+      "jack": "PJ-324M0",
+      "load_ohm": 64,
+      "capsules_ohm_each": 32,
+      "contacts": "pin5 tip=HP_AC; pin1 ring/bushing=BATT_PROT_N; pin2 sleeve=NC; pin3/4 switches=NC; series capsules; foil keepout 3mm / sole TP4 bond",
+      "ac_gain": 51,
+      "dc_gain": 1,
+      "series_ohm": 47,
+      "coupling_uf": 100,
+      "driver_design_peak_v": 0.8,
+      "pair_power_mw_conditional": 1.6622027432838244,
+      "verified_hardware": false
+    },
+    "gain_budget": {
+      "raw_sample_pair_to_headphones_db_1khz_weak": 65.05072325530207,
+      "strong_case_w_rx_open_peak_v": 1,
+      "strong_case_setting": "maximum attenuation, 1percent residual",
+      "pre_af_signal_allowance_peak_v": 0.9,
+      "pre_af_dc_offset_allowance_v": 0.29313352941176474,
+      "driver_peak_allowance_v": 0.8
+    },
+    "noise": {
+      "differential_first_stage_nv_sqrt_hz_typical_1khz": 12.830585307868244,
+      "scope": "conditional 300K white baseband model only, not receiver noise figure"
+    },
+    "power": {
+      "rail": "3V0_A, same M1 LDO",
+      "local_bypass": "100nF each IC + local 1uF/10uF bulk",
+      "current_ma": {
+        "typical_quiescent": 8.41,
+        "design_allowance_quiescent": 12,
+        "tone_dependent_additional": 3
+      }
+    },
+    "deferred": [
+      "PCB placement/routing",
+      "mechanics",
+      "AGC",
+      "MCU/firmware/display",
+      "PLL/DDS"
+    ],
+    "beat_offset_alignment": {
+      "selected_rf_sideband": "lower",
+      "nominal_beat_hz": 1000,
+      "lo_mhz": [
+        3.501,
+        3.621
+      ],
+      "master_mhz": [
+        14.004,
+        14.484
+      ],
+      "carrier_mhz_at_1khz_beat": [
+        3.5,
+        3.62
+      ],
+      "nominal_existing_adjustments": {
+        "trim_pf": 12.501066142202438,
+        "span_r_ohm": 5928.776448434737,
+        "bias_low_v": 1.5405684219934073,
+        "bias_high_v": 2.99,
+        "junction_low_pf": 41.56699283183199,
+        "junction_high_pf": 28.6498,
+        "effective_tuning_low_pf": 17.207231975093983,
+        "effective_tuning_high_pf": 12.52999127924013
+      },
+      "conditional_existing_tolerance_corners": {
+        "count": 2048,
+        "all_alignable": true,
+        "trim_pf": [
+          7.1149830294214365,
+          21.611849792577978
+        ],
+        "span_ohm": [
+          500.59466525940616,
+          10292.329224074918
+        ],
+        "low_bias_v": [
+          1.2755469006140348,
+          1.6861475494830436
+        ],
+        "warning": "Not a guaranteed production envelope: +/-10% below 3V C/V scaling and 12..20pF parasitic range need hardware qualification."
+      },
+      "scope": "same unchanged M3 circuit and two controls; conditional typical-CV envelope, actual alignment requires hardware"
+    }
+  },
+  "electrical_feature_freeze": true,
+  "m5": {
+    "report": "docs/MILESTONE_5.md",
+    "classification": "CONFIRMED: manufacturer pins/packages, lifecycle, switch contacts and conditional arithmetic. DESIGN ASSUMPTION: antenna/parasitics, low-voltage active models and current. TO BE VERIFIED ON HARDWARE: balance/phase/null/loading/noise/transients/runtime.",
+    "topology": "MMBF4393 source follower -> BC847B emitter-degenerated driver -> BC847B common-base cascode -> external W_VR",
+    "parts": {
+      "Q3": "MMBF4393LT1G",
+      "Q4/Q5": "BC847B,215",
+      "D4": "TPD1E01B04DPYR",
+      "SW2": "TL2230OAF140",
+      "RV4": "3296W-1-102LF",
+      "J9": "M20-9990246"
+    },
+    "supply": "3V0_A via momentary SW2 and47ohm1206;10uF+100nF; protected ground only; same M1 LDO",
+    "e_antenna": {
+      "length_m_assumed": [
+        0.2,
+        0.22
+      ],
+      "effective_height_m_assumed": [
+        0.1,
+        0.11
+      ],
+      "capacitance_pf_assumed": [
+        3,
+        8
+      ],
+      "clamp_max_pf": 0.23,
+      "connector": "J9.1 whip / J9.2 protectedground"
+    },
+    "w_vr": {
+      "turns": 3,
+      "main_turns": 6,
+      "l_uh_nominal_assumed": 5.625,
+      "mutual_uh_nominal_assumed": 9,
+      "coupling_assumed": [
+        0.7,
+        0.8
+      ],
+      "contacts": "J4.5 start/dot switched return; J4.6 finish Q5collector",
+      "polarity": "W1dotJ4.1/W_VRdotJ4.5 same circulation; reverse onlyJ4.5/6 if front/back reversed"
+    },
+    "adjustment": {
+      "internal_controls": 1,
+      "rheostat_ohm": 1000,
+      "series_ohm": 68,
+      "conditional_required_trim_ohm": [
+        10,
+        542
+      ],
+      "nominal_equal_magnitude_trim_ohm": 396,
+      "conditional_phase_deg": [
+        -26.9,
+        -13.4
+      ]
+    },
+    "dc_conditional_ranges": {
+      "q3_ma": [
+        0.365,
+        2.187
+      ],
+      "q4_collector_ma": [
+        0.087,
+        3.548
+      ],
+      "whole_pressed_ma": [
+        0.616,
+        5.629
+      ],
+      "q3_near_triode_corners_included": true
+    },
+    "inactive_conditional_loading": {
+      "primary_added_pf": [
+        0.3,
+        0.66
+      ],
+      "detuning_hz": [
+        -13237,
+        -5973
+      ],
+      "peak_loss_db_max": 0.107,
+      "not_guaranteed_parasitic_bounds": true
+    },
+    "current_ma_design_estimates": {
+      "normal": 17.225,
+      "pressed": 18.9636497,
+      "conservative_pressed": 36.4051705,
+      "m5_nominal_added": 1.7386497
+    },
+    "validation": {
+      "dc_grid": 864,
+      "conditional_rf_alignment_cases": 576,
+      "prior_deterministic_calculations_rechecked": [
+        2,
+        3,
+        4
+      ]
+    },
+    "no_measured_performance_claim": true,
+    "remaining_work": "prototype/layout/mechanics and hardware qualification of frozen features; no additional receiver features",
+    "switch_inrush": {
+      "current_ma_max_calculated": 65.45,
+      "resistor_peak_w_max": 0.2,
+      "contact_rating_ma": 100,
+      "resistor_rating_w": 0.25
+    },
+    "pressed_headroom_example": {
+      "field_v_per_m_assumed": 1,
+      "maximum_attenuation": true,
+      "combined_w_rx_open_peak_v": 0.16349,
+      "summer_peak_v": 0.08945,
+      "driver_peak_v": 0.04321,
+      "sense_dc_current_to_ac_peak_min_ratio": 2.37586,
+      "not_a_field_strength_rating": true,
+      "limit": "Main attenuation is downstream of V/R; larger E fields can compress sense stage independently"
+    }
+  },
+  "m6": {
+    "report": "docs/MILESTONE_6.md",
+    "editable_cad": "mechanical/receiver-envelope.scad",
+    "board_mm": [
+      40,
+      160,
+      1.6
+    ],
+    "case_mm": [
+      47,
+      168,
+      33
+    ],
+    "copper_layers": 2,
+    "board_footprints": 178,
+    "tracks": 0,
+    "vias": 0,
+    "copper_pours": 0,
+    "rv1_direct_pcb_mount": true,
+    "rv3_direct_pcb_mount": true,
+    "sw2_off_board": true,
+    "switch_harness": "J10 <=25mm, existing four switch nets only",
+    "electrical_feature_freeze_preserved": true,
+    "footprint_correction": "RV3 mirrored terminal numbering labels1/3 and4/6 swapped, no land movement",
+    "shield_ground": "gapped loop J4.7; separate electronics TP4; protected ground only",
+    "fabrication_output": false,
+    "production_enclosure_cosmetics": false,
+    "rejected_m6_board_mm": [
+      90,
+      100
+    ],
+    "rejected_reason": "Wide box rejected; central enclosure must be the one-hand grip inside the loop",
+    "selected_battery": "insulated pre-tabbed longitudinal18650",
+    "battery_centre_cad_xyz_mm": [
+      0,
+      -35.5,
+      12.9
+    ],
+    "rv_axes_cad_xyz_mm": {
+      "RV1": [
+        20,
+        52,
+        12.5
+      ],
+      "RV3": [
+        20,
+        26,
+        12.5
+      ]
+    },
+    "vr_button_cad_xyz_mm": [
+      -12,
+      34,
+      26
+    ],
+    "loop": {
+      "mean_diameter_mm": 219.6,
+      "frame_outer_diameter_mm": 228,
+      "shield_gap_mm": 6,
+      "winding_turns": {
+        "W1": 6,
+        "W_RX": 1,
+        "W_VR": 3
+      }
+    },
+    "classification": "CONFIRMED BY CAD: nominal fit/native parity; DESIGN ASSUMPTION: materials/mass; TO BE VERIFIED ON PHYSICAL PROTOTYPE: ergonomics, part fit, thermal and RF",
+    "reference_unchanged": true
+  },
+  "m7a": {
+    "status": "complete",
+    "m7_complete": false,
+    "fabrication_ready": false,
+    "baseline": "c52de85667cf312ceba230919261e161faacf84b",
+    "report": "docs/MILESTONE_7A.md",
+    "validation_report": "docs/validation/m7a/summary.json",
+    "track_segments": 569,
+    "vias": 181,
+    "ground_vias": 52,
+    "critical_unconnected": 0,
+    "global_unconnected_items": 136,
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "drc_physical_errors": 0,
+    "drc_physical_warnings": 0,
+    "drc_parity_errors": 0,
+    "ground_strategy": "Provisional B.Cu protected-ground plane through Y124; F.Cu clock-corridor return; five localized pour-only W1/VFO exclusions",
+    "electrical_feature_freeze_preserved": true,
+    "corrected_m6_mechanical_freeze_preserved": true,
+    "reference_unchanged": true,
+    "fabrication_outputs_generated": false,
+    "remaining_scope": "M7B lower-board phasing/audio/charger/battery and supply feeds; later full-board/fabrication review"
+  },
+  "m7b": {
+    "status": "complete",
+    "baseline": "e094ef40b88e79c1e09c440218af19eb7e0bb917",
+    "report": "docs/MILESTONE_7B.md",
+    "validation_report": "docs/validation/m7b/summary.json",
+    "baseline_remaining_connections_completed": 136,
+    "track_segments_added": 1206,
+    "track_segments_total": 1775,
+    "vias_added": 132,
+    "vias_total": 313,
+    "ground_vias_total": 70,
+    "global_unconnected_items": 0,
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "drc_physical_errors": 0,
+    "drc_physical_warnings": 0,
+    "drc_parity_errors": 0,
+    "m7a_copper_preserved": true,
+    "corrected_m6_mechanical_freeze_preserved": true,
+    "electrical_feature_freeze_preserved": true,
+    "reference_unchanged": true,
+    "ground_strategy": "One protected ground network; full-length B.Cu plane plus retained clock and new lower-board F.Cu returns; all five RF/VFO pour keepouts preserved",
+    "fabrication_outputs_generated": false,
+    "fabrication_ready": false,
+    "m7_complete": false,
+    "remaining_scope": "M7C final copper/manufacturing/assembly/mechanical review and fabrication-release artifacts"
+  },
+  "electrical_design_frozen": true,
+  "mechanical_floorplan_frozen": true,
+  "rev_a_routed": true,
+  "fabrication_package_generated": true,
+  "hardware_validation_pending": true,
+  "production_ready": false,
+  "competition_compliant": false,
+  "sensitivity_verified": false,
+  "vr_verified": false,
+  "snapshot_sections": "m2 through m7b retain historical milestone statistics; current release status is m7c",
+  "m7c": {
+    "status": "complete",
+    "baseline": "44170f92d046bfc0ff0544e20b0cedc441654da7",
+    "report": "docs/MILESTONE_7C.md",
+    "validation_report": "docs/validation/m7c/release-summary.json",
+    "m7_complete": true,
+    "prototype_fabrication_ready": true,
+    "production_ready": false,
+    "hardware_validation_pending": true,
+    "hardware_ordered": false,
+    "track_segments_total": 1775,
+    "track_segments_changed": 0,
+    "vias_total": 315,
+    "ground_vias_total": 72,
+    "ground_stitches_added": [
+      [
+        24.25,
+        124.8
+      ],
+      [
+        34.4,
+        126.4
+      ]
+    ],
+    "zones": [
+      {
+        "name": "Clock corridor opposite-layer return",
+        "layer": "F.Cu",
+        "net": "/BATT_PROT_N",
+        "filled_area_mm2": 100.834
+      },
+      {
+        "name": "Rev A lower analogue and charger return",
+        "layer": "F.Cu",
+        "net": "/BATT_PROT_N",
+        "filled_area_mm2": 1119.941
+      },
+      {
+        "name": "Rev A protected receiver ground",
+        "layer": "B.Cu",
+        "net": "/BATT_PROT_N",
+        "filled_area_mm2": 4339.175
+      }
+    ],
+    "ground_keepouts": [
+      "VFO CT2 tank branch capacitance keepout",
+      "VFO local tank capacitance keepout",
+      "W1 capacitor branch capacitance keepout",
+      "W1 spine capacitance keepout",
+      "W1 capacitor drop capacitance keepout"
+    ],
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "drc_errors": 0,
+    "drc_warnings": 0,
+    "global_unconnected_items": 0,
+    "parity": "PASS",
+    "raw_protected_ground_audit": "PASS",
+    "loop_shield_audit": "PASS",
+    "M7A_M7B_tracks_preserved": true,
+    "corrected_M6_mechanics_preserved": true,
+    "reference_unchanged": true,
+    "fabrication_outputs": "hardware/fabrication/rev-a",
+    "bom": "hardware/BOM_REVA.csv",
+    "bringup": "docs/BRINGUP_REVA.md",
+    "acceptance": "docs/ACCEPTANCE_REVA.md",
+    "remaining_scope": "physical Rev-A validation only; no receiver features planned"
+  },
+  "RevA_J7_controlled_substitution": {
+    "part": "XKB PJ-324M0",
+    "supplier_id": "LCSC C2884986",
+    "review": "docs/J7_PJ324M0_REVA.md",
+    "validation": "docs/validation/j7-pj324m0/",
+    "scope": "J7 and directly dependent footprint, local routing, panel/foil clearance and release outputs only",
+    "hardware_validation_pending": true
+  },
+  "RevA_service_labelling_battery_patch": {
+    "baseline": "bdd2a7eab5948d796d7e3a108d026ca0f8690a13",
+    "review": "docs/REVA_SERVICE_PATCH.md",
+    "validation": "docs/validation/service-patch/",
+    "nominal_cell_end_clearance_mm": 2.0,
+    "battery_centre_local_mm": [
+      0,
+      -33.8,
+      12.9
+    ],
+    "local_battery_shift_mm": [
+      0,
+      1.7,
+      0
+    ],
+    "explicit_compliant_retention": true,
+    "electrical_connectivity_routing_and_footprints_unchanged": true,
+    "mechanical_orientation_and_control_positions_unchanged": true,
+    "hardware_validation_pending": true
+  }
+}

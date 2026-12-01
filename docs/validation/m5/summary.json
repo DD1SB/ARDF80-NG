@@ -1,0 +1,45 @@
+{
+  "kicad_version": "10.0.6",
+  "erc_errors": 0,
+  "erc_warnings": 1,
+  "intentional_warnings": [
+    "RV1 external DC tuning pot; purchasing item, board excluded, no footprint"
+  ],
+  "erc_exclusions": 0,
+  "disabled_erc_checks": 0,
+  "schematic_sheets": 6,
+  "components_including_test_pads_and_external_pots": 177,
+  "m5_components": 22,
+  "preserved_files": [
+    "01_power.kicad_sch",
+    "03_vfo_clock.kicad_sch",
+    "ardf80-ng.kicad_pcb",
+    "ardf80-ng.kicad_sym",
+    "ardf80-m3.kicad_sym",
+    "ardf80-m4.kicad_sym",
+    "ardf80-ng.pretty/C_Trimmer_Vishay_BFC280832659.kicad_mod",
+    "ardf80-ng.pretty/L_Coilcraft_1008CS.kicad_mod"
+  ],
+  "old_component_pin_changes": {
+    "J4.5": "VR_WIND_HI",
+    "J4.6": "VR_WIND_LO"
+  },
+  "m1_m4_electrical_values_preserved": true,
+  "physical_integration_correction": "RV3 now PCB mounted; J6/J8 DNP and board excluded; no external RF harness",
+  "reference_files_verified": 5,
+  "reference_unchanged": true,
+  "footprint_pin_audit": "Passed all assigned footprints and exact Q3/Q4/Q5 pins; three new manufacturer-derived patterns checked",
+  "dc_sweep_count": 864,
+  "conditional_rf_alignment_count": 576,
+  "earlier_calculations_rechecked": [
+    2,
+    3,
+    4
+  ],
+  "normal_current_ma_design_estimate": 17.225,
+  "pressed_current_ma_design_estimate": 18.9636497173423,
+  "upper_current_ma_design_allowance": 36.405170527190876,
+  "electrical_feature_freeze": true,
+  "pcb_unchanged_empty": true,
+  "scope": "M5 V/R and integration only; no routing, PCB outline, mechanics or added receiver features"
+}

@@ -1,0 +1,27 @@
+{
+  "classification": "CONFIRMED native connectivity/exports and nominal arithmetic; DESIGN ASSUMPTION geometry/mass; TO BE VERIFIED ON PHYSICAL PROTOTYPE real fit/ergonomics/thermal/RF",
+  "gui": "KiCad10 PCB and schematic editors opened cleanly; fresh3D viewer showed all local body envelopes",
+  "fit_review": "90x100mm board in98x108x56mm case inside228mm OD loop. Direct-PCB RV3, carrier/RV1, localVR plunger, connector insertion volumes and centred rear18650 checked with editable CAD.",
+  "mechanical_arithmetic": "case corner to nominal inner ring31.08mm; local splice25.08mm; cell to rear wall4.1mm; trimmed tail gap1.2mm; RV3 roof margin3.5mm",
+  "no_full_assembly_print_claim": "Assembly has contacting multi-material body/envelope volumes; use CSG. Separate concept meshes are manifold; no production print-release claim.",
+  "cad_part_render_logs": {
+    "assembly": "",
+    "enclosure": "Geometries in cache: 79\nGeometry cache size in bytes: 683312\nCGAL Polyhedrons in cache: 25\nCGAL cache size in bytes: 34090224\nTotal rendering time: 0:00:18.228\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     5536\n   Halfedges:   16032\n   Edges:        8016\n   Halffacets:   4818\n   Facets:       2409\n   Volumes:         2\n",
+    "lid": "Geometries in cache: 48\nGeometry cache size in bytes: 468656\nCGAL Polyhedrons in cache: 15\nCGAL cache size in bytes: 15951024\nTotal rendering time: 0:00:07.048\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     2024\n   Halfedges:    6072\n   Edges:        3036\n   Halffacets:   2036\n   Facets:       1018\n   Volumes:         2\n",
+    "hatch": "Geometries in cache: 11\nGeometry cache size in bytes: 76552\nCGAL Polyhedrons in cache: 5\nCGAL cache size in bytes: 3555408\nTotal rendering time: 0:00:00.708\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:      880\n   Halfedges:    2640\n   Edges:        1320\n   Halffacets:    886\n   Facets:        443\n   Volumes:         2\n",
+    "cradle": "Geometries in cache: 23\nGeometry cache size in bytes: 115528\nCGAL Polyhedrons in cache: 13\nCGAL cache size in bytes: 2993040\nTotal rendering time: 0:00:00.502\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:      638\n   Halfedges:    1918\n   Edges:         959\n   Halffacets:    652\n   Facets:        326\n   Volumes:         2\n",
+    "frame_quadrant": "Geometries in cache: 68\nGeometry cache size in bytes: 1527736\nCGAL Polyhedrons in cache: 13\nCGAL cache size in bytes: 83203904\nTotal rendering time: 0:00:44.680\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     3160\n   Halfedges:   13902\n   Edges:        6951\n   Halffacets:   7578\n   Facets:       3789\n   Volumes:         4\n",
+    "splice": "Geometries in cache: 10\nGeometry cache size in bytes: 85616\nCGAL Polyhedrons in cache: 4\nCGAL cache size in bytes: 2383760\nTotal rendering time: 0:00:00.514\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:      590\n   Halfedges:    1770\n   Edges:         885\n   Halffacets:    594\n   Facets:        297\n   Volumes:         2\n"
+  },
+  "prototype_questions": [
+    "actual control/shaft/nut/plug fit and carrier/button adjustment",
+    "frame/covers/brackets FDM fit and joint alignment",
+    "cell insulation/strain relief/retention and NTC thermal response",
+    "grip ergonomics mass/balance and running/snags",
+    "installed loopL/Q/parasitics/coupling/shield effects",
+    "all M1-M5 hardware/RF qualification questions"
+  ],
+  "electrical_changes": "None. J1/J7 footprint fields only; USB outer ground land length and jack silk DFM corrections; existing local models/text descriptions updated.",
+  "routing": "Not implemented. All340 missing connections retained without suppression.",
+  "reference": "All5 paths and hashes match docs/validation/reference.sha256"
+}

@@ -1,0 +1,35 @@
+# Local KiCad state and generated working output
+*.kicad_prl
+*.lck
+*-backups/
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+fp-info-cache
+_autosave-*
+build/
+__pycache__/
+
+# Workspace administration and credentials are not project source.
+.agents/
+.codex/
+.aws/
+
+# Local tools, simulation inputs and private reference copies
+.venv/
+.ruff_cache/
+.pytest_cache/
+*.py[cod]
+*.raw
+*.cir
+scripts/models/*.lib
+reference/*
+!reference/README.md
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+credentials*.json
+client_secret*.json
+hardware/procurement/private/

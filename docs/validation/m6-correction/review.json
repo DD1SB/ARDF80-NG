@@ -1,0 +1,35 @@
+{
+  "classification": "CONFIRMED BY CAD: native source/nominal fit; DESIGN ASSUMPTION: material, mass and prototype tolerances; TO BE VERIFIED ON PHYSICAL PROTOTYPE: grip, mating parts, battery thermal behaviour and RF performance",
+  "rejected_baseline": "a9f047f0354ad055fcf7e5d693e06740ade33d61: 90x100 PCB and broad 98x108x56 body",
+  "native_gui": "KiCad 10 PCB editor, schematic editor and reloaded latest 3D viewer opened without error dialogs; latest J10 annotation inspected in fresh CLI PDF export",
+  "board": "40x160x1.6mm, two layers, 178 footprints (174 schematic + four holes); locked direct RV1/RV3; off-board SW2 and passive J10",
+  "closed_grip": "OpenSCAD preview of cover and battery hatch closed: coherent long/narrow grip, two knobs on one +X shaft line, offset V/R on adjacent +Z face; editable source retained",
+  "cell": "18650 longitudinal F.Cu; native-height collision sweep zero for cell and cradle; thermal pad/retention are unqualified assumptions",
+  "mechanical_geometry": "Case corner-to-loop inner radius16.77mm, knob28.79mm, headphone plug9.76mm, USB plug15.07mm; headphone shroud-to-fork margin0.5mm needs mockup",
+  "individual_part_meshes": "OpenSCAD enclosure/lid/hatch/cradle/frame quadrant/splice STL: no errors or warnings, each Simple=yes; independently checked each STL surface is connected",
+  "assembly_render_note": "Combined rendered PNG reports expected non-manifold warning because inspection assembly has touching, multiple, independent bodies/envelopes. Assembly validated as CSG only; it is not a printable single-part STL. Individual part meshes are valid.",
+  "native_step": "KiCad STEP exported without warnings; imported all nine project-local component model instances as solid BREP bodies; local models are conservative manufacturer drawing envelopes",
+  "electrical_freeze": "Original M1-M5 values and pin nets checked against M5 XML; mechanical-only RV1 replacement and SW2 harness termination J10; corrected RV3 pad labels1/3 and4/6 without moving pads or altering schematic functions",
+  "erc": "0 errors /0 warnings /0 exclusions; no disabled checks",
+  "drc": "0 physical/placement /0 schematic parity /340 intentionally unconnected pads; zero routing/pours, no suppressed checks",
+  "reference": "Five paths/hashes match docs/validation/reference.sha256, read-only",
+  "no_routing": true,
+  "no_copper_pours": true,
+  "no_gerbers": true,
+  "remaining_routing_constraints": [
+    "paired short upper RF path to RV3 and QSD",
+    "quiet short VFO tank loop and separate clock returns",
+    "QSD sampling capacitor cluster",
+    "continuous protected B.Cu ground where feasible despite five backside LDO parts",
+    "audio/charger returns below baseband and RF",
+    "E input gate must remain very short"
+  ],
+  "physical_prototype_checks": [
+    "small-hand same-grip knob and V/R reach, rapidly rotating grip",
+    "headphone plug vs lower fork0.5mm nominal margin",
+    "purchased knob/pot/bushing and V/R connector/wire bend fit",
+    "battery retention, insulation, NTC pressure and charger thermal coupling",
+    "frame fork stiffness and foil gap",
+    "RF loading, self-interference and all frozen electrical qualifications"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "kicad_version": "10.0.6",
+  "erc_errors": 0,
+  "erc_warnings": 1,
+  "erc_intentional_warning": "RV1 captive off-board DC tuning pot, no footprint; board excluded",
+  "erc_exclusions": 0,
+  "disabled_erc_checks": 0,
+  "drc_physical_violations": 0,
+  "drc_schematic_parity_violations": 0,
+  "drc_unconnected_items": 340,
+  "unconnected_justification": "M6 intentionally has no copper routing; all are retained, not suppressed",
+  "drc_exclusions": 0,
+  "disabled_drc_checks": 0,
+  "board_footprints": 178,
+  "board_only_mounting_holes": 4,
+  "tracks": 0,
+  "vias": 0,
+  "copper_pours": 0,
+  "electrical_feature_freeze_preserved": true,
+  "schematic_changes": "J1 and J7 footprint metadata only; all values, MPNs and pin nets identical to M5",
+  "footprint_pad_pin_net_model_audit": "passed",
+  "earlier_calculations_rechecked": {
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "board_mm": [
+    90,
+    100,
+    1.6
+  ],
+  "case_mm": [
+    98,
+    108,
+    56
+  ],
+  "primary_cell": "insulated pre-tabbed 18650 pack",
+  "native_step_export": "passed without warnings; stock/local body envelope models",
+  "local_step_solid_import_audit": {
+    "RV3": 3,
+    "SW2": 3,
+    "CT1": 1,
+    "CT2": 1,
+    "L1": 1,
+    "D4": 1,
+    "U1": 1,
+    "SW1": 2,
+    "J7": 2
+  },
+  "mechanical_cad_validated_views": [
+    "assembly",
+    "enclosure",
+    "lid",
+    "hatch",
+    "cradle",
+    "frame_quadrant",
+    "splice"
+  ],
+  "reference_files_verified": 5,
+  "reference_unchanged": true,
+  "scope": "M6 floorplan/mechanical fit only; no fabrication output or receiver features added"
+}

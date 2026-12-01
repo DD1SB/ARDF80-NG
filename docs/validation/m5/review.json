@@ -1,0 +1,47 @@
+{
+  "date": "2026-10-08",
+  "kicad_version": "10.0.6",
+  "native_gui": {
+    "opened_root": true,
+    "all_six_sheets_listed": true,
+    "parse_or_missing_library_dialogs": false,
+    "editor_closed_without_saving": true
+  },
+  "pdf_review": [
+    "root",
+    "antenna / V-R",
+    "QSD / attenuation / I-Q preamps",
+    "audio / headphones"
+  ],
+  "native_pcbnew_review": {
+    "board_footprints": 0,
+    "board_tracks": 0,
+    "board_zones": 0,
+    "new_footprints_parsed": 3,
+    "note": "Installed Python binding emits three PROPERTY_ENUM diagnostics even on import alone; board/footprint parsers succeeded."
+  },
+  "integration_findings": [
+    "All old values and pins preserved except intentionally reserved J4.5/6 now used for injection.",
+    "RV3 directly PCB mounted; J6/J8 DNP and board excluded; no RF harness.",
+    "New V/R feed47ohm1206 limits initial contact current below66mA and resistor dissipation below0.20W.",
+    "Common mode, protected ground, DC returns, clock/sample order and AC-coupled headphones preserved.",
+    "Matched V/R can double the main input; main-chain budget halves, and sense-stage current/headroom has a separate field limit. The conditional1V/m pressed case passes all stages; larger fields can overload V/R before the main chain.",
+    "TI LDO nominal1uF recommendation versus0.47uF effective stability minimum clarified; actual capacitors unchanged."
+  ],
+  "electrical_feature_freeze": true,
+  "hardware_performance_unmeasured": true,
+  "reviewed_file_sha256": {
+    "hardware/kicad/01_power.kicad_sch": "b5dd7510cf7027f615cc49595b504a0538db1c14e42c2205e9a1d4c886d8db68",
+    "hardware/kicad/02_antenna_rf.kicad_sch": "7055d67119a9ca349bbab1266353bb77614b00fddaeefb31659f808b0b572983",
+    "hardware/kicad/03_vfo_clock.kicad_sch": "a1b0a7e7583f23d66c5ca0f1c90604640c8d578b4c5339324d9cf239b542616c",
+    "hardware/kicad/04_qsd_baseband.kicad_sch": "3a2bb710a0e614e4697f0aaf76e536f76807b72f553edd5c2dd1e5290fbd1d84",
+    "hardware/kicad/05_audio.kicad_sch": "435785888e25aef2b14071170bc01dd1caf1572b5fed1a74e90b34142b43d67a",
+    "hardware/kicad/ardf80-ng.kicad_sch": "368061455e6751227bb73820bd774594c47115599885ac39008817771c717218",
+    "hardware/kicad/ardf80-ng.pretty/C_Trimmer_Vishay_BFC280832659.kicad_mod": "c110778997dec06183323bbd72c60437031b1755ccd8b637fa5cc6b67792e675",
+    "hardware/kicad/ardf80-ng.pretty/D_Texas_DPY_X1SON_2.kicad_mod": "3cb1b242f46b1b6207aee1d40f9d44329568e39110f2a6d9f1cfa865ff8d7f3d",
+    "hardware/kicad/ardf80-ng.pretty/L_Coilcraft_1008CS.kicad_mod": "bd17a44c0a31a9a2efae02fcecc225b6ea8b021a1dd307f702099bf033dd8ef9",
+    "hardware/kicad/ardf80-ng.pretty/Potentiometer_Bourns_PDB182_K420K.kicad_mod": "2f830fe135e2588a9f69aec8ec1999f7b011624ca7b6cf9b5ffd79ba56755ffd",
+    "hardware/kicad/ardf80-ng.pretty/SW_E-Switch_TL2230.kicad_mod": "e1f173e3c970277667b5466e23abae1663c23f6830a1bff06e3e550ec6f454f5",
+    "hardware/kicad/ardf80-ng.kicad_pcb": "27451f2e92d2f03cc3a9c2cbc5f17356cb600e74759b451f43fcb2729d232d3e"
+  }
+}

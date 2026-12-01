@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "upper_critical_copper_unchanged": true,
+  "zones": [
+    {
+      "zone": "Clock corridor opposite-layer return",
+      "changed_polygons": 0
+    },
+    {
+      "zone": "Rev A lower analogue and charger return",
+      "changed_polygons": 31,
+      "change_bbox_native_mm": [
+        100.5005,
+        247.272388,
+        131.34051,
+        259.4995
+      ]
+    },
+    {
+      "zone": "Rev A protected receiver ground",
+      "changed_polygons": 16,
+      "change_bbox_native_mm": [
+        100.5005,
+        248.0495,
+        130.260222,
+        259.4995
+      ]
+    }
+  ]
+}

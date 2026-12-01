@@ -1,0 +1,64 @@
+{
+  "components": 178,
+  "purchase_quantity": 156,
+  "assembly_counts": {
+    "A SMT assembly candidate": 143,
+    "B manual board assembly": 12,
+    "C off-board/manual wiring": 1
+  },
+  "DNP": [
+    "J3",
+    "J5",
+    "J6",
+    "J8"
+  ],
+  "offboard_switch": "SW2 TL2230OAF140, no PCB footprint",
+  "metadata_only_corrections": [
+    "C48=U11 bypass",
+    "C49=U9 bypass",
+    "C50=U10 bypass"
+  ],
+  "passed": true,
+  "unrelated_BOM_rows_unchanged": true,
+  "authorized_substitution": {
+    "reference": "J7",
+    "old": {
+      "Reference": "J7",
+      "Quantity": "1",
+      "PurchaseQuantity": "1",
+      "Value": "SJ1-3533NG",
+      "Manufacturer": "Same Sky (formerly CUI Devices)",
+      "MPN": "SJ1-3533NG",
+      "Package": "Jack_3.5mm_SameSky_SJ1-3533NG_M6",
+      "Footprint": "ARDF80:Jack_3.5mm_SameSky_SJ1-3533NG_M6",
+      "Supplier": "",
+      "LCSC": "",
+      "Status": "Current catalogue",
+      "Fitted": "YES",
+      "DNP": "NO",
+      "OnBoard": "YES",
+      "AssemblyClass": "B manual board assembly",
+      "SubstitutionNotes": "Stereo TRS; TIP=HP_AC, RING=protectedGND, SLEEVE deliberately NC. Ordinary shared-sleeve 2x32ohm capsules in series64ohm. No jack power-switch function",
+      "Datasheet": "https://jp.sameskydevices.com/product/resource/sj1-353xng.pdf"
+    },
+    "new": {
+      "Reference": "J7",
+      "Quantity": "1",
+      "PurchaseQuantity": "1",
+      "Value": "PJ-324M0",
+      "Manufacturer": "XKB Connection",
+      "MPN": "PJ-324M0",
+      "Package": "Jack_3.5mm_XKB_PJ-324M0_Threaded",
+      "Footprint": "ARDF80:Jack_3.5mm_XKB_PJ-324M0_Threaded",
+      "Supplier": "LCSC",
+      "LCSC": "C2884986",
+      "Status": "Current catalogue",
+      "Fitted": "YES",
+      "DNP": "NO",
+      "OnBoard": "YES",
+      "AssemblyClass": "B manual board assembly",
+      "SubstitutionNotes": "PJ-324M0 verified: 5 TIP=HP_AC; 1 RING+bushing=protectedGND; 2 SLEEVE floating; 3/4 unused NC switches. Stereo 2x32ohm series64ohm. Keep grounded enclosure foil >=3mm from all jack/nut metal; TP4 sole foil bond.",
+      "Datasheet": "https://datasheet.lcsc.com/datasheet/pdf/eefa0619a0ce1477276391a20adcc6f1.pdf?productCode=C2884986"
+    }
+  }
+}

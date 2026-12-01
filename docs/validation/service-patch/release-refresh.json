@@ -1,0 +1,51 @@
+{
+  "PASS": true,
+  "board_sha256": "8e6645b1ab1099203801f46799a6de65da5f54c3f79893d2611969382424cca2",
+  "preserved_release_file_count": 22,
+  "preserved_release_files": {
+    "gerbers/ardf80-ng-B_Mask.gbs": "85809ae955d29bbec80f808ed38749c80767bbf8b7c36ba5e2f39450d47e62a2",
+    "gerbers/ardf80-ng-F_Mask.gts": "129cf81406b58206ec2233009bcdbef27f6af246af9af973446d00279c8ec2b9",
+    "gerbers/ardf80-ng-B_Cu.gbl": "aafe5212f385b2b04a73c8dc566ac7705b0bb8b52307f02edeee4e8758ad381f",
+    "gerbers/ardf80-ng-Edge_Cuts.gm1": "41da3ae7dbe9e17835c282bf7188c5d70d9cdad806c4122b24f281677ca7b0fa",
+    "gerbers/ardf80-ng-F_Cu.gtl": "8a885d27bb3bb22ee27459a9bd19b74ca94240bab60582888d022c0c197317e7",
+    "mechanical/ARDF80-NG_RevA.step": "af6e318e738d478e245ade8e2dcd984a3b75622a6e9c5595ecf3d28f98f4dde3",
+    "drill/ardf80-ng-NPTH.drl": "185cd8335324a94d891f2ef1bb00f122b8d28c561b1d53401b9e7ad55114d232",
+    "drill/ardf80-ng-NPTH-drl_map.pdf": "74ecaa3f7ffbcee52546adfe7bfab30665b0cefe95d20ff4ee8f35eb7080834e",
+    "drill/ardf80-ng-PTH.drl": "aea6c013d7551c91dff35a4970837a27ff9453f6a01c24e68cc4278e8c1210c6",
+    "drill/ardf80-ng-PTH-drl_map.pdf": "6e9c83ab95006beded7361f68ce6868e41281a8e9c7278200f79ca63101c66ed",
+    "assembly/ARDF80-NG_RevA_schematic.pdf": "c36d15e8c69ab812a4342568555e0c4a84bfe72c7fc210f1c6aefa3a8c9df094",
+    "position/CPL-SMT.csv": "1c5b8a6ea70e4236dbc3ebdeb22058db6a474c52a5e794c1d1a1d017b30d70f0",
+    "position/positions-all-fitted.csv": "b5a6a5cb43f7f95e50230dc28bed7193f7e571acb84ea2a95c539402c8c5fcfb",
+    "position/CPL_JLCPCB.csv": "bee9b9db9ff822f4169054a16db7cc12ee2712dc52c08b77f5073e771452661e",
+    "position/KiCad-native-positions.csv": "a307f6ccca29f0deae82a1a3caf3a5280c79266603967c320d5a55a1c62013fc",
+    "bom/BOM_JLCPCB.csv": "2e05d3603435759628c8275dc8a8143771c7b440e41acb1dd2cc34fd86ac10ab",
+    "bom/BOM_PROCUREMENT_REVA.csv": "8427486f34d1e1f2637e421184c3d2b2911cf4fb7bf26784fa0f0ea4cd53edd5",
+    "bom/KiCad-source-BOM.csv": "cdce3ec2c090780fb44b1d70f93cf9818e39d3fd348eeae68dadcd9c1b430246",
+    "bom/BOM_REVA.csv": "a2fbccf7670b349fc29bb5cefb95c93be22885a902faa9bd6df134a2e03fab7b",
+    "assembly/stencil/ardf80-ng-B_Paste.gbp": "bad5e15175fd6e18bcd9edb819372bda4cd714273ce54a3bb1f319f2571cba7e",
+    "assembly/stencil/ardf80-ng-job.gbrjob": "f4f382a976a6a57a96d049ce2e6361bc82d78a3a687d0d338f138f237762a6d2",
+    "assembly/stencil/ardf80-ng-F_Paste.gtp": "33e05340a2cb3075a5f011f3edc39f367853bbd36b63fe681eca716d3ed96bf2"
+  },
+  "regenerated": [
+    "F.SilkS Gerber",
+    "B.SilkS Gerber",
+    "Gerber ZIP",
+    "front/back assembly PDFs with service pages",
+    "service-labelling PDF",
+    "Silk/Fab review plots",
+    "current validation reports and hashes"
+  ],
+  "not_regenerated": [
+    "copper",
+    "mask",
+    "outline",
+    "drills",
+    "stencil",
+    "BOM",
+    "CPL",
+    "schematic PDF",
+    "STEP geometry"
+  ],
+  "prototype": true,
+  "hardware_validation_pending": true
+}

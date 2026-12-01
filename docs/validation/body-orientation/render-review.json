@@ -1,0 +1,44 @@
+{
+  "normal": {
+    "image": "normal.png",
+    "size_px": [
+      1920,
+      1080
+    ],
+    "sha256": "516b5cecd7df91d5dab54edb5754f57a2c0493685a1e946dedd8631fe1de3b72",
+    "image_review": "PASS",
+    "openscad_exit_code": 0,
+    "renderer": "OpenSCAD 2021.01 CGAL",
+    "reported_warning": "Object may not be a valid 2-manifold and may need repair!",
+    "disposition": "Combined inspection assembly with contacting bodies/debug volumes; not a printable single solid. Ten independent clearance checks have empty intersections without geometry warnings."
+  },
+  "debug": {
+    "image": "debug.png",
+    "size_px": [
+      1920,
+      1080
+    ],
+    "sha256": "5bd91a94d211f8ba9ca8f284c44a9defc1a7695498fc24fad818fd3096706c76",
+    "image_review": "PASS",
+    "openscad_exit_code": 0,
+    "renderer": "OpenSCAD 2021.01 CGAL",
+    "reported_warning": "Object may not be a valid 2-manifold and may need repair!",
+    "disposition": "Combined inspection assembly with contacting bodies/debug volumes; not a printable single solid. Ten independent clearance checks have empty intersections without geometry warnings."
+  },
+  "normal-open-side": {
+    "image": "normal-open-side.png",
+    "size_px": [
+      1920,
+      1009
+    ],
+    "sha256": "0d9e99c9ee8d5f5b8c6da0829b3b4decc5dd47383f27d8a78266eb0bb609d278",
+    "image_review": "PASS",
+    "renderer": "OpenSCAD GUI, cached CGAL render",
+    "camera_rotation_deg": [
+      34,
+      0,
+      301
+    ],
+    "model_saved_in_gui": false
+  }
+}

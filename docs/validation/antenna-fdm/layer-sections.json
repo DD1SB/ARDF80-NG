@@ -1,0 +1,77 @@
+{
+  "slicer_validation": "PENDING; geometric STL sections only",
+  "sections": [
+    {
+      "name": "first",
+      "source_stl": "build/antenna-reva-print/frame.stl",
+      "height_above_bed_mm": 0.1,
+      "closed_contours": 6,
+      "png": "layer-first.png",
+      "svg": "layer-first.svg"
+    },
+    {
+      "name": "lower",
+      "source_stl": "build/antenna-reva-print/frame.stl",
+      "height_above_bed_mm": 0.6,
+      "closed_contours": 6,
+      "png": "layer-lower.png",
+      "svg": "layer-lower.svg"
+    },
+    {
+      "name": "half",
+      "source_stl": "build/antenna-reva-print/frame.stl",
+      "height_above_bed_mm": 7.5,
+      "closed_contours": 8,
+      "png": "layer-half.png",
+      "svg": "layer-half.svg"
+    },
+    {
+      "name": "tray-floor",
+      "source_stl": "build/antenna-reva-print/frame.stl",
+      "height_above_bed_mm": 2.1,
+      "closed_contours": 8,
+      "png": "layer-tray-floor.png",
+      "svg": "layer-tray-floor.svg"
+    },
+    {
+      "name": "grooves",
+      "source_stl": "build/antenna-reva-print/frame.stl",
+      "height_above_bed_mm": 4.0,
+      "closed_contours": 8,
+      "png": "layer-grooves.png",
+      "svg": "layer-grooves.svg"
+    },
+    {
+      "name": "upper",
+      "source_stl": "build/antenna-reva-print/frame.stl",
+      "height_above_bed_mm": 14.95,
+      "closed_contours": 8,
+      "png": "layer-upper.png",
+      "svg": "layer-upper.svg"
+    },
+    {
+      "name": "cover-first",
+      "source_stl": "build/antenna-reva-print/insulating-cover.stl",
+      "height_above_bed_mm": 0.1,
+      "closed_contours": 2,
+      "png": "layer-cover-first.png",
+      "svg": "layer-cover-first.svg"
+    },
+    {
+      "name": "cover-lips",
+      "source_stl": "build/antenna-reva-print/insulating-cover.stl",
+      "height_above_bed_mm": 2.1,
+      "closed_contours": 4,
+      "png": "layer-cover-lips.png",
+      "svg": "layer-cover-lips.svg"
+    },
+    {
+      "name": "cover-upper",
+      "source_stl": "build/antenna-reva-print/insulating-cover.stl",
+      "height_above_bed_mm": 7.3,
+      "closed_contours": 4,
+      "png": "layer-cover-upper.png",
+      "svg": "layer-cover-upper.svg"
+    }
+  ]
+}

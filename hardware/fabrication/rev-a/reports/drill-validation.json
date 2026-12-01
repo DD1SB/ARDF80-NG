@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "PTH_holes": 364,
+  "NPTH_holes": 8,
+  "slots": {
+    "PTH": 9
+  },
+  "native_tool_diameter_count_and_centre_match": true,
+  "tools": [
+    {
+      "type": "NPTH",
+      "diameter_mm": 0.65,
+      "count": 2
+    },
+    {
+      "type": "NPTH",
+      "diameter_mm": 0.9,
+      "count": 2
+    },
+    {
+      "type": "NPTH",
+      "diameter_mm": 3.2,
+      "count": 4
+    },
+    {
+      "type": "PTH",
+      "diameter_mm": 0.3,
+      "count": 315
+    },
+    {
+      "type": "PTH",
+      "diameter_mm": 0.6,
+      "count": 4
+    },
+    {
+      "type": "PTH",
+      "diameter_mm": 0.75,
+      "count": 2
+    },
+    {
+      "type": "PTH",
+      "diameter_mm": 0.8,
+      "count": 6
+    },
+    {
+      "type": "PTH",
+      "diameter_mm": 1.0,
+      "count": 22
+    },
+    {
+      "type": "PTH",
+      "diameter_mm": 1.3,
+      "count": 6
+    },
+    {
+      "type": "PTH",
+      "diameter_mm": 1.6,
+      "count": 9
+    }
+  ],
+  "mounting_holes": "four3.2mm NPTH; isolated"
+}

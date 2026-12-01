@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "finished_plated_slots_match_native_and_drawing_envelope": true,
+  "slots": [
+    {
+      "pin": "1",
+      "centre_plot_mm": [
+        1.4500000000000028,
+        -154.6
+      ],
+      "finished_slot_mm": [
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "pin": "2",
+      "centre_plot_mm": [
+        9.349999999999994,
+        -149.1
+      ],
+      "finished_slot_mm": [
+        2.0,
+        1.0
+      ]
+    },
+    {
+      "pin": "3",
+      "centre_plot_mm": [
+        8.349999999999994,
+        -151.7
+      ],
+      "finished_slot_mm": [
+        2.0,
+        1.0
+      ]
+    },
+    {
+      "pin": "4",
+      "centre_plot_mm": [
+        12.75,
+        -158.39999999999998
+      ],
+      "finished_slot_mm": [
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "pin": "5",
+      "centre_plot_mm": [
+        3.950000000000003,
+        -158.89999999999998
+      ],
+      "finished_slot_mm": [
+        2.0,
+        1.0
+      ]
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Design definition v0.1
 
+This engineering record follows the original design brief through the Rev-A electrical freeze. The [project overview](../README.md) lists current development targets alongside implemented behaviour. The [antenna guide](ANTENNA_REVA.md) defines the current mechanical build.
+
 Milestones 1–5 implement the complete schematic from tuned-loop coupling and clocked QSD through differential amplification, fixed image rejection, one-knob attenuation, headphones and momentary V/R sense. Power circuitry and VFO/clock circuitry are preserved; M6 corrects mechanical control/connector metadata and RV3 pad numbering, with one passive panel-switch termination; M5 extends the reserved antenna winding contacts. M4 extends the QSD sheet at its RF input and raw outputs without changing existing core values or sampling assignments. See [MILESTONE_5.md](MILESTONE_5.md) for the final electrical freeze, [MILESTONE_4.md](MILESTONE_4.md) for baseband/audio, calculations and hardware qualification items, [MILESTONE_3.md](MILESTONE_3.md) for the clock, [MILESTONE_2.md](MILESTONE_2.md) for loop/QSD assumptions, and [MILESTONE_1.md](MILESTONE_1.md) for power. [M6](MILESTONE_6.md) implements the in-loop mechanical envelope and PCB placement; M7A/M7B complete routing and M7C releases a hardware-validation prototype. There are no additional receiver features planned before prototype qualification.
 
 ## 1. Reference target

@@ -1,0 +1,31 @@
+{
+  "kicad_version": "10.0.6",
+  "erc_errors": 0,
+  "erc_warnings": 3,
+  "intentional_warnings": [
+    "RV1 external tuning pot",
+    "RV3A external RF gang",
+    "RV3B external AF gang"
+  ],
+  "erc_exclusions": 0,
+  "disabled_erc_checks": 0,
+  "schematic_sheets": 6,
+  "components_including_test_pads_and_external_pots": 155,
+  "m4_components": 50,
+  "preserved_files": [
+    "01_power.kicad_sch",
+    "02_antenna_rf.kicad_sch",
+    "03_vfo_clock.kicad_sch",
+    "ardf80-ng.kicad_pcb",
+    "ardf80-ng.kicad_sym",
+    "ardf80-m3.kicad_sym"
+  ],
+  "m2_core_components_values_unchanged": true,
+  "m2_input_extension": "U4.7 / R15.1 now RX_ATT_P, downstream of inserted RV3 RF divider; all other old pins unchanged",
+  "raw_qsd_loading": "only four OPA2320 MOS inputs added; QSD_VCM untouched",
+  "reference_files_verified": 5,
+  "reference_unchanged": true,
+  "footprint_pin_audit": "all board components passed; both external pot harness pin orders checked",
+  "rejection_envelope_min_db": 10.207861911929514,
+  "scope": "M4 only; no V/R, AGC, routing or mechanical implementation"
+}

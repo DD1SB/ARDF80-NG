@@ -1,0 +1,28 @@
+ERC report (2026-10-08T08:54:01, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Potentiometer*)
+    ; warning
+    @(60.96 mm, 234.95 mm): Symbol RV3 [R_Potentiometer_Dual_Separate]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Potentiometer*)
+    ; warning
+    @(50.80 mm, 167.64 mm): Symbol RV1 [R_Potentiometer]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Potentiometer*)
+    ; warning
+    @(307.34 mm, 163.83 mm): Symbol RV3 [R_Potentiometer_Dual_Separate]
+
+***** Sheet /01 Power/
+
+***** Sheet /02 Tuned loop / RF/
+
+***** Sheet /03 Analog VFO / quadrature clock/
+
+***** Sheet /04 QSD / attenuation / I-Q preamp/
+
+***** Sheet /05 Fixed phasing / audio / headphone/
+
+ ** ERC messages: 3  Errors 0  Warnings 3
+
+ ** Ignored checks:
+    - None

@@ -1,0 +1,1962 @@
+[
+  {
+    "reference": "C1",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C10",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C11",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C12",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C13",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C14",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C15",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C16",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C17",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C18",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C19",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C2",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C20",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C21",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C22",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C23",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C24",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C25",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C26",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C27",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C28",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C29",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C3",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C30",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C31",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C32",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C33",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C34",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C35",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C36",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C37",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C38",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C39",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C4",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C40",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C41",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C42",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C43",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C44",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C45",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C46",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C47",
+    "footprint": "Capacitor_SMD:CP_Elec_6.3x5.4_Nichicon",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C48",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C49",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C5",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C50",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C51",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C52",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C53",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C54",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C55",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C6",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C7",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C8",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "C9",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "CT1",
+    "footprint": "ARDF80:C_Trimmer_Vishay_BFC280832659",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": [
+      [
+        1.3,
+        1.3
+      ]
+    ]
+  },
+  {
+    "reference": "CT2",
+    "footprint": "ARDF80:C_Trimmer_Vishay_BFC280832659",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": [
+      [
+        1.3,
+        1.3
+      ]
+    ]
+  },
+  {
+    "reference": "D1",
+    "footprint": "LED_SMD:LED_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "D2",
+    "footprint": "LED_SMD:LED_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "D3",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "D4",
+    "footprint": "ARDF80:D_Texas_DPY_X1SON_2",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "H1",
+    "footprint": "MountingHole:MountingHole_3.2mm_M3",
+    "models_exist": true,
+    "pad_numbers": [],
+    "drills_mm": [
+      [
+        3.2,
+        3.2
+      ]
+    ]
+  },
+  {
+    "reference": "H2",
+    "footprint": "MountingHole:MountingHole_3.2mm_M3",
+    "models_exist": true,
+    "pad_numbers": [],
+    "drills_mm": [
+      [
+        3.2,
+        3.2
+      ]
+    ]
+  },
+  {
+    "reference": "H3",
+    "footprint": "MountingHole:MountingHole_3.2mm_M3",
+    "models_exist": true,
+    "pad_numbers": [],
+    "drills_mm": [
+      [
+        3.2,
+        3.2
+      ]
+    ]
+  },
+  {
+    "reference": "H4",
+    "footprint": "MountingHole:MountingHole_3.2mm_M3",
+    "models_exist": true,
+    "pad_numbers": [],
+    "drills_mm": [
+      [
+        3.2,
+        3.2
+      ]
+    ]
+  },
+  {
+    "reference": "J1",
+    "footprint": "ARDF80:USB_C_Receptacle_GCT_USB4105_M6",
+    "models_exist": true,
+    "pad_numbers": [
+      "A1",
+      "A12",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8",
+      "A9",
+      "B1",
+      "B12",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B9",
+      "SH"
+    ],
+    "drills_mm": [
+      [
+        0.6,
+        1.4
+      ],
+      [
+        0.6,
+        1.7
+      ],
+      [
+        0.65,
+        0.65
+      ]
+    ]
+  },
+  {
+    "reference": "J10",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "drills_mm": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "reference": "J2",
+    "footprint": "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": [
+      [
+        0.75,
+        0.75
+      ]
+    ]
+  },
+  {
+    "reference": "J3",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "drills_mm": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "reference": "J4",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "drills_mm": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "reference": "J7",
+    "footprint": "ARDF80:Jack_3.5mm_SameSky_SJ1-3533NG_M6",
+    "models_exist": true,
+    "pad_numbers": [
+      "R",
+      "S",
+      "T"
+    ],
+    "drills_mm": [
+      [
+        2.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "reference": "J9",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "reference": "L1",
+    "footprint": "ARDF80:L_Coilcraft_1008CS",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "Q1",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "Q2",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "Q3",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "Q4",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "Q5",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R1",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R10",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R11",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R12",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R13",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R14",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R15",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R16",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R17",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R18",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R19",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R2",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R20",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R21",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R22",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R23",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R24",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R25",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R26",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R27",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R28",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R29",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R3",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R30",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R31",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R32",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R33",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R34",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R35",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R36",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R37",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R38",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R39",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R4",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R40",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R41",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R42",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R43",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R44",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R45",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R46",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R47",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R48",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R49",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R5",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R50",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R51",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R52",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R53",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R54",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R55",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R56",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R57",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R58",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R59",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R6",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R60",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R61",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R62",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R63",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R64",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R65",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R7",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R8",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "R9",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "RT1",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "RV1",
+    "footprint": "ARDF80:Potentiometer_Bourns_PDB181_K420K",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "drills_mm": [
+      [
+        1.6,
+        1.6
+      ]
+    ]
+  },
+  {
+    "reference": "RV2",
+    "footprint": "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "drills_mm": [
+      [
+        0.8,
+        0.8
+      ]
+    ]
+  },
+  {
+    "reference": "RV3",
+    "footprint": "ARDF80:Potentiometer_Bourns_PDB182_K420K",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "drills_mm": [
+      [
+        1.6,
+        1.6
+      ]
+    ]
+  },
+  {
+    "reference": "RV4",
+    "footprint": "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "drills_mm": [
+      [
+        0.8,
+        0.8
+      ]
+    ]
+  },
+  {
+    "reference": "SW1",
+    "footprint": "Button_Switch_SMD:SW_SPDT_CK_JS102011SAQN",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "drills_mm": [
+      [
+        0.9,
+        0.9
+      ]
+    ]
+  },
+  {
+    "reference": "TP1",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP10",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP11",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP12",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP13",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP14",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP15",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP16",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP17",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP18",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP2",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP3",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP4",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP5",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP6",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP7",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP8",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "TP9",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "U1",
+    "footprint": "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "U10",
+    "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "U11",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "U2",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "U3",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "U4",
+    "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "U5",
+    "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "U6",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "U7",
+    "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "U8",
+    "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "drills_mm": []
+  },
+  {
+    "reference": "U9",
+    "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "models_exist": true,
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "drills_mm": []
+  }
+]

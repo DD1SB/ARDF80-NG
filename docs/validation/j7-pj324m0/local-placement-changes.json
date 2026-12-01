@@ -1,0 +1,15 @@
+[
+  {
+    "reference": "J7",
+    "old_xy_mm": [
+      1.7000000000000028,
+      155.5
+    ],
+    "new_xy_mm": [
+      -0.25,
+      154.3
+    ],
+    "old_rotation_deg": 90.0,
+    "new_rotation_deg": 0.0
+  }
+]

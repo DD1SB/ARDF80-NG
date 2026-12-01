@@ -1,0 +1,5 @@
+# Return paths after J7 substitution
+
+Only the last HP_AC connection is replaced by three0.30 mm front tracks; no vias or upstream amplifier/load components change. New pin1 ring/bushing lands in the existing lower/audio protected ground fill. Headphone current remains in the lower/audio region. Both ground fills adapt locally to five new pads; zone boundaries, thermal settings, all72 ground vias and five RF/VFO keepouts remain unchanged. ground-polygons.json independently finds one connected ground component and zero floating islands.
+
+Raw cell negative remains J2.2/Q1.1/U2.6/C4.2 only, separated from protected ground. USB shells and TP4 remain protected ground. No new return, clock/supply trace or ground-domain bridge is introduced; the original M7C whole-board return review remains applicable. Sleeve pin2 and unused switch pins3/4 have isolated lands without copper connections. Off-board enclosure foil must avoid every jack surface/retaining metal by at least3 mm, despite the grounded bushing; only TP4 deliberately bonds enclosure foil.
