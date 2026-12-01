@@ -1,0 +1,17 @@
+Ref,Function,Candidate,Package,Note,Block
+J1,USB-C receptacle,TYPE-C 16PIN 2MD(073),existing FoxIdent part,reuse if stock exists,Power
+U1,Li-ion charger,TP4056,SOIC-8 / proven footprint,reuse proven topology,Power
+U2,1S protection controller,DW01A,SOT-23-6,reuse proven topology,Power
+Q1,dual protection MOSFET,FS8205A,TSSOP-8/SOP-8 family; verify exact existing footprint,reuse proven topology,Power
+U3,low-noise 3.0 V LDO,TPS7A2030PDBVR,SOT-23-5,new receiver regulator,Power
+U4,QSD switch,SN74CBTLV3253D or PW,SOIC-16 preferred for hand build; TSSOP-16 acceptable,ACTIVE; 3.3-V family,QSD
+U5,quadrature divider,74HC74D,SO14,current standard logic,Clock
+U6,unbuffered VFO inverter,"74HCU04D,653",SO14,current standard logic,VFO
+U7,I/Q baseband dual op amp,OPA2320AID,SOIC-8,ACTIVE; 1.8-5.5 V,Baseband
+U8,audio/filter dual op amp,TS912IDT,SO-8,ACTIVE / volume production; 2.7-16 V,Audio
+Q2,sense JFET,MMBFJ202,SOT-23,ACTIVE; broad distributor stock,Sense
+"R_CC1,R_CC2",USB-C Rd,5.1 kΩ 1%,0805,existing value,Power
+R_PROG,TP4056 programming resistor,3.3 kΩ 1%,0805,~0.36 A charge target,Power
+C_IN_LDO,LDO input,4.7 µF + 100 nF,0805/1206,close to LDO,Power
+C_OUT_LDO,LDO output,4.7 µF + 100 nF,0805/1206,close to LDO,Power
+C_SAMP1..4,QSD sampling capacitors,270 nF initial,0805/1206,provide 220/330 nF easy rework option,QSD
