@@ -75,7 +75,7 @@
   )
   (fp_text user "R1 / RF"
     (at 0 -1.8 0)
-    (layer "F.SilkS")
+    (layer "F.Fab")
     (uuid "2c52a230-e56c-5cd4-a12f-f6509c126a44")
     (effects
       (font
@@ -86,7 +86,7 @@
   )
   (fp_text user "R2 / AF"
     (at 0 8.6 0)
-    (layer "F.SilkS")
+    (layer "F.Fab")
     (uuid "b6877b5b-d31d-5d39-9a71-7fc615b789e1")
     (effects
       (font
@@ -137,4 +137,7 @@
     (layers "*.Cu" "*.Mask")
     (uuid "5d4badc2-6991-597f-ad77-d6ae27cf556b")
   )
+
+ (model "${KIPRJMOD}/ardf80-ng.3dshapes/Potentiometer_Bourns_PDB182_K420K.step"
+  (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

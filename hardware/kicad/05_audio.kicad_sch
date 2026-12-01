@@ -8358,7 +8358,7 @@
         )
       )
     )
-    (property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3533NG_Horizontal"
+    (property "Footprint" "ARDF80:Jack_3.5mm_SameSky_SJ1-3533NG_M6"
       (at 396.24 195.58 180)
       (effects
         (font

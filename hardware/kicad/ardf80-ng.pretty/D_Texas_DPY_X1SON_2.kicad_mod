@@ -65,4 +65,7 @@
     (roundrect_rratio 0.166667)
     (uuid "713784ac-bf52-5a00-88ec-200b9fd3dcb6")
   )
+
+ (model "${KIPRJMOD}/ardf80-ng.3dshapes/D_Texas_DPY_X1SON_2.step"
+  (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

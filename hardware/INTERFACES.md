@@ -1,8 +1,8 @@
-# Block interfaces — through Milestone 5
+# Block interfaces — through Milestone 6
 
 ## Sheet plan for KiCad
 
-All six native sheets exist under `hardware/kicad/`. `01_power` remains unchanged from M1. `02_antenna_rf` retains M2 loop/tuning/coupling and adds M5 E-antenna, momentary V/R and reserved-winding injection. `03_vfo_clock` implements the analog VFO, buffer and Johnson divider and is unchanged from M3. `04_qsd_baseband` retains the passive QSD and adds one RF attenuation gang plus high-impedance differential preamplifiers. `05_audio` implements fixed phasing, summing/filtering, the ganged AF attenuation, reference and headphones. M5 completes V/R direction sense. No routing or mechanics is implemented; receiver features are frozen.
+All six native sheets exist under `hardware/kicad/`. `01_power` circuitry remains unchanged from M1; M6 updates J1 footprint metadata. `02_antenna_rf` retains M2 loop/tuning/coupling and adds M5 E-antenna, momentary V/R and reserved-winding injection. `03_vfo_clock` implements the analog VFO, buffer and Johnson divider and is unchanged from M3. `04_qsd_baseband` retains the passive QSD and adds one RF attenuation gang plus high-impedance differential preamplifiers. `05_audio` implements fixed phasing, summing/filtering, the ganged AF attenuation, reference and headphones. M5 completes V/R direction sense. M6 implements the in-loop mechanical envelope and PCB placement without routing; receiver features are frozen.
 
 - `ardf80-ng.kicad_sch` — root hierarchy / title / inter-sheet nets
 - `01_power.kicad_sch`
@@ -71,7 +71,7 @@ SW2 is a physical DPDT momentary button on sheet02; no `SENSE_SW` voltage interf
 ## Mechanical external connections
 
 - J_USB: USB-C charge input
-- J_BATT: 1S cell / holder connection (or solder pads depending final mechanical design)
+- J_BATT: insulated pre-tabbed 1S18650 pack, keyed JST-PH; rear service hatch
 - J_LOOP: J4, external W1/W_RX and gapped shield; W_VR injection at pins5/6
 - J_SENSE: E-field whip connection
 - J_HP: 3.5 mm stereo headphone jack, capsules intended in series where practical
@@ -88,7 +88,7 @@ M1 concrete references are **J1 = J_USB** and **J2 = J_BATT**. J1 is GCT USB4105
 | 7 | Gapped electrostatic shield | `BATT_PROT_N`, single-point connection |
 | 8 | Spare | NC |
 
-The shield MUST have a gap; never connect it into a shorted turn. Never connect shield or test ground to `BATT_RAW_N`. Mechanical frame, wire diameter, winding placement and cable geometry remain unimplemented.
+The shield MUST have a gap; never connect it into a shorted turn. Never connect shield or test ground to `BATT_RAW_N`. M6 defines indexed frame grooves, shield gap, winding/foil positions and a ≤80 mm paired harness through the left strut. Physical L/Q remain unmeasured.
 
 ## Implemented M3 clock and tuning interface
 
@@ -104,7 +104,7 @@ The shield MUST have a gap; never connect it into a shorted turn. Never connect 
 | `QSD_S1`, TP6 | R30 output; existing QSD pin 2, 3.500–3.620 MHz / 50%, quadrature |
 | `BATT_PROT_N`, TP12 | Continuous protected ground for every M3 return/test |
 
-J5 is a Harwin M20-9990346 or equivalent 1×3 / 2.54 mm header for **external RV1**. Pin 1 goes to RV1's CCW terminal 1 (`TUNE_FLOOR`), pin 2 to wiper 2 (`TUNE_WIPER`), pin 3 to CW terminal 3 (`VFO_3V`). There is **no ground pin on J5**. Use a 10 kΩ linear pot; CW raises receive frequency. RV1 is included in purchasing BOM but excluded from board, with no footprint pending mechanical design. Keep this harness at DC and away from RF/clock traces.
+J5 is a Harwin M20-9990346 or equivalent 1×3 / 2.54 mm header for **external RV1**. Pin 1 goes to RV1's CCW terminal 1 (`TUNE_FLOOR`), pin 2 to wiper 2 (`TUNE_WIPER`), pin 3 to CW terminal 3 (`VFO_3V`). There is **no ground pin on J5**. Use a 10 kΩ linear pot; CW raises receive frequency. RV1 is included in purchasing BOM but excluded from board, with no PCB footprint; M6 defines its captive rear-mount panel carrier and ≤30 mm DC harness. Keep this harness at DC and away from RF/clock traces.
 
 CT2 sets the fully-CW high endpoint; RV2 sets the fully-CCW low endpoint/span. These are the two frequency alignment controls; M5 adds one internal V/R balance trimmer RV4. There is no digital tuning control or additional operator knob. All U5 asynchronous controls are tied HIGH; its two clocks share TP13's master net. Use existing TP5/TP6 for S0/S1, not duplicate pads. The required progression stays **S1,S0=00→01→11→10**; absolute startup phase is arbitrary.
 
@@ -135,7 +135,7 @@ The modeled 1 kHz level reductions are about 11.6/21.7/43.5/66.0/76.8 dB at 90/7
 | R, ring | `BATT_PROT_N` | Capsule-series return |
 | S, sleeve | Explicit NC | Headphones' internal shared junction connects capsules in series |
 
-Use ordinary passive stereo headphones approximately 2×32 Ω, shared sleeve; their effective series load is 64 Ω. Electrical polarity between capsules is opposite. No DC is intentionally supplied to them. The design driver allowance is 0.8 V peak into 111 Ω total, about 1.66 mW delivered to the pair; power/distortion/stability and plug transients must be measured. There is no extra user volume control. V/R is implemented in sheet02. No PCB/mechanical work is implemented.
+Use ordinary passive stereo headphones approximately 2×32 Ω, shared sleeve; their effective series load is 64 Ω. Electrical polarity between capsules is opposite. No DC is intentionally supplied to them. The design driver allowance is 0.8 V peak into 111 Ω total, about 1.66 mW delivered to the pair; power/distortion/stability and plug transients must be measured. There is no extra user volume control. V/R is implemented in sheet02. M6 adds PCB placement and mechanical fit interfaces, without copper routing.
 
 ## Implemented M5 E-antenna and injection interface
 
@@ -153,4 +153,18 @@ Use ordinary passive stereo headphones approximately 2×32 Ω, shared sleeve; th
 
 Dots: W1 start=J4.1 and W_VR start=J4.5, same winding circulation viewed from the same face. Reverse only J4.5/J4.6 if the intended front/rear sense reverses. W_RX/QSD/clock mapping remains unchanged. Align CT1 in normal magnetic mode with all windings fitted, then RV4 for rear audio minimum while holding the button in a distant stable transmitter field. Whip/counterpoise and operator/environment affect amplitude/phase; actual rear-null depth is unmeasured.
 
-The former one-turn auxiliary suggestion is replaced by the calculated three-turn M5 electrical requirement; frame/winding geometry and mechanical antenna construction remain deferred. Full device-spread, phase/loading/current assumptions and complete receiver qualification questions are in [MILESTONE_5.md](../docs/MILESTONE_5.md). No further receiver feature is planned before prototype hardware.
+The former one-turn auxiliary suggestion is replaced by the calculated three-turn M5 electrical requirement; M6 defines the frame/winding geometry concept; construction and RF qualification remain physical-prototype work. Full device-spread, phase/loading/current assumptions and complete receiver qualification questions are in [MILESTONE_5.md](../docs/MILESTONE_5.md). No further receiver feature is planned before prototype hardware.
+
+## M6 physical interfaces (PCB mm from top-left)
+
+- PCB90 ×100 ×1.6 mm, two layers, origin(100,100); four locked3.2 mm mounting holes at(4,4),(86,4),(4,96),(86,96). No copper routing/pours.
+- RV3(22,3.8), upper-edge shaft, directly PCB mounted; RF gang1/2/3, AF4/5/6 unchanged. Body/tab/shaft reserve verified against Bourns drawing. J6/J8 stay DNP/off-board; no RF harness.
+- RV1 original bushingless rear-mount pot in captive carrier, axis mechanicalX=+23/Z=12.5; J5(57,10), ≤30 mm DC wires; no ground on J5.
+- SW2(52,22), nonconductive front-lid plunger; J7(1.7,80), 90°/left insertion; J1(76,96.2), bottom insertion; SW1(35,98), recessed bottom service slide.
+- J2(67,74) and RT1(45,50) on B.Cu; insulated pre-tabbed18650 pack centre behind PCB; no spring contacts, no raw can/protected-ground contact.
+- J4(5,16): paired W1/W_RX/W_VR, shield return, ≤80 mm through left strut to160° frame comb. Grooves rear→front:1–6 W1,7 W_RX,8–10 W_VR. Dots/pins unchanged.
+- J9(45,7): ≤20 mm E-input lead to insulated whip base at mechanical(0,54,18); flexible210 mm whip assumption.
+- CT1(8,36), CT2(77,24), RV2 actual screw(64.955,25.15), RV4 actual screw(46.955,39.15): Ø5 mm front alignment access, removable insulating plugs.
+- Existing TP4(58,92): single short removable protected-ground lead to **enclosure** copper foil. Loop foil has its separate **6 mm deliberate gap at90°** and one J4.7 return; do not bridge it through case/struts/fasteners.
+
+Case98 ×108 ×56 mm is centred inside219.6 mm mean-winding /228 mm outer frame. Full coordinate conventions, drawing sources, plug/body envelopes, service provisions, and routing constraints are in [MILESTONE_6.md](../docs/MILESTONE_6.md). Mechanical dimensions and antenna effects require physical-prototype verification; no changed pin assignment or new electronic feature is implied.

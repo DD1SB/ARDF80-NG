@@ -91,4 +91,5 @@
     (options "")
     (descr "Standard KiCad library")
   )
+ (lib (name "MountingHole") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/MountingHole.pretty") (options "") (descr "Standard mechanical NPTH"))
 )

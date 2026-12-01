@@ -1,0 +1,22 @@
+Item,Quantity,Selection,Envelope_or_material,Assembly_notes,Classification
+Cell pack,1,Molicel INR-18650-P30B pre-tabbed insulated pack,18.8x65.5mm reserve;3000mAh,Qualified assembler/factory tabs; insulated raw can; JST-PH correctly polarised; no spring contacts,DESIGN ASSUMPTION / cell drawing CONFIRMED
+Pack plug,1,JST PHR-2 with SPH-002T-P0.5S contacts,2mm pitch,Correctly crimp and verify J2.1 positive /J2.2 raw negative before mating,CONFIRMED interface
+Enclosure body + lid + hatch,1 set,Editable receiver-envelope.scad,PETG or ASA;98x108x56mm,Nonconductive;2.5mm general walls;removable covers;not production cosmetics,DESIGN ASSUMPTION
+Loop frame,4 quarters,Indexed grooves and ribs in receiver-envelope.scad,PETG or ASA;228mm OD;18mm depth,Join and index before winding;no conductive filament,DESIGN ASSUMPTION
+Frame splices,4,Curved inner splice in receiver-envelope.scad,10x24x13.2mm allowance,Two insulating3mm dowels and two nylonM3 clamps per joint;fit coupon required,DESIGN ASSUMPTION
+Dowels,8,3mm nylon registration dowel,3.4mm receiving holes,Insulating;confirm FDM registration <=0.3mm,DESIGN ASSUMPTION
+Frame screws/nuts,8 sets,Nylon M3,Trim tails to clear coil and avoid snagging,No foil bridge or linked metal hardware,DESIGN ASSUMPTION
+Case screws/nuts,4 sets,M3x55 with captiveM3 nuts,3.6mm case holes /3.2mm PCB holes,Four shared cover/PCB axes;insulate shield near hardware,DESIGN ASSUMPTION
+Hatch screws/nuts,4 sets,M3x10 with captiveM3 nuts,Independent rear hatch,Cell service without removing winding,DESIGN ASSUMPTION
+Cradle screws/nuts,2 sets,M3x10 with captiveM3 nuts,Rear hatch axesX+/-17 Y0,Insulating gap pad and no can contact,DESIGN ASSUMPTION
+Battery cradle + retainers,1 set,Editable cradle envelope,PETG;25x76x23mm bay,Insulated end padding;retention caps;strain relieved lead,DESIGN ASSUMPTION
+NTC thermal pad,1,Soft thermally conductive electrically insulating pad,1.5mm nominal /1.1mm compressed;4x4mm patch,No graphite/metal conductor;qualification of trip thresholds and lag required,DESIGN ASSUMPTION
+Knobs,2,6mm bore clamp/set-screw type,Max18mm OD x12mm length,Compatible with6mm18toothRV3 and6mm40toothRV1;check purchased part fit,DESIGN ASSUMPTION
+RV1 carrier,1,Captive two-piece rear-mount carrier,14.4x9.8x14.4mm reserve,No bushing on original PTV09A-4020U-B103;fastening/printed socket fit requires mockup,DESIGN ASSUMPTION
+VR plunger,1,Nonconductive removable extension,10mm diameter;topZ27.5,No rest preload;trim length for actual momentary switch,DESIGN ASSUMPTION
+Loop wire,Approximately8m,Enamelled copper,About0.5mm bare;finishedOD<=0.6mm,6W1 +1W_RX +3W_VR;grooves rear to front;starts/polarity per interfaces,DESIGN ASSUMPTION
+Loop insulating covers,1 set,Removable sleeve/quarter clips,Nonconductive0.8mm radial sleeve atR110.4..111.2,Keep foil off enamelled wire;fit mockup needed,DESIGN ASSUMPTION
+Loop shield foil,Approximately0.70m,Copper foil,0.05mm thickness x14mm width,Deliberate6mm gap at90deg;singleJ4.7 ground;never overlap gap,DESIGN ASSUMPTION
+Enclosure shield,1 set,Adhesive copper foil + insulating battery lining,Inside plastic case,Removable singleTP4 protected-ground lead;never contact raw can;separate from gapped loop foil,DESIGN ASSUMPTION
+Electric antenna,1,Insulated flexible whip,210mm x about1.5mm envelope,Short<=20mm feed at top;Z18 ahead of loop;actual effective height unmeasured,DESIGN ASSUMPTION
+Alignment plugs,4,Removable insulating plugs,5mm access holes,CT1 CT2 RV2 RV4 only;test pads remain internal,DESIGN ASSUMPTION
