@@ -1,6 +1,6 @@
 # Power block — implemented Milestone 1
 
-The complete circuit is `hardware/kicad/01_power.kicad_sch`, byte-for-byte unchanged through M4. The historical M1 purchasing list is [BOM_M1.csv](../hardware/BOM_M1.csv); [BOM_M4.csv](../hardware/BOM_M4.csv) includes the current complete project. M2 powers U4/local bypass from `3V0_A`; M3 powers its buffer/divider from `3V0_CLK` and adds a local 10 Ω / 10 µF / 100 nF quiet VFO feed. M4 powers the baseband/audio/reference chain from `3V0_A` with bypassing at every IC. No second regulator is added. The native PCB is empty: layout requirements below describe later work, not existing copper. See [MILESTONE_3.md](MILESTONE_3.md) for the 5–10 mA M3 allowance and [MILESTONE_4.md](MILESTONE_4.md) for M4's approximately 8.4 mA typical idle estimate, 12 mA idle allowance plus approximately 3 mA signal-dependent allowance. These are additional loads, not measured battery-life figures.
+The complete circuit is `hardware/kicad/01_power.kicad_sch`, byte-for-byte unchanged through M5. The historical M1 purchasing list is [BOM_M1.csv](../hardware/BOM_M1.csv); [BOM_M5.csv](../hardware/BOM_M5.csv) includes the current complete project. M2 powers U4/local bypass from `3V0_A`; M3 powers its buffer/divider from `3V0_CLK` and adds a local 10 Ω / 10 µF / 100 nF quiet VFO feed. M4 powers the baseband/audio/reference chain from `3V0_A` with bypassing at every IC. M5 adds a button-switched 47 Ω /10 µF /100 nF V/R branch from `3V0_A`, with no intentional steady released-mode load. No second regulator is added. The native PCB is empty: layout requirements below describe later work, not existing copper. See [MILESTONE_3.md](MILESTONE_3.md) for the 5–10 mA M3 allowance and [MILESTONE_4.md](MILESTONE_4.md) for M4's approximately 8.4 mA typical idle estimate, 12 mA idle allowance plus approximately 3 mA signal-dependent allowance. These are additional loads, not measured battery-life figures.
 
 ## Architecture
 
@@ -81,9 +81,9 @@ The ratio is approximately **0.640 at 25 °C**. Applying nominal 80%/45% TEMP li
 
 ## Low-noise receiver supply and separation
 
-U3 is **Texas Instruments TPS7A2030PDBVR**, fixed 3.0 V, SOT-23-5 DBV. VIN/pin 1 and EN/pin 3 use BATT_SW; GND/pin 2 uses BATT_PROT_N; pin 4 NC remains unconnected; OUT/pin 5 is 3V0_RX. C5/C6 at the input and C7/C8 at the output each provide **4.7 µF + 100 nF**. The [TI datasheet](https://www.ti.com/lit/ds/symlink/tps7a20.pdf) specifies 300 mA maximum output and at least 0.47 µF effective output capacitance for stability; account for ceramic DC bias and thermal limits.
+U3 is **Texas Instruments TPS7A2030PDBVR**, fixed 3.0 V, SOT-23-5 DBV. VIN/pin 1 and EN/pin 3 use BATT_SW; GND/pin 2 uses BATT_PROT_N; pin 4 NC remains unconnected; OUT/pin 5 is 3V0_RX. C5/C6 at the input and C7/C8 at the output each provide **4.7 µF + 100 nF**. The [TI datasheet](https://www.ti.com/lit/ds/symlink/tps7a20.pdf) specifies 300 mA maximum output and **1 µF nominal output capacitance** in its recommended operating table; the stability footnote requires **at least 0.47 µF effective output capacitance** (Rev. H, July 2024); account for ceramic DC bias and thermal limits.
 
-Regulation is lost as the cell approaches LDO dropout; DW01A cutoff does not guarantee 3.0 V. The later load budget must fit U3 and SW1's **0.3 A at 6 V** rating. No buck, boost, secondary LDO or other receiver conversion is present.
+Regulation is lost as the cell approaches LDO dropout; DW01A cutoff does not guarantee 3.0 V. The M5 conservative approximately 37 mA design allowance fits U3 and SW1's **0.3 A at 6 V** rating. No buck, boost, secondary LDO or other receiver conversion is present.
 
 R10/R11 are fitted **0 Ω in standard 0805 footprints**, permitting same-size ferrites after current/impedance review. C9/C10 provide 1 µF at the boundaries; later blocks still need local bypassing.
 
@@ -103,4 +103,12 @@ At the M1 checkout, `python3 scripts/verify-m1.py` runs ERC, audits KiCad-export
 
 NC markers identify unused USB data/SBU pins, DW01A TD, LDO NC, SW1's unused throw, unused root exports and component-free future supply endpoints. Power flags identify USB, raw negative, protected return, switched battery and the resistor-fed DW01A supply; they create no copper connection between those nets. No warning has been suppressed.
 
-Current full-project validation uses `scripts/verify-m4.py`; M1 power retains its zero-error/zero-warning circuit. The complete M4 project has three documented warnings for off-board RV1 and the two units of off-board RV3, unrelated to the power section. No ERC exclusion or disabled check is used.
+Current full-project validation uses `scripts/verify-m5.py`; M1 power retains its zero-error/zero-warning circuit. The complete M5 project has one documented warning for off-board DC tuning pot RV1, unrelated to the power section. RV3 is now required directly on the PCB and has its real footprint. No ERC exclusion or disabled check is used.
+
+## Complete-receiver budget at M5 freeze
+
+See [MILESTONE_5.md](MILESTONE_5.md) and `scripts/calculate-m5.py` for the explicit per-block budget. With USB disconnected, typical design estimates are **17.23 mA normal listening /18.96 mA V/R pressed**, with a **36.41 mA conservative pressed allowance**. M5 itself adds about 1.74 mA at nominal balance; its bounded DC model spans 0.62–5.63 mA. These are assumptions, not measurements or guaranteed maxima. Protection/charger battery leakage and logic sine-drive current are included as allowances.
+
+At 3.7 V cell voltage the nominal LDO loss is about 12 mW. A linear regulator draws approximately its output current plus IQ; runtime is not scaled by 3.0/3.7. Assuming 75% usable capacity gives a 3000 mAh cell about 131 h normal/119 h continuously pressed (62 h at the conservative allowance), and a 5000 mAh cell about 218/198 h (103 h conservative). Actual dropout, cell capacity/temperature, clock current and audio consumption remain hardware checks.
+
+TI distinguishes **1 µF nominal recommended output capacitance** from the **0.47 µF effective stability minimum** in its table footnote; both are recorded here to avoid confusing nominal capacitance with its DC-biased effective value. Native C7=4.7 µF and C8=100 nF remain unchanged; verify effective ceramic capacitance after DC bias/tolerance. J3 remains the original DNP reservation, not a planned additional regulator/feature before prototype. All charging, NTC and 47 kΩ protection VM review questions above remain open hardware acceptance items.

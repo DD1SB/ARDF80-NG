@@ -1,17 +1,17 @@
 (kicad_sch
-  (version 20250114)
-  (generator "eeschema")
-  (generator_version "10.0")
-  (uuid "4c2da52b-4315-5c3c-b2df-314c167445b0")
-  (paper "A3")
-  (title_block
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4c2da52b-4315-5c3c-b2df-314c167445b0")
+	(paper "A3")
+	(title_block
     (title "ARDF80-NG / Image phasing / audio / headphones")
     (date "2026-10-08")
-    (rev "M4")
+    (rev "M5")
     (company "80 m ARDF / Foxoring receiver")
-    (comment 1 "One fixed sideband and audio response; RV3 is sole level control; no sense circuit")
+    (comment 1 "M4 audio retained; M5 sense on sheet02; electrical freeze")
   )
-  (lib_symbols
+	(lib_symbols
     (symbol "Device:R"
       (pin_numbers
         (hide yes)
@@ -2058,7 +2058,7 @@
       (embedded_fonts no)
     )
   )
-  (text "M4 / FIXED LOWER-SIDEBAND PHASING + ARDF AUDIO + SERIES HEADPHONES"
+	(text "M4 / FIXED LOWER-SIDEBAND PHASING + ARDF AUDIO + SERIES HEADPHONES"
     (at 20.32 15.24 0)
     (effects
       (font
@@ -2068,7 +2068,7 @@
     )
     (uuid "344337cd-2e0c-5977-8451-3f643a868aed")
   )
-  (text "Ideal phasing target >=10dB over700..1400Hz including stated R/C corners; first hardware must qualify actual balance.\nONE dual-gang level control RV3 (RF gang on sheet04); CW louder. No volume/sideband/bandwidth switch or M4 alignment."
+	(text "Ideal phasing target >=10dB over700..1400Hz including stated R/C corners; first hardware must qualify actual balance.\nONE dual-gang level control RV3 (RF gang on sheet04); CW louder. No volume/sideband/bandwidth switch or M4 alignment."
     (at 20.32 24.13 0)
     (effects
       (font
@@ -2078,7 +2078,7 @@
     )
     (uuid "ba59fcfe-060f-5b2b-9a2a-e144fca7615f")
   )
-  (hierarchical_label "3V0_A"
+	(hierarchical_label "3V0_A"
     (shape passive)
     (at 40.64 50.8 180)
     (effects
@@ -2089,7 +2089,7 @@
     )
     (uuid "92f6040e-ac0e-5385-971a-a6b23eb76bd4")
   )
-  (wire
+	(wire
     (pts
       (xy 40.64 50.8)
       (xy 48.26 50.8)
@@ -2100,7 +2100,7 @@
     )
     (uuid "c4478bd4-5ebb-50b5-93a9-d669b5e118df")
   )
-  (label "3V0_A"
+	(label "3V0_A"
     (at 48.26 50.8 0)
     (effects
       (font
@@ -2110,7 +2110,7 @@
     )
     (uuid "3ac52ad1-e1c5-5c55-a34b-57dddcc8dc15")
   )
-  (hierarchical_label "BATT_PROT_N"
+	(hierarchical_label "BATT_PROT_N"
     (shape passive)
     (at 40.64 60.96 180)
     (effects
@@ -2121,7 +2121,7 @@
     )
     (uuid "9dab7bb0-3e8c-593f-a828-dc0c8c66b4d4")
   )
-  (wire
+	(wire
     (pts
       (xy 40.64 60.96)
       (xy 48.26 60.96)
@@ -2132,7 +2132,7 @@
     )
     (uuid "d5e8ccef-9bf3-55d6-bfea-39316af5f217")
   )
-  (label "BATT_PROT_N"
+	(label "BATT_PROT_N"
     (at 48.26 60.96 0)
     (effects
       (font
@@ -2142,7 +2142,7 @@
     )
     (uuid "56e3eaad-95ff-598c-90b0-dfd1b738576d")
   )
-  (hierarchical_label "I_PRE_P"
+	(hierarchical_label "I_PRE_P"
     (shape input)
     (at 40.64 132.08 180)
     (effects
@@ -2153,7 +2153,7 @@
     )
     (uuid "b2a85bd5-a8c2-5bf4-888c-0cca59d74523")
   )
-  (wire
+	(wire
     (pts
       (xy 40.64 132.08)
       (xy 48.26 132.08)
@@ -2164,7 +2164,7 @@
     )
     (uuid "8aed2b3a-94ce-53b3-9f1d-bc6ffa0f95ab")
   )
-  (label "I_PRE_P"
+	(label "I_PRE_P"
     (at 48.26 132.08 0)
     (effects
       (font
@@ -2174,7 +2174,7 @@
     )
     (uuid "beefd5c7-6306-5618-a865-405d1545fbc6")
   )
-  (hierarchical_label "I_PRE_N"
+	(hierarchical_label "I_PRE_N"
     (shape input)
     (at 40.64 142.24 180)
     (effects
@@ -2185,7 +2185,7 @@
     )
     (uuid "8a259dfd-604d-5a31-9518-91b54a4fc65b")
   )
-  (wire
+	(wire
     (pts
       (xy 40.64 142.24)
       (xy 48.26 142.24)
@@ -2196,7 +2196,7 @@
     )
     (uuid "0c934e9d-cf53-5821-aba3-8ac87e727d99")
   )
-  (label "I_PRE_N"
+	(label "I_PRE_N"
     (at 48.26 142.24 0)
     (effects
       (font
@@ -2206,7 +2206,7 @@
     )
     (uuid "4fdc7e06-ce33-5ce4-a9c3-f6ab312da548")
   )
-  (hierarchical_label "Q_PRE_P"
+	(hierarchical_label "Q_PRE_P"
     (shape input)
     (at 40.64 152.4 180)
     (effects
@@ -2217,7 +2217,7 @@
     )
     (uuid "5efeeae5-eaef-5fe7-8256-587e49046f70")
   )
-  (wire
+	(wire
     (pts
       (xy 40.64 152.4)
       (xy 48.26 152.4)
@@ -2228,7 +2228,7 @@
     )
     (uuid "8e2e8ac8-b80c-5ee2-abee-69ab743c073b")
   )
-  (label "Q_PRE_P"
+	(label "Q_PRE_P"
     (at 48.26 152.4 0)
     (effects
       (font
@@ -2238,7 +2238,7 @@
     )
     (uuid "86821fd0-4009-5890-87ab-701bf43f233f")
   )
-  (hierarchical_label "Q_PRE_N"
+	(hierarchical_label "Q_PRE_N"
     (shape input)
     (at 40.64 162.56 180)
     (effects
@@ -2249,7 +2249,7 @@
     )
     (uuid "e4f864c7-62ae-5215-9797-b1692d6ac890")
   )
-  (wire
+	(wire
     (pts
       (xy 40.64 162.56)
       (xy 48.26 162.56)
@@ -2260,7 +2260,7 @@
     )
     (uuid "ea09a479-90e7-562b-aecf-383b6bd35691")
   )
-  (label "Q_PRE_N"
+	(label "Q_PRE_N"
     (at 48.26 162.56 0)
     (effects
       (font
@@ -2270,7 +2270,7 @@
     )
     (uuid "362d589f-1202-539f-9331-bdc08f94013a")
   )
-  (text "Independent quiet audio reference"
+	(text "Independent quiet audio reference"
     (at 20.32 71.12 0)
     (effects
       (font
@@ -2280,7 +2280,7 @@
     )
     (uuid "2c03c304-3e9c-53f4-9fc8-5e8a122555f1")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 40.64 88.9 0)
     (unit 1)
@@ -2402,7 +2402,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 40.64 85.09)
       (xy 40.64 80.01)
@@ -2413,7 +2413,7 @@
     )
     (uuid "892008f1-c73e-5acc-b81b-56bde1905d2f")
   )
-  (label "3V0_A"
+	(label "3V0_A"
     (at 40.64 80.01 0)
     (effects
       (font
@@ -2423,7 +2423,7 @@
     )
     (uuid "7c716964-df79-5ade-84fd-30fb1f7764f2")
   )
-  (wire
+	(wire
     (pts
       (xy 40.64 92.71)
       (xy 40.64 97.79)
@@ -2434,7 +2434,7 @@
     )
     (uuid "cc7d5998-680c-58b2-a2c0-ffaa8351edcc")
   )
-  (label "VREF_DIV"
+	(label "VREF_DIV"
     (at 40.64 97.79 0)
     (effects
       (font
@@ -2444,7 +2444,7 @@
     )
     (uuid "4ceff503-7e03-5332-a1fc-ecf61641eaa6")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 40.64 111.76 0)
     (unit 1)
@@ -2566,7 +2566,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 40.64 107.95)
       (xy 40.64 102.87)
@@ -2577,7 +2577,7 @@
     )
     (uuid "ae80d2b6-5f90-5c7a-92f0-dbb6afb6ab7e")
   )
-  (label "VREF_DIV"
+	(label "VREF_DIV"
     (at 40.64 102.87 0)
     (effects
       (font
@@ -2587,7 +2587,7 @@
     )
     (uuid "c8805706-6b55-5343-adfa-6204c0551f15")
   )
-  (wire
+	(wire
     (pts
       (xy 40.64 115.57)
       (xy 40.64 120.65)
@@ -2598,7 +2598,7 @@
     )
     (uuid "1e304733-c7c2-5c6c-b72a-164ee446b3e3")
   )
-  (label "BATT_PROT_N"
+	(label "BATT_PROT_N"
     (at 40.64 120.65 0)
     (effects
       (font
@@ -2608,7 +2608,7 @@
     )
     (uuid "9c8da793-6f06-5a00-aecc-5402f646956d")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C")
     (at 76.2 90.17 0)
     (unit 1)
@@ -2730,7 +2730,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 76.2 86.36)
       (xy 76.2 81.28)
@@ -2741,7 +2741,7 @@
     )
     (uuid "a11892f8-02ad-581e-9f8d-d4dfd29b0abb")
   )
-  (label "VREF_DIV"
+	(label "VREF_DIV"
     (at 76.2 81.28 0)
     (effects
       (font
@@ -2751,7 +2751,7 @@
     )
     (uuid "69ec5e20-edd3-51b1-bb92-ff2127d95c7a")
   )
-  (wire
+	(wire
     (pts
       (xy 76.2 93.98)
       (xy 76.2 99.06)
@@ -2762,7 +2762,7 @@
     )
     (uuid "d1132551-b978-5d36-b639-61bc1539d9af")
   )
-  (label "BATT_PROT_N"
+	(label "BATT_PROT_N"
     (at 76.2 99.06 0)
     (effects
       (font
@@ -2772,7 +2772,7 @@
     )
     (uuid "8f676a7b-bc09-5404-ba41-d86ac274a615")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C")
     (at 76.2 115.57 0)
     (unit 1)
@@ -2894,7 +2894,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 76.2 111.76)
       (xy 76.2 106.68)
@@ -2905,7 +2905,7 @@
     )
     (uuid "26ab0e48-983e-5a6d-98b4-290313ed13e2")
   )
-  (label "VREF_DIV"
+	(label "VREF_DIV"
     (at 76.2 106.68 0)
     (effects
       (font
@@ -2915,7 +2915,7 @@
     )
     (uuid "022e08ae-98e1-5027-8146-332056423dff")
   )
-  (wire
+	(wire
     (pts
       (xy 76.2 119.38)
       (xy 76.2 124.46)
@@ -2926,7 +2926,7 @@
     )
     (uuid "cfb6fb59-d065-55b4-891f-6ee1e5cef024")
   )
-  (label "BATT_PROT_N"
+	(label "BATT_PROT_N"
     (at 76.2 124.46 0)
     (effects
       (font
@@ -2936,7 +2936,7 @@
     )
     (uuid "9b9d29de-553f-50cd-8596-b975f9c043c0")
   )
-  (symbol
+	(symbol
     (lib_id "ARDF80_M4:TLV9001IDBV")
     (at 66.04 187.96 0)
     (unit 1)
@@ -3065,7 +3065,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 58.42 185.42)
       (xy 53.34 185.42)
@@ -3076,7 +3076,7 @@
     )
     (uuid "45a22a0e-e8d4-5f8f-9366-db90984f4c2d")
   )
-  (label "VREF_DIV"
+	(label "VREF_DIV"
     (at 53.34 185.42 180)
     (effects
       (font
@@ -3086,7 +3086,7 @@
     )
     (uuid "9f8ad912-ec4f-5ca6-9d33-cf56b7dc1e68")
   )
-  (wire
+	(wire
     (pts
       (xy 58.42 190.5)
       (xy 53.34 190.5)
@@ -3097,7 +3097,7 @@
     )
     (uuid "15136188-19cb-5c66-a7e9-cc73dd3dbc80")
   )
-  (label "VREF_AUDIO"
+	(label "VREF_AUDIO"
     (at 53.34 190.5 180)
     (effects
       (font
@@ -3107,7 +3107,7 @@
     )
     (uuid "cb05f4ba-0eb9-55af-939d-eb504874ad9f")
   )
-  (wire
+	(wire
     (pts
       (xy 73.66 187.96)
       (xy 78.74 187.96)
@@ -3118,7 +3118,7 @@
     )
     (uuid "98dc11fb-3aba-546d-bae1-a9e2fab32e06")
   )
-  (label "VREF_AUDIO"
+	(label "VREF_AUDIO"
     (at 78.74 187.96 0)
     (effects
       (font
@@ -3128,7 +3128,7 @@
     )
     (uuid "440395ed-e2d6-575d-bb6f-9a4b3443002a")
   )
-  (wire
+	(wire
     (pts
       (xy 63.5 180.34)
       (xy 63.5 175.26)
@@ -3139,7 +3139,7 @@
     )
     (uuid "bde3ca6e-3899-511f-95fa-0645ebdb6bc7")
   )
-  (label "3V0_A"
+	(label "3V0_A"
     (at 63.5 175.26 0)
     (effects
       (font
@@ -3149,7 +3149,7 @@
     )
     (uuid "f2cf8950-3bbc-510f-8fdb-53163378b4bc")
   )
-  (wire
+	(wire
     (pts
       (xy 63.5 195.58)
       (xy 63.5 200.66)
@@ -3160,7 +3160,7 @@
     )
     (uuid "2a649979-cb7f-5022-b606-33c0e07d9a8a")
   )
-  (label "BATT_PROT_N"
+	(label "BATT_PROT_N"
     (at 63.5 200.66 0)
     (effects
       (font
@@ -3170,7 +3170,7 @@
     )
     (uuid "0147ae25-7c8f-5a89-9ade-ccd33df142b4")
   )
-  (symbol
+	(symbol
     (lib_id "Connector:TestPoint")
     (at 76.2 218.44 0)
     (unit 1)
@@ -3289,7 +3289,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 76.2 218.44)
       (xy 76.2 220.98)
@@ -3300,7 +3300,7 @@
     )
     (uuid "7bfaeb1f-b99d-509b-b027-e53b00b5c88f")
   )
-  (label "VREF_AUDIO"
+	(label "VREF_AUDIO"
     (at 76.2 220.98 0)
     (effects
       (font
@@ -3310,7 +3310,7 @@
     )
     (uuid "c9163e11-d7c5-5350-bbd0-132acc4f3edc")
   )
-  (text "1.5V nominal; 5k x10u input bypass (~3.18Hz).\nFollower drives <0.3mA estimated signal load.\nNo large output capacitor / no QSD_VCM loading."
+	(text "1.5V nominal; 5k x10u input bypass (~3.18Hz).\nFollower drives <0.3mA estimated signal load.\nNo large output capacitor / no QSD_VCM loading."
     (at 20.32 237.49 0)
     (effects
       (font
@@ -3320,7 +3320,7 @@
     )
     (uuid "b6b5f681-3ce4-5dc9-ac8d-b3ecf1d3532a")
   )
-  (text "I differential low-pass / R=15.8k C=10n ->1007Hz"
+	(text "I differential low-pass / R=15.8k C=10n ->1007Hz"
     (at 109.22 43.17999999999999 0)
     (effects
       (font
@@ -3330,7 +3330,7 @@
     )
     (uuid "e2a62b8f-be4c-543b-a46f-b8c45880664d")
   )
-  (symbol
+	(symbol
     (lib_id "Amplifier_Operational:TS912")
     (at 172.72 83.82 0)
     (unit 1)
@@ -3453,7 +3453,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 165.1 81.28)
       (xy 160.02 81.28)
@@ -3464,7 +3464,7 @@
     )
     (uuid "773879dd-8564-5d96-ae1d-7606a4dfb571")
   )
-  (label "I_LP_PLUS"
+	(label "I_LP_PLUS"
     (at 160.02 81.28 180)
     (effects
       (font
@@ -3474,7 +3474,7 @@
     )
     (uuid "9bd00851-5843-5d0d-9142-705db8362bba")
   )
-  (wire
+	(wire
     (pts
       (xy 165.1 86.36)
       (xy 160.02 86.36)
@@ -3485,7 +3485,7 @@
     )
     (uuid "4cb6bc0a-c76a-5cd0-a9e9-369641c46475")
   )
-  (label "I_LP_MINUS"
+	(label "I_LP_MINUS"
     (at 160.02 86.36 180)
     (effects
       (font
@@ -3495,7 +3495,7 @@
     )
     (uuid "f8e4e110-b4d9-5539-aebe-c47326014eba")
   )
-  (wire
+	(wire
     (pts
       (xy 180.34 83.82)
       (xy 185.42 83.82)
@@ -3506,7 +3506,7 @@
     )
     (uuid "0cd9a79b-221c-58c0-b9f3-36735be40df8")
   )
-  (label "I_LP"
+	(label "I_LP"
     (at 185.42 83.82 0)
     (effects
       (font
@@ -3516,7 +3516,7 @@
     )
     (uuid "2d674ee3-0e1e-50bd-be12-30a3088fc884")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 125.73 96.52 90)
     (unit 1)
@@ -3636,7 +3636,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 121.92 96.52)
       (xy 116.84 96.52)
@@ -3647,7 +3647,7 @@
     )
     (uuid "07a7ad24-5cff-5eaf-aa14-1c4c22653882")
   )
-  (label "I_PRE_N"
+	(label "I_PRE_N"
     (at 116.84 96.52 180)
     (effects
       (font
@@ -3657,7 +3657,7 @@
     )
     (uuid "b3e8c7e8-b493-5c0a-9454-d696bac60270")
   )
-  (wire
+	(wire
     (pts
       (xy 129.54 96.52)
       (xy 134.62 96.52)
@@ -3668,7 +3668,7 @@
     )
     (uuid "a1272749-abf5-5136-b925-9a8de273cc2a")
   )
-  (label "I_LP_MINUS"
+	(label "I_LP_MINUS"
     (at 134.62 96.52 0)
     (effects
       (font
@@ -3678,7 +3678,7 @@
     )
     (uuid "f6bdbe02-645a-57fe-a77d-a8bea7230a3e")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 125.73 71.11999999999999 90)
     (unit 1)
@@ -3798,7 +3798,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 121.92 71.12)
       (xy 116.84 71.12)
@@ -3809,7 +3809,7 @@
     )
     (uuid "0e58201c-94c0-5c12-9eb4-01d785b09eb4")
   )
-  (label "I_PRE_P"
+	(label "I_PRE_P"
     (at 116.84 71.12 180)
     (effects
       (font
@@ -3819,7 +3819,7 @@
     )
     (uuid "653eb996-e9a8-5dde-a285-dbf310f2859f")
   )
-  (wire
+	(wire
     (pts
       (xy 129.54 71.12)
       (xy 134.62 71.12)
@@ -3830,7 +3830,7 @@
     )
     (uuid "f68bdca4-badd-5816-8ae4-1956dda75798")
   )
-  (label "I_LP_PLUS"
+	(label "I_LP_PLUS"
     (at 134.62 71.12 0)
     (effects
       (font
@@ -3840,7 +3840,7 @@
     )
     (uuid "5fdcbab8-e328-55cf-a600-0512e663bcf9")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 172.72 55.879999999999995 90)
     (unit 1)
@@ -3960,7 +3960,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 168.91 55.88)
       (xy 163.83 55.88)
@@ -3971,7 +3971,7 @@
     )
     (uuid "f8d731dc-63dd-5c2d-8565-a578da25de82")
   )
-  (label "I_LP_MINUS"
+	(label "I_LP_MINUS"
     (at 163.83 55.88 180)
     (effects
       (font
@@ -3981,7 +3981,7 @@
     )
     (uuid "bb316bcd-3225-5a2d-b0b3-f593a2e5f77b")
   )
-  (wire
+	(wire
     (pts
       (xy 176.53 55.88)
       (xy 181.61 55.88)
@@ -3992,7 +3992,7 @@
     )
     (uuid "b2079b16-b0ac-5eb7-8c78-0909043f917e")
   )
-  (label "I_LP"
+	(label "I_LP"
     (at 181.61 55.88 0)
     (effects
       (font
@@ -4002,7 +4002,7 @@
     )
     (uuid "c644eb51-dbbc-542e-a37f-adc91bb93657")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 208.28 96.52 0)
     (unit 1)
@@ -4124,7 +4124,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 208.28 92.71)
       (xy 208.28 87.63)
@@ -4135,7 +4135,7 @@
     )
     (uuid "b1542cd3-6512-53db-8fca-c405a08034f5")
   )
-  (label "I_LP_PLUS"
+	(label "I_LP_PLUS"
     (at 208.28 87.63 0)
     (effects
       (font
@@ -4145,7 +4145,7 @@
     )
     (uuid "0a1227ba-51f1-5113-aec7-ffba03ec9607")
   )
-  (wire
+	(wire
     (pts
       (xy 208.28 100.33)
       (xy 208.28 105.41)
@@ -4156,7 +4156,7 @@
     )
     (uuid "90536df1-2cd5-5c5b-89a6-b1565d9e80c1")
   )
-  (label "VREF_AUDIO"
+	(label "VREF_AUDIO"
     (at 208.28 105.41 0)
     (effects
       (font
@@ -4166,7 +4166,7 @@
     )
     (uuid "a2b905b5-1213-5e34-aa5b-c5a4fdb6d670")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C")
     (at 172.72 68.58 90)
     (unit 1)
@@ -4286,7 +4286,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 168.91 68.58)
       (xy 163.83 68.58)
@@ -4297,7 +4297,7 @@
     )
     (uuid "5b2cac60-afac-5d88-b143-c8ab2177fa2d")
   )
-  (label "I_LP_MINUS"
+	(label "I_LP_MINUS"
     (at 163.83 68.58 180)
     (effects
       (font
@@ -4307,7 +4307,7 @@
     )
     (uuid "4a810b38-506b-5506-b781-1a3327814f81")
   )
-  (wire
+	(wire
     (pts
       (xy 176.53 68.58)
       (xy 181.61 68.58)
@@ -4318,7 +4318,7 @@
     )
     (uuid "35bf2524-eb59-50cf-b6d5-358a0af8a29c")
   )
-  (label "I_LP"
+	(label "I_LP"
     (at 181.61 68.58 0)
     (effects
       (font
@@ -4328,7 +4328,7 @@
     )
     (uuid "1363f161-7943-5dd8-a1ff-1c3e14793163")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C")
     (at 237.49 96.52 0)
     (unit 1)
@@ -4450,7 +4450,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 237.49 92.71)
       (xy 237.49 87.63)
@@ -4461,7 +4461,7 @@
     )
     (uuid "a60019f8-7c6f-512c-9692-58780141b955")
   )
-  (label "I_LP_PLUS"
+	(label "I_LP_PLUS"
     (at 237.49 87.63 0)
     (effects
       (font
@@ -4471,7 +4471,7 @@
     )
     (uuid "2fd0c13a-71bd-5e56-b968-0f4b25f61169")
   )
-  (wire
+	(wire
     (pts
       (xy 237.49 100.33)
       (xy 237.49 105.41)
@@ -4482,7 +4482,7 @@
     )
     (uuid "881ead23-b163-5147-96ce-c324250977d3")
   )
-  (label "VREF_AUDIO"
+	(label "VREF_AUDIO"
     (at 237.49 105.41 0)
     (effects
       (font
@@ -4492,7 +4492,7 @@
     )
     (uuid "288e36e3-846f-5eeb-b50b-b5eac75851b3")
   )
-  (text "Q differential high-pass / R=15.8k C=10n ->1007Hz"
+	(text "Q differential high-pass / R=15.8k C=10n ->1007Hz"
     (at 109.22 144.77999999999997 0)
     (effects
       (font
@@ -4502,7 +4502,7 @@
     )
     (uuid "04258859-5de8-52cc-8dbd-d39763249eb9")
   )
-  (symbol
+	(symbol
     (lib_id "Amplifier_Operational:TS912")
     (at 172.72 185.42 0)
     (unit 2)
@@ -4625,7 +4625,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 165.1 182.88)
       (xy 160.02 182.88)
@@ -4636,7 +4636,7 @@
     )
     (uuid "1bcaec5a-d6a7-5f1d-a40d-3585e44c926a")
   )
-  (label "Q_HP_PLUS"
+	(label "Q_HP_PLUS"
     (at 160.02 182.88 180)
     (effects
       (font
@@ -4646,7 +4646,7 @@
     )
     (uuid "8556f41b-8484-5553-b823-884a82ce3edf")
   )
-  (wire
+	(wire
     (pts
       (xy 165.1 187.96)
       (xy 160.02 187.96)
@@ -4657,7 +4657,7 @@
     )
     (uuid "504023ce-359e-5b3f-b25e-a61a73b9f4a6")
   )
-  (label "Q_HP_MINUS"
+	(label "Q_HP_MINUS"
     (at 160.02 187.96 180)
     (effects
       (font
@@ -4667,7 +4667,7 @@
     )
     (uuid "f4aeec7d-95d5-540a-a123-e4768dbcaa15")
   )
-  (wire
+	(wire
     (pts
       (xy 180.34 185.42)
       (xy 185.42 185.42)
@@ -4678,7 +4678,7 @@
     )
     (uuid "af1e67a4-9d8e-57b4-848f-e86d536e5ff9")
   )
-  (label "Q_HP"
+	(label "Q_HP"
     (at 185.42 185.42 0)
     (effects
       (font
@@ -4688,7 +4688,7 @@
     )
     (uuid "25d23a48-3c9d-5fb3-b3a0-31fb1533bfc0")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C")
     (at 123.19 198.11999999999998 90)
     (unit 1)
@@ -4808,7 +4808,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 119.38 198.12)
       (xy 114.3 198.12)
@@ -4819,7 +4819,7 @@
     )
     (uuid "af9706be-92f0-5b6b-8c50-a7ecd57c89d2")
   )
-  (label "Q_PRE_N"
+	(label "Q_PRE_N"
     (at 114.3 198.12 180)
     (effects
       (font
@@ -4829,7 +4829,7 @@
     )
     (uuid "86d473f5-4d69-5c8d-a979-551aa7e3952a")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 157.48 198.11999999999998 90)
     (unit 1)
@@ -4949,7 +4949,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 127.0 198.12)
       (xy 153.67 198.12)
@@ -4960,7 +4960,7 @@
     )
     (uuid "755f08bb-44d7-5150-8ddb-6377cd22be48")
   )
-  (label "Q_HP_AC_N"
+	(label "Q_HP_AC_N"
     (at 139.7 198.11999999999998 0)
     (effects
       (font
@@ -4970,7 +4970,7 @@
     )
     (uuid "863404f2-ea1c-57ab-8b49-6cd4603f0fba")
   )
-  (wire
+	(wire
     (pts
       (xy 161.29 198.12)
       (xy 166.37 198.12)
@@ -4981,7 +4981,7 @@
     )
     (uuid "e8a742b8-5a1e-5662-82b6-67b01b8b6ddb")
   )
-  (label "Q_HP_MINUS"
+	(label "Q_HP_MINUS"
     (at 166.37 198.12 0)
     (effects
       (font
@@ -4991,7 +4991,7 @@
     )
     (uuid "378fa405-f0e7-52b7-8c8e-87933169d150")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C")
     (at 123.19 172.72 90)
     (unit 1)
@@ -5111,7 +5111,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 119.38 172.72)
       (xy 114.3 172.72)
@@ -5122,7 +5122,7 @@
     )
     (uuid "99296343-5aa1-5212-8f66-9bfdb4d21207")
   )
-  (label "Q_PRE_P"
+	(label "Q_PRE_P"
     (at 114.3 172.72 180)
     (effects
       (font
@@ -5132,7 +5132,7 @@
     )
     (uuid "f1c05789-9ebe-5acc-bd5b-fb4536a41d75")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 157.48 172.72 90)
     (unit 1)
@@ -5252,7 +5252,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 127.0 172.72)
       (xy 153.67 172.72)
@@ -5263,7 +5263,7 @@
     )
     (uuid "d7830054-785d-5852-b8bc-9ea1411ee68b")
   )
-  (label "Q_HP_AC_P"
+	(label "Q_HP_AC_P"
     (at 139.7 172.72 0)
     (effects
       (font
@@ -5273,7 +5273,7 @@
     )
     (uuid "ac4998e6-c6ef-5947-9d12-2b1634198ad3")
   )
-  (wire
+	(wire
     (pts
       (xy 161.29 172.72)
       (xy 166.37 172.72)
@@ -5284,7 +5284,7 @@
     )
     (uuid "60071b1b-860d-540f-a180-6fbcf4fc1a03")
   )
-  (label "Q_HP_PLUS"
+	(label "Q_HP_PLUS"
     (at 166.37 172.72 0)
     (effects
       (font
@@ -5294,7 +5294,7 @@
     )
     (uuid "b8c9bcc3-be21-580b-8fa5-caf5b6f8ec0f")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 172.72 157.48 90)
     (unit 1)
@@ -5414,7 +5414,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 168.91 157.48)
       (xy 163.83 157.48)
@@ -5425,7 +5425,7 @@
     )
     (uuid "ee37b613-2da1-5988-9ca6-815802b4808d")
   )
-  (label "Q_HP_MINUS"
+	(label "Q_HP_MINUS"
     (at 163.83 157.48 180)
     (effects
       (font
@@ -5435,7 +5435,7 @@
     )
     (uuid "692c9ecd-7191-5c17-9ffd-9ec9fba83f20")
   )
-  (wire
+	(wire
     (pts
       (xy 176.53 157.48)
       (xy 181.61 157.48)
@@ -5446,7 +5446,7 @@
     )
     (uuid "aeecc334-c7f2-5433-80f7-0344fe2546e7")
   )
-  (label "Q_HP"
+	(label "Q_HP"
     (at 181.61 157.48 0)
     (effects
       (font
@@ -5456,7 +5456,7 @@
     )
     (uuid "43be8b23-c26e-5a90-9282-c793a52c45ca")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 208.28 198.11999999999998 0)
     (unit 1)
@@ -5578,7 +5578,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 208.28 194.31)
       (xy 208.28 189.23)
@@ -5589,7 +5589,7 @@
     )
     (uuid "bf365f7e-60ed-5e2e-a004-759431987fc3")
   )
-  (label "Q_HP_PLUS"
+	(label "Q_HP_PLUS"
     (at 208.28 189.23 0)
     (effects
       (font
@@ -5599,7 +5599,7 @@
     )
     (uuid "509d4c5e-99a4-54d4-b75f-546ad984d993")
   )
-  (wire
+	(wire
     (pts
       (xy 208.28 201.93)
       (xy 208.28 207.01)
@@ -5610,7 +5610,7 @@
     )
     (uuid "353ac798-9a0b-542e-b052-42488a69fb2d")
   )
-  (label "VREF_AUDIO"
+	(label "VREF_AUDIO"
     (at 208.28 207.01 0)
     (effects
       (font
@@ -5620,7 +5620,7 @@
     )
     (uuid "ce4e3cdc-bf14-5f9c-b65e-d9f71ca270b6")
   )
-  (text "Complementary LP/HP phase difference90deg; amplitude ratio f/1007Hz.\nPositive sum selects RF BELOW LO for M2 sampling order. Swap Q +/- for opposite sideband.\nC40..43 C0G2%; R43..50 1%; gain/weights0.1%. No trimmer or extra knob."
+	(text "Complementary LP/HP phase difference90deg; amplitude ratio f/1007Hz.\nPositive sum selects RF BELOW LO for M2 sampling order. Swap Q +/- for opposite sideband.\nC40..43 C0G2%; R43..50 1%; gain/weights0.1%. No trimmer or extra knob."
     (at 109.22 237.49 0)
     (effects
       (font
@@ -5630,7 +5630,7 @@
     )
     (uuid "8e917fc2-252b-5e03-8ead-bfffbf226c71")
   )
-  (symbol
+	(symbol
     (lib_id "Amplifier_Operational:TS912")
     (at 222.25 160.02 0)
     (unit 3)
@@ -5752,7 +5752,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 219.71 152.4)
       (xy 219.71 147.32)
@@ -5763,7 +5763,7 @@
     )
     (uuid "d6f45158-7654-5aa8-ad07-c361028ab25f")
   )
-  (label "3V0_A"
+	(label "3V0_A"
     (at 219.71 147.32 0)
     (effects
       (font
@@ -5773,7 +5773,7 @@
     )
     (uuid "ecb2d207-fc35-59fc-b990-e691e8da3df8")
   )
-  (wire
+	(wire
     (pts
       (xy 219.71 167.64)
       (xy 219.71 172.72)
@@ -5784,7 +5784,7 @@
     )
     (uuid "b2aa44f1-d528-5805-a430-97b17d83544b")
   )
-  (label "BATT_PROT_N"
+	(label "BATT_PROT_N"
     (at 219.71 172.72 0)
     (effects
       (font
@@ -5794,7 +5794,7 @@
     )
     (uuid "75890dbe-b70f-5dd6-842a-ca67b612f549")
   )
-  (text "Sum / fixed low-pass"
+	(text "Sum / fixed low-pass"
     (at 269.24 43.18 0)
     (effects
       (font
@@ -5804,7 +5804,7 @@
     )
     (uuid "e87afb84-9afb-5865-a873-778eeb3c59a3")
   )
-  (symbol
+	(symbol
     (lib_id "ARDF80_M4:TS922IDT")
     (at 312.42 88.9 0)
     (unit 1)
@@ -5927,7 +5927,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 304.8 86.36)
       (xy 299.72 86.36)
@@ -5938,7 +5938,7 @@
     )
     (uuid "5ff1e4c0-7e59-549b-a310-52ef80a64545")
   )
-  (label "VREF_AUDIO"
+	(label "VREF_AUDIO"
     (at 299.72 86.36 180)
     (effects
       (font
@@ -5948,7 +5948,7 @@
     )
     (uuid "a770dde7-4d27-5f39-96d1-9c225a92ba1f")
   )
-  (wire
+	(wire
     (pts
       (xy 304.8 91.44)
       (xy 299.72 91.44)
@@ -5959,7 +5959,7 @@
     )
     (uuid "9698e65b-23bb-5421-9938-da82776e4017")
   )
-  (label "SUM_FB"
+	(label "SUM_FB"
     (at 299.72 91.44 180)
     (effects
       (font
@@ -5969,7 +5969,7 @@
     )
     (uuid "f6e09502-a04e-5e38-917f-becf638ee198")
   )
-  (wire
+	(wire
     (pts
       (xy 320.04 88.9)
       (xy 325.12 88.9)
@@ -5980,7 +5980,7 @@
     )
     (uuid "729f1c5f-41f2-5d6f-896b-73cf7fb85d32")
   )
-  (label "AUDIO_SUM"
+	(label "AUDIO_SUM"
     (at 325.12 88.9 0)
     (effects
       (font
@@ -5990,7 +5990,7 @@
     )
     (uuid "299cb20b-1118-5461-8629-e6ce57e44536")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 274.32 68.58 90)
     (unit 1)
@@ -6110,7 +6110,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 270.51 68.58)
       (xy 265.43 68.58)
@@ -6121,7 +6121,7 @@
     )
     (uuid "50a298b4-ae69-52c1-a445-b7331ac7307c")
   )
-  (label "I_LP"
+	(label "I_LP"
     (at 265.43 68.58 180)
     (effects
       (font
@@ -6131,7 +6131,7 @@
     )
     (uuid "93830c55-0fe1-55ec-8faa-a7374945bfca")
   )
-  (wire
+	(wire
     (pts
       (xy 278.13 68.58)
       (xy 283.21 68.58)
@@ -6142,7 +6142,7 @@
     )
     (uuid "2c72108b-f251-56c7-a61e-0939cf38a130")
   )
-  (label "SUM_FB"
+	(label "SUM_FB"
     (at 283.21 68.58 0)
     (effects
       (font
@@ -6152,7 +6152,7 @@
     )
     (uuid "3a526c3d-960d-5969-b249-323de1b53b74")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 274.32 106.68 90)
     (unit 1)
@@ -6272,7 +6272,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 270.51 106.68)
       (xy 265.43 106.68)
@@ -6283,7 +6283,7 @@
     )
     (uuid "69c4250a-e0ca-5516-9ada-7ab344ba7ea1")
   )
-  (label "Q_HP"
+	(label "Q_HP"
     (at 265.43 106.68 180)
     (effects
       (font
@@ -6293,7 +6293,7 @@
     )
     (uuid "df184e33-f13f-50bf-9a7d-724c7dda43a3")
   )
-  (wire
+	(wire
     (pts
       (xy 278.13 106.68)
       (xy 283.21 106.68)
@@ -6304,7 +6304,7 @@
     )
     (uuid "2e790afa-365f-59b0-8aa2-42daa171730a")
   )
-  (label "SUM_FB"
+	(label "SUM_FB"
     (at 283.21 106.68 0)
     (effects
       (font
@@ -6314,7 +6314,7 @@
     )
     (uuid "f53717eb-b2e7-5931-9589-5e8d92bf0b66")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 320.04 55.88 90)
     (unit 1)
@@ -6434,7 +6434,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 316.23 55.88)
       (xy 311.15 55.88)
@@ -6445,7 +6445,7 @@
     )
     (uuid "9fc93994-9eaa-528f-ab9a-34ecf871aa78")
   )
-  (label "SUM_FB"
+	(label "SUM_FB"
     (at 311.15 55.88 180)
     (effects
       (font
@@ -6455,7 +6455,7 @@
     )
     (uuid "88bd5838-4407-5382-a86c-5eb3e716edfa")
   )
-  (wire
+	(wire
     (pts
       (xy 323.85 55.88)
       (xy 328.93 55.88)
@@ -6466,7 +6466,7 @@
     )
     (uuid "8ef94e60-d3dd-52c3-99e3-d505619dc681")
   )
-  (label "AUDIO_SUM"
+	(label "AUDIO_SUM"
     (at 328.93 55.88 0)
     (effects
       (font
@@ -6476,7 +6476,7 @@
     )
     (uuid "1c19919f-cef6-5eee-b573-0407b98cc823")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C")
     (at 320.04 119.38 90)
     (unit 1)
@@ -6596,7 +6596,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 316.23 119.38)
       (xy 311.15 119.38)
@@ -6607,7 +6607,7 @@
     )
     (uuid "efaad0e4-9fb6-5150-8593-7f61399e65c6")
   )
-  (label "SUM_FB"
+	(label "SUM_FB"
     (at 311.15 119.38 180)
     (effects
       (font
@@ -6617,7 +6617,7 @@
     )
     (uuid "0ff24e3f-aad2-5332-a376-5370e5f42c25")
   )
-  (wire
+	(wire
     (pts
       (xy 323.85 119.38)
       (xy 328.93 119.38)
@@ -6628,7 +6628,7 @@
     )
     (uuid "a703f89c-5e08-59e8-b88b-2c96d7e18b7b")
   )
-  (label "AUDIO_SUM"
+	(label "AUDIO_SUM"
     (at 328.93 119.38 0)
     (effects
       (font
@@ -6638,7 +6638,7 @@
     )
     (uuid "c8de42ee-8ea4-5838-9f05-4a16e02e690d")
   )
-  (symbol
+	(symbol
     (lib_id "Connector:TestPoint")
     (at 365.76 71.12 0)
     (unit 1)
@@ -6757,7 +6757,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 365.76 71.12)
       (xy 365.76 73.66)
@@ -6768,7 +6768,7 @@
     )
     (uuid "75d7bb06-ac64-58e1-bf0c-3c28ec0fea88")
   )
-  (label "AUDIO_SUM"
+	(label "AUDIO_SUM"
     (at 365.76 73.66 0)
     (effects
       (font
@@ -6778,7 +6778,7 @@
     )
     (uuid "ec2bba7f-d135-5f34-a938-b318185f42d4")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C")
     (at 271.78 144.78 90)
     (unit 1)
@@ -6898,7 +6898,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 267.97 144.78)
       (xy 262.89 144.78)
@@ -6909,7 +6909,7 @@
     )
     (uuid "718075a8-2a49-528f-a83f-6b75e95030ae")
   )
-  (label "AUDIO_SUM"
+	(label "AUDIO_SUM"
     (at 262.89 144.78 180)
     (effects
       (font
@@ -6919,7 +6919,7 @@
     )
     (uuid "90c7ce18-c413-5f4d-8666-21c986f56a17")
   )
-  (wire
+	(wire
     (pts
       (xy 275.59 144.78)
       (xy 280.67 144.78)
@@ -6930,7 +6930,7 @@
     )
     (uuid "579f2614-be68-55d8-92e0-545550f6b3c2")
   )
-  (label "AF_HP"
+	(label "AF_HP"
     (at 280.67 144.78 0)
     (effects
       (font
@@ -6940,12 +6940,12 @@
     )
     (uuid "835bc699-6d16-5ded-bfdf-38aca6b96236")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R_Potentiometer_Dual_Separate")
     (at 307.34 163.83 180)
     (unit 2)
     (in_bom yes)
-    (on_board no)
+    (on_board yes)
     (dnp no)
     (uuid "d43c5eb5-60d2-5d65-a1d3-ff2dda8bd0d3")
     (property "Reference" "RV3"
@@ -6966,7 +6966,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "ARDF80:Potentiometer_Bourns_PDB182_K420K"
       (at 307.34 163.83 180)
       (effects
         (font
@@ -7038,7 +7038,7 @@
         (hide yes)
       )
     )
-    (property "Notes" "ONE external dual-gang 10k A2 (10%-midpoint) attenuation knob; CW louder. A:1=RF_N,2=RX_ATT_P,3=RF_P via J6. B:4=VREF_AUDIO,5=AF_LEVEL,6=AF_HP via J8. 20% track, 1% max residual. Keep RF harness very short. No mechanical mounting defined"
+    (property "Notes" "ONE PCB-mounted dual10k A2 pot, nearest-shaft R1=RF pins1/2/3, rear R2=AF pins4/5/6. CW louder. M5 hard requirement: mount on receiver PCB immediately behind front panel, adjacent QSD/coupling. NO RF harness; J6/J8 DNP and board-excluded. Law/values unchanged."
       (at 307.34 163.83 0)
       (effects
         (font
@@ -7065,7 +7065,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 307.34 167.64)
       (xy 307.34 172.72)
@@ -7076,7 +7076,7 @@
     )
     (uuid "04ce09fa-ec63-5984-ab12-9970b1a67e81")
   )
-  (label "VREF_AUDIO"
+	(label "VREF_AUDIO"
     (at 307.34 172.72 0)
     (effects
       (font
@@ -7086,7 +7086,7 @@
     )
     (uuid "af066547-c449-529c-831a-0e19d36db0b6")
   )
-  (wire
+	(wire
     (pts
       (xy 303.53 163.83)
       (xy 298.45 163.83)
@@ -7097,7 +7097,7 @@
     )
     (uuid "f8f0f468-efbf-51d4-8f80-d3e00684d16e")
   )
-  (label "AF_LEVEL"
+	(label "AF_LEVEL"
     (at 298.45 163.83 180)
     (effects
       (font
@@ -7107,7 +7107,7 @@
     )
     (uuid "6bfa0a88-fb29-59e5-9b61-9adbba636a5c")
   )
-  (wire
+	(wire
     (pts
       (xy 307.34 160.02)
       (xy 307.34 154.94)
@@ -7118,7 +7118,7 @@
     )
     (uuid "be134cd2-e4f7-5693-a1b6-54c092748621")
   )
-  (label "AF_HP"
+	(label "AF_HP"
     (at 307.34 154.94 0)
     (effects
       (font
@@ -7128,13 +7128,13 @@
     )
     (uuid "16d03676-663c-5e28-8bdc-73381d1c9391")
   )
-  (symbol
+	(symbol
     (lib_id "Connector_Generic:Conn_01x03")
     (at 375.92 142.24 0)
     (unit 1)
     (in_bom yes)
-    (on_board yes)
-    (dnp no)
+    (on_board no)
+    (dnp yes)
     (uuid "e56826d7-a40a-5614-ae00-b998569f0426")
     (property "Reference" "J8"
       (at 375.92 134.62 0)
@@ -7224,7 +7224,7 @@
         (hide yes)
       )
     )
-    (property "Notes" "Audio gang RV3B: pins1/2/3 map pot4/5/6 CCW/wiper/CW; same shaft as RF gang through J6; NO extra volume control"
+    (property "Notes" "M5 DNP / board-excluded historical terminal map ONLY. RV3 is directly PCB-mounted. Do not populate or connect an external attenuation harness."
       (at 375.92 142.24 0)
       (effects
         (font
@@ -7251,7 +7251,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 370.84 139.7)
       (xy 363.22 139.7)
@@ -7262,7 +7262,7 @@
     )
     (uuid "09957c0c-a926-5cb4-9126-5dbc997d5e50")
   )
-  (label "VREF_AUDIO"
+	(label "VREF_AUDIO"
     (at 363.22 139.7 180)
     (effects
       (font
@@ -7272,7 +7272,7 @@
     )
     (uuid "a98ccb54-fede-5929-8aa1-2718fbd057a8")
   )
-  (wire
+	(wire
     (pts
       (xy 370.84 142.24)
       (xy 363.22 142.24)
@@ -7283,7 +7283,7 @@
     )
     (uuid "cdf28757-35af-5de7-9e89-374c749489ba")
   )
-  (label "AF_LEVEL"
+	(label "AF_LEVEL"
     (at 363.22 142.24 180)
     (effects
       (font
@@ -7293,7 +7293,7 @@
     )
     (uuid "e8117269-ace9-5f8a-af42-0ed5f2599885")
   )
-  (wire
+	(wire
     (pts
       (xy 370.84 144.78)
       (xy 363.22 144.78)
@@ -7304,7 +7304,7 @@
     )
     (uuid "e2c5e98f-9c3d-5ae8-93de-b473687927df")
   )
-  (label "AF_HP"
+	(label "AF_HP"
     (at 363.22 144.78 180)
     (effects
       (font
@@ -7314,7 +7314,7 @@
     )
     (uuid "aa219078-75dc-568a-b3b5-e472e74d5821")
   )
-  (text "AF track10k / A2; source HP ~339Hz independent of wiper position.\nRV3 shown twice is ONE physical dual-gang control (board-excluded)."
+	(text "AF track10k / A2; source HP ~339Hz independent of wiper position.\nRV3 shown twice is ONE physical PCB-mounted dual-gang control."
     (at 269.24 183.515 0)
     (effects
       (font
@@ -7324,7 +7324,7 @@
     )
     (uuid "7ce425d6-f2b5-5cec-b207-670ae026e262")
   )
-  (text "AC headphone drive / fixed gain51"
+	(text "AC headphone drive / fixed gain51"
     (at 269.24 199.39 0)
     (effects
       (font
@@ -7334,7 +7334,7 @@
     )
     (uuid "1c493e6b-eff8-54ef-93f7-1f800849eda8")
   )
-  (symbol
+	(symbol
     (lib_id "ARDF80_M4:TS922IDT")
     (at 312.42 232.41 0)
     (unit 2)
@@ -7457,7 +7457,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 304.8 229.87)
       (xy 299.72 229.87)
@@ -7468,7 +7468,7 @@
     )
     (uuid "12423160-0c12-5dc9-a029-209b3da17402")
   )
-  (label "AF_LEVEL"
+	(label "AF_LEVEL"
     (at 299.72 229.87 180)
     (effects
       (font
@@ -7478,7 +7478,7 @@
     )
     (uuid "7e267d9d-4887-510d-9ac6-81bb4b1c41c2")
   )
-  (wire
+	(wire
     (pts
       (xy 304.8 234.95)
       (xy 299.72 234.95)
@@ -7489,7 +7489,7 @@
     )
     (uuid "9a080d17-a0e9-52f1-945d-8718f7c018d6")
   )
-  (label "HP_FB"
+	(label "HP_FB"
     (at 299.72 234.95 180)
     (effects
       (font
@@ -7499,7 +7499,7 @@
     )
     (uuid "11578376-f255-5aa1-a63c-7c366dde78dc")
   )
-  (wire
+	(wire
     (pts
       (xy 320.04 232.41)
       (xy 325.12 232.41)
@@ -7510,7 +7510,7 @@
     )
     (uuid "c3a306fc-1e97-5422-b76b-411bb10abd15")
   )
-  (label "HP_DRIVER"
+	(label "HP_DRIVER"
     (at 325.12 232.41 0)
     (effects
       (font
@@ -7520,7 +7520,7 @@
     )
     (uuid "14e2e66b-f718-5ba1-b65a-6066bf6a8362")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 307.34 212.09 90)
     (unit 1)
@@ -7640,7 +7640,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 303.53 212.09)
       (xy 298.45 212.09)
@@ -7651,7 +7651,7 @@
     )
     (uuid "b90b5e9f-1d95-5df6-9c2a-ec1b262c25d4")
   )
-  (label "HP_FB"
+	(label "HP_FB"
     (at 298.45 212.09 180)
     (effects
       (font
@@ -7661,7 +7661,7 @@
     )
     (uuid "a1f12aa7-b14f-589c-ae40-32e9ced3520c")
   )
-  (wire
+	(wire
     (pts
       (xy 311.15 212.09)
       (xy 316.23 212.09)
@@ -7672,7 +7672,7 @@
     )
     (uuid "fb9ed5c2-a3e4-50e4-b37d-8316e918f834")
   )
-  (label "HP_DRIVER"
+	(label "HP_DRIVER"
     (at 316.23 212.09 0)
     (effects
       (font
@@ -7682,7 +7682,7 @@
     )
     (uuid "ce65ab34-b65b-5d9c-a4c4-14766d97d867")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 264.16 228.6 0)
     (unit 1)
@@ -7804,7 +7804,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 264.16 224.79)
       (xy 264.16 219.71)
@@ -7815,7 +7815,7 @@
     )
     (uuid "cd406961-1c19-592a-94b3-44fcfc0c4179")
   )
-  (label "HP_FB"
+	(label "HP_FB"
     (at 264.16 219.71 0)
     (effects
       (font
@@ -7825,7 +7825,7 @@
     )
     (uuid "aaa83668-0421-5523-8c63-b0e565932bcd")
   )
-  (wire
+	(wire
     (pts
       (xy 264.16 232.41)
       (xy 264.16 237.49)
@@ -7836,7 +7836,7 @@
     )
     (uuid "d95fe92b-22be-5914-9edb-45e39eae5f3d")
   )
-  (label "HP_GAIN_RETURN"
+	(label "HP_GAIN_RETURN"
     (at 264.16 237.49 0)
     (effects
       (font
@@ -7846,7 +7846,7 @@
     )
     (uuid "17c5fe51-8219-5d8a-9e50-ccf837c1dc1d")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C")
     (at 264.16 257.81 0)
     (unit 1)
@@ -7968,7 +7968,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 264.16 254.0)
       (xy 264.16 248.92)
@@ -7979,7 +7979,7 @@
     )
     (uuid "96185aab-a4b1-5771-bb7c-442e1e30147f")
   )
-  (label "HP_GAIN_RETURN"
+	(label "HP_GAIN_RETURN"
     (at 264.16 248.92 0)
     (effects
       (font
@@ -7989,7 +7989,7 @@
     )
     (uuid "99a88407-8017-52e1-a6fb-223c22efa0cc")
   )
-  (wire
+	(wire
     (pts
       (xy 264.16 261.62)
       (xy 264.16 266.7)
@@ -8000,7 +8000,7 @@
     )
     (uuid "e6fab7e9-0923-5568-b658-67be66ef1015")
   )
-  (label "VREF_AUDIO"
+	(label "VREF_AUDIO"
     (at 264.16 266.7 0)
     (effects
       (font
@@ -8010,7 +8010,7 @@
     )
     (uuid "2da06a19-bd5f-5ab9-a5ac-d3832ec5f6b0")
   )
-  (symbol
+	(symbol
     (lib_id "Device:R")
     (at 360.68 212.09 90)
     (unit 1)
@@ -8130,7 +8130,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 356.87 212.09)
       (xy 351.79 212.09)
@@ -8141,7 +8141,7 @@
     )
     (uuid "bdfb029e-7394-5570-b304-8322a696cfd5")
   )
-  (label "HP_DRIVER"
+	(label "HP_DRIVER"
     (at 351.79 212.09 180)
     (effects
       (font
@@ -8151,7 +8151,7 @@
     )
     (uuid "69dbc2b4-72b0-57f3-bcc4-4c3d2e9f9ecf")
   )
-  (wire
+	(wire
     (pts
       (xy 364.49 212.09)
       (xy 369.57 212.09)
@@ -8162,7 +8162,7 @@
     )
     (uuid "5f01f821-7121-57ba-b88a-5ee42766fe95")
   )
-  (label "HP_COUPLING_P"
+	(label "HP_COUPLING_P"
     (at 369.57 212.09 0)
     (effects
       (font
@@ -8172,7 +8172,7 @@
     )
     (uuid "a1ac7d53-0dc1-59df-be87-4f2bd3319b39")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C_Polarized")
     (at 363.22 232.41 90)
     (unit 1)
@@ -8292,7 +8292,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 359.41 232.41)
       (xy 354.33 232.41)
@@ -8303,7 +8303,7 @@
     )
     (uuid "cf850a41-a74c-5538-8ea3-079c16c1fbcb")
   )
-  (label "HP_COUPLING_P"
+	(label "HP_COUPLING_P"
     (at 354.33 232.41 180)
     (effects
       (font
@@ -8313,7 +8313,7 @@
     )
     (uuid "5862453e-f256-5c50-b821-d23ab56360eb")
   )
-  (wire
+	(wire
     (pts
       (xy 367.03 232.41)
       (xy 372.11 232.41)
@@ -8324,7 +8324,7 @@
     )
     (uuid "c06692b2-1b88-54e7-ba3c-cb558a24058e")
   )
-  (label "HP_AC"
+	(label "HP_AC"
     (at 372.11 232.41 0)
     (effects
       (font
@@ -8334,7 +8334,7 @@
     )
     (uuid "5520a486-f3d3-53d1-8022-72fa37d5d86c")
   )
-  (symbol
+	(symbol
     (lib_id "Connector_Audio:AudioJack3")
     (at 396.24 195.58 180)
     (unit 1)
@@ -8457,7 +8457,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 391.16 193.04)
       (xy 386.08 193.04)
@@ -8468,7 +8468,7 @@
     )
     (uuid "d19a3948-65b7-53be-aa9f-ce45c3b06827")
   )
-  (label "HP_AC"
+	(label "HP_AC"
     (at 386.08 193.04 180)
     (effects
       (font
@@ -8478,7 +8478,7 @@
     )
     (uuid "86d8634a-c600-5c32-be07-33d1c7e90d26")
   )
-  (wire
+	(wire
     (pts
       (xy 391.16 195.58)
       (xy 386.08 195.58)
@@ -8489,7 +8489,7 @@
     )
     (uuid "fff1fd17-c994-5800-af5b-6f26caa03d3c")
   )
-  (label "BATT_PROT_N"
+	(label "BATT_PROT_N"
     (at 386.08 195.58 180)
     (effects
       (font
@@ -8499,11 +8499,11 @@
     )
     (uuid "d7156a88-8445-515d-9f6e-24bd1c8802b0")
   )
-  (no_connect
+	(no_connect
     (at 391.16 198.12)
     (uuid "0d8bc5f7-1b90-5aa8-a19e-f353872137d6")
   )
-  (text "J7: TIP signal / RING ground / SLEEVE FLOATING.\n2x32ohm series; no DC through capsules. Stereo TRS only.\nTS922 ~0.8Vpk design limit, ~1.66mW total into64ohm after47R.\nQualify distortion/load/cable stability on first hardware."
+	(text "J7: TIP signal / RING ground / SLEEVE FLOATING.\n2x32ohm series; no DC through capsules. Stereo TRS only.\nTS922 ~0.8Vpk design limit, ~1.66mW total into64ohm after47R.\nQualify distortion/load/cable stability on first hardware."
     (at 20.32 249.555 0)
     (effects
       (font
@@ -8513,7 +8513,7 @@
     )
     (uuid "07a7ee03-aff0-5b5d-8d68-a7cc4014b75b")
   )
-  (symbol
+	(symbol
     (lib_id "ARDF80_M4:TS922IDT")
     (at 101.6 218.44 0)
     (unit 3)
@@ -8635,7 +8635,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 99.06 210.82)
       (xy 99.06 205.74)
@@ -8646,7 +8646,7 @@
     )
     (uuid "f5310f71-97ca-51ba-9867-58881903df42")
   )
-  (label "3V0_A"
+	(label "3V0_A"
     (at 99.06 205.74 0)
     (effects
       (font
@@ -8656,7 +8656,7 @@
     )
     (uuid "2015b3b9-02d8-5ce4-a726-68ff57760b5c")
   )
-  (wire
+	(wire
     (pts
       (xy 99.06 226.06)
       (xy 99.06 231.14)
@@ -8667,7 +8667,7 @@
     )
     (uuid "45640218-6b3c-573d-ba1e-8972b4430c2c")
   )
-  (label "BATT_PROT_N"
+	(label "BATT_PROT_N"
     (at 99.06 231.14 0)
     (effects
       (font
@@ -8677,7 +8677,7 @@
     )
     (uuid "3434f97c-caa5-5c40-adae-48f36d775662")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C")
     (at 40.64 274.32 0)
     (unit 1)
@@ -8799,7 +8799,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 40.64 270.51)
       (xy 40.64 265.43)
@@ -8810,7 +8810,7 @@
     )
     (uuid "600191c2-74d8-5e59-a850-4c01a77b4ce4")
   )
-  (label "3V0_A"
+	(label "3V0_A"
     (at 40.64 265.43 0)
     (effects
       (font
@@ -8820,7 +8820,7 @@
     )
     (uuid "e93cf9e6-055f-5345-82f7-bd3b441561fa")
   )
-  (wire
+	(wire
     (pts
       (xy 40.64 278.13)
       (xy 40.64 283.21)
@@ -8831,7 +8831,7 @@
     )
     (uuid "c49d3adb-0ac8-59ac-bcb1-fc6f0ad8e87b")
   )
-  (label "BATT_PROT_N"
+	(label "BATT_PROT_N"
     (at 40.64 283.21 0)
     (effects
       (font
@@ -8841,7 +8841,7 @@
     )
     (uuid "591bd6a1-fe4e-5014-b885-a78efd5c5965")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C")
     (at 81.28 274.32 0)
     (unit 1)
@@ -8963,7 +8963,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 81.28 270.51)
       (xy 81.28 265.43)
@@ -8974,7 +8974,7 @@
     )
     (uuid "1706b312-1bb7-51b9-aff0-a50379e83fb5")
   )
-  (label "3V0_A"
+	(label "3V0_A"
     (at 81.28 265.43 0)
     (effects
       (font
@@ -8984,7 +8984,7 @@
     )
     (uuid "8f4c3188-3494-5ea2-af91-f8a40982deed")
   )
-  (wire
+	(wire
     (pts
       (xy 81.28 278.13)
       (xy 81.28 283.21)
@@ -8995,7 +8995,7 @@
     )
     (uuid "e6ea06a8-70e7-5a4c-804d-2e64053f39dc")
   )
-  (label "BATT_PROT_N"
+	(label "BATT_PROT_N"
     (at 81.28 283.21 0)
     (effects
       (font
@@ -9005,7 +9005,7 @@
     )
     (uuid "deaa690e-4f63-51ba-9bac-8c8b554ab5bf")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C")
     (at 121.92 274.32 0)
     (unit 1)
@@ -9127,7 +9127,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 121.92 270.51)
       (xy 121.92 265.43)
@@ -9138,7 +9138,7 @@
     )
     (uuid "d0f20616-f1f3-5403-ac49-e298ddaed362")
   )
-  (label "3V0_A"
+	(label "3V0_A"
     (at 121.92 265.43 0)
     (effects
       (font
@@ -9148,7 +9148,7 @@
     )
     (uuid "f2e1d50f-034b-5b19-9055-c061837f41e0")
   )
-  (wire
+	(wire
     (pts
       (xy 121.92 278.13)
       (xy 121.92 283.21)
@@ -9159,7 +9159,7 @@
     )
     (uuid "c836a53b-8efc-58c2-8fa6-5a46d9a39bf8")
   )
-  (label "BATT_PROT_N"
+	(label "BATT_PROT_N"
     (at 121.92 283.21 0)
     (effects
       (font
@@ -9169,7 +9169,7 @@
     )
     (uuid "3d658dda-8f2b-55ff-a224-22b9ed840d1f")
   )
-  (symbol
+	(symbol
     (lib_id "Device:C")
     (at 162.56 274.32 0)
     (unit 1)
@@ -9291,7 +9291,7 @@
       )
     )
   )
-  (wire
+	(wire
     (pts
       (xy 162.56 270.51)
       (xy 162.56 265.43)
@@ -9302,7 +9302,7 @@
     )
     (uuid "e7b80680-d05a-5b56-a314-9879a8c2c23d")
   )
-  (label "3V0_A"
+	(label "3V0_A"
     (at 162.56 265.43 0)
     (effects
       (font
@@ -9312,7 +9312,7 @@
     )
     (uuid "aa0e4e26-039d-59e0-a99f-19ab0fb6e208")
   )
-  (wire
+	(wire
     (pts
       (xy 162.56 278.13)
       (xy 162.56 283.21)
@@ -9323,7 +9323,7 @@
     )
     (uuid "8f0e69ab-e67f-5b72-967e-ece22694b7ce")
   )
-  (label "BATT_PROT_N"
+	(label "BATT_PROT_N"
     (at 162.56 283.21 0)
     (effects
       (font
@@ -9333,5 +9333,5 @@
     )
     (uuid "2fea9377-713f-5b4d-b693-e96a17c042e7")
   )
-  (embedded_fonts no)
+	(embedded_fonts no)
 )

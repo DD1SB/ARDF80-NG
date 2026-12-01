@@ -7,9 +7,9 @@
 	(title_block
     (title "ARDF80-NG / receiver signal hierarchy")
     (date "2026-10-08")
-    (rev "M4")
+    (rev "M5")
     (company "80 m ARDF / Foxoring receiver")
-    (comment 1 "M4: complete receive audio path; M1/M2 core/M3 retained")
+    (comment 1 "M5: V/R and complete schematic integration; preserved M1-M4 electrical functions")
   )
 	(lib_symbols)
 	(text "USB_5V and BATT_PROT_P remain unswitched. BATT_SW is reserved for a future clock LDO via J3.\n3V0_RX feeds separate 0805 links for 3V0_A and 3V0_CLK. BATT_PROT_N is the continuous system ground.\nReference material is immutable. Receiver power measurements assume an unattached charger."
@@ -23,7 +23,7 @@
 		)
 		(uuid "2f7e49f8-76ae-58a5-aeca-5da7e74cb187")
 	)
-	(text "M4 ends at AC-coupled series headphones. No V/R, routing or mechanical CAD. See docs/MILESTONE_4.md."
+	(text "M5 electrical feature freeze: no added receiver features before prototype. PCB routing and mechanics remain deferred. See docs/MILESTONE_5.md."
     (exclude_from_sim no)
     (at 20.32 261.62 0)
     (effects
@@ -34,7 +34,7 @@
     )
     (uuid "5378e57f-3a4f-5b90-8d8e-3bb378697c07")
   )
-	(text "Sheets01..05 implement power, loop/QSD, analog clock and complete phasing/audio path.\nRV1 tuning + RV3 attenuation are the ONLY operating knobs. V/R remains deferred."
+	(text "Complete protected-power, loop/QSD, analog clock, I/Q/phasing/audio and V/R circuitry.\nControls:RV1 tuning + PCB-mounted RV3 attenuation + momentary SW2 V/R + headphones.\nSheet02:J9 E antenna, J4.5/6 three-turn W_VR, ONE internal RV4 balance adjustment."
     (exclude_from_sim no)
     (at 20.32 25.4 0)
     (effects
@@ -45,7 +45,7 @@
     )
     (uuid "76914e2d-1b9b-5872-9b0b-f5842d14c44b")
   )
-	(text "MILESTONE 4 / baseband + single-knob attenuation + headphone audio"
+	(text "MILESTONE 5 / COMPLETE RECEIVER / ELECTRICAL FEATURE FREEZE"
     (exclude_from_sim no)
     (at 20.32 15.24 0)
     (effects
@@ -592,90 +592,90 @@
 		)
 	)
 	(sheet
-		(at 157.48 53.34)
-		(size 86.36 71.12)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "4bb287d7-2f41-5ae9-92af-befd30f5749c")
-		(property "Sheetname" "02 Tuned loop / RF"
-			(at 157.48 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "02_antenna_rf.kicad_sch"
-			(at 157.48 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "3V0_A" passive
-			(at 157.48 63.5 180)
-			(uuid "022b9690-fb24-5c16-990d-9ae9a8a091f9")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(pin "BATT_PROT_N" passive
-			(at 157.48 69.85 180)
-			(uuid "1fa5d6c5-b3ae-5aa1-ae17-a989b353bb86")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(pin "RF_P" passive
-			(at 243.84 88.9 0)
-			(uuid "a0953d5b-7bef-5a7e-9646-bc0b8cba10fc")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(pin "RF_N" passive
-			(at 243.84 96.52 0)
-			(uuid "56b7658b-2553-5893-bd66-e69c4b588421")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "ardf80-ng"
-				(path "/fc39af63-8aab-5e9e-be02-2e395778c159"
-					(page "3")
-				)
-			)
-		)
-	)
+    (at 157.48 53.34)
+    (size 86.36 71.12)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (stroke
+      (width 0.254)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0)
+    )
+    (uuid "4bb287d7-2f41-5ae9-92af-befd30f5749c")
+    (property "Sheetname" "02 Loop / momentary V-R sense"
+      (at 157.48 52.07 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "02_antenna_rf.kicad_sch"
+      (at 157.48 125.73 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (pin "3V0_A" passive
+      (at 157.48 63.5 180)
+      (uuid "022b9690-fb24-5c16-990d-9ae9a8a091f9")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (pin "BATT_PROT_N" passive
+      (at 157.48 69.85 180)
+      (uuid "1fa5d6c5-b3ae-5aa1-ae17-a989b353bb86")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (pin "RF_P" passive
+      (at 243.84 88.9 0)
+      (uuid "a0953d5b-7bef-5a7e-9646-bc0b8cba10fc")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify right)
+      )
+    )
+    (pin "RF_N" passive
+      (at 243.84 96.52 0)
+      (uuid "56b7658b-2553-5893-bd66-e69c4b588421")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify right)
+      )
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159"
+          (page "3")
+        )
+      )
+    )
+  )
 	(sheet
     (at 297.18 175.26)
     (size 91.44 66.04)

@@ -7,7 +7,7 @@
 	(title_block
     (title "ARDF80-NG / QSD / RF level / I-Q preamps")
     (date "2026-10-08")
-    (rev "M4")
+    (rev "M5")
     (company "80 m ARDF / Foxoring receiver")
     (comment 1 "M4: RF divider + high-Z I/Q; original QSD core retained")
   )
@@ -9088,7 +9088,7 @@
     (at 60.96 234.95 180)
     (unit 1)
     (in_bom yes)
-    (on_board no)
+    (on_board yes)
     (dnp no)
     (uuid "64c96319-4352-5973-89b6-958a9d6d2311")
     (property "Reference" "RV3"
@@ -9109,7 +9109,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "ARDF80:Potentiometer_Bourns_PDB182_K420K"
       (at 60.96 234.95 180)
       (effects
         (font
@@ -9181,7 +9181,7 @@
         (hide yes)
       )
     )
-    (property "Notes" "ONE external dual-gang 10k A2 (10%-midpoint) attenuation knob; CW louder. A:1=RF_N,2=RX_ATT_P,3=RF_P via J6. B:4=VREF_AUDIO,5=AF_LEVEL,6=AF_HP via J8. 20% track, 1% max residual. Keep RF harness very short. No mechanical mounting defined"
+    (property "Notes" "ONE PCB-mounted dual10k A2 pot, nearest-shaft R1=RF pins1/2/3, rear R2=AF pins4/5/6. CW louder. M5 hard requirement: mount on receiver PCB immediately behind front panel, adjacent QSD/coupling. NO RF harness; J6/J8 DNP and board-excluded. Law/values unchanged."
       (at 60.96 234.95 0)
       (effects
         (font
@@ -9276,8 +9276,8 @@
     (at 124.46 233.68 0)
     (unit 1)
     (in_bom yes)
-    (on_board yes)
-    (dnp no)
+    (on_board no)
+    (dnp yes)
     (uuid "4ff6471b-4bb1-5d58-b0de-18ace4924aa8")
     (property "Reference" "J6"
       (at 124.46 226.06 0)
@@ -9367,7 +9367,7 @@
         (hide yes)
       )
     )
-    (property "Notes" "RF gang RV3A, pins1/2/3 correspond CCW/wiper/CW; floating at QSD common mode, NEVER ground. Short harness adjacent to RF input"
+    (property "Notes" "M5 DNP / board-excluded historical terminal map ONLY. RV3 is directly PCB-mounted. Do not populate or connect an external attenuation harness."
       (at 124.46 233.68 0)
       (effects
         (font
@@ -9457,7 +9457,7 @@
     )
     (uuid "7ef23602-0f52-57a3-a41b-abbc0eba1d4c")
   )
-	(text "Voltage divider, NOT a direct winding shunt. CW=weak-signal/loud; CCW=strong-signal/quiet.\nJ6/RV3A: RF only; second gang RV3B on sheet05 through J8. No additional operating knob.\n10k track adds ~0.35dB ideal weak-setting loss. Keep RF harness <=20pF effective stray (assumption).\nNo V/R circuitry; J4 reserved contacts remain NC. PCB remains unrouted."
+	(text "Voltage divider, NOT a direct winding shunt. CW=weak-signal/loud; CCW=strong-signal/quiet.\nJ6/RV3A: RF only; second gang RV3B on sheet05 on same PCB component. No additional operating knob.\n10k track adds ~0.35dB ideal weak-setting loss. M5 requires direct PCB mounting near QSD; J6/J8 DNP, no RF harness.\nM5 V/R is on sheet02. RV3 directly on PCB; no RF harness. PCB remains unrouted."
     (at 20.32 259.08 0)
     (effects
       (font

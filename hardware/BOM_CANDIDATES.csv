@@ -9,13 +9,12 @@ U5,quadrature divider,"Nexperia 74LVC74AD,118",SO14,M3 fitted; Active; 1.65-3.6V
 U6,VFO logic buffer,"Nexperia 74LVC1G14GV,125",SOT-23-5 / SOT753,M3 fitted; Active; 1.65-5.5V; AC-coupled Schmitt buffer; sine-drive current needs measurement,VFO
 U7/U8,I/Q high-Z differential preamplifiers,Texas Instruments OPA2320AID,SOIC-8,M4 fitted; ACTIVE; 1.8-5.5V; differential gain 10.955; 2.2k/442R feedback bridge; exact BOM_M4.csv,Baseband
 U9,Complementary LP/HP phasing,STMicroelectronics TS912IDT,SOIC-8,M4 fitted; ACTIVE / volume production; 2.7-16V; 15.8k/10nF C0G; fixed lower-sideband selection,Audio
-Q_SENSE (future),sense JFET,MMBFJ202,SOT-23,DEFERRED / candidate only; not implemented; ACTIVE; broad distributor stock,Sense
 "R_CC1,R_CC2",USB-C Rd,5.1 kΩ 1%,0805,existing value; M1 exact references/MPNs in BOM_M1.csv,Power
 R_PROG,TP4056 programming resistor,3.3 kΩ 1%,0805,~0.36 A charge target; M1 exact references/MPNs in BOM_M1.csv,Power
 C_IN_LDO,LDO input,4.7 µF + 100 nF,0805/1206,close to LDO; M1 exact references/MPNs in BOM_M1.csv,Power
 C_OUT_LDO,LDO output,4.7 µF + 100 nF,0805/1206,close to LDO; M1 exact references/MPNs in BOM_M1.csv,Power
 C16-C19,QSD sampling capacitors,KEMET C0805C274K5RACTU; 270 nF,0805,M2 fitted unchanged; X7R 50V 10%; four same part/lot; M4 divider makes conditional pole knob-dependent; weak setting about 1.45kHz,QSD
-J4,external loop interface,Harwin M20-9980446,2x4 2.54mm THT,M2 fitted; W1/W_RX/gapped shield; W_VR and spare contacts NC,Antenna
+J4,external loop interface,Harwin M20-9980446,2x4 2.54mm THT,M2 loop values unchanged; M5 W_VR three turns at contacts5/6; spare8NC; shield7 gapped,Antenna
 C11,fixed resonant capacitance,KEMET C0805C560G5GACTU; 56 pF,0805,M2 fitted; C0G/NP0 2% 50V; adjacent C0G substitution after actual loop measurement,Antenna
 CT1,construction alignment trimmer,Vishay BFC280832659; 5.5-65 pF,THT 5x10mm pattern,M2 fitted; PP film 150V; top alignment only; max 10 cycles; project footprint; C3273327 / BC2772-ND / 594-2222-808-32659,Antenna
 R12,fixed loop damping,Yageo RC0805FR-0718KL; 18 kOhm,0805,M2 fitted; 1%; bandwidth baseline; not user attenuation system,Antenna
@@ -36,8 +35,8 @@ R31-R32 / C32-C33,Johnson feedback hold margin,Yageo 470R / KEMET 10pF C0G,0805,
 R28-R30,Clock/select edge damping,Yageo 100R /220R,0805,M3 fitted ; 100 ohm master; 220 ohm each QSD select; no extra fan-out,Clock
 U10,Summer and headphone driver,STMicroelectronics TS922IDT,SOIC-8,M4 fitted; ACTIVE / volume production; 2.7-12V; 3V headphone curves checked; audio gain 51/DC gain 1; 64R capsules plus 47R isolation,Audio
 U11,Buffered audio half-supply reference,Texas Instruments TLV9001IDBVR,SOT-23-5,M4 fitted; ACTIVE; 1.8-5.5V; non-U DBV pinout; independent 10k/10k bypassed divider; no QSD_VCM loading,Audio
-RV3,One normal attenuation knob,Bourns PDB182-K420K-103A2,Off-board dual rotary control,M4 fitted; dual 10k A2 10-percent midpoint audio taper; 20-percent track; max 1-percent residual; RF voltage divider and AF attenuation; CW louder; no board footprint; Mouser 652-PDB182K420K103A2,Attenuation
-J6/J8,RF/AF pot harness headers,Harwin M20-9990346,1x3 2.54mm THT,M4 fitted; 1 CCW /2 wiper /3 CW each gang; no ground pin; RF harness kept very short,Attenuation
+RV3,One normal attenuation knob,Bourns PDB182-K420K-103A2,PCB-mounted dual rotary control,M5 hard requirement: directly on receiver PCB behind front panel near QSD; manufacturer-derived PDB182-K footprint; M4 law/values unchanged; no RF harness,Attenuation
+J6/J8,Historical RF/AF terminal maps,Harwin M20-9990346,1x3 2.54mm THT,M5 DNP and board excluded; do not assemble or route harness headers; actual RV3 PCB footprint,Attenuation
 R35-R40 / R51-R52,I/Q gain and summing weights,Yageo RT0805BRD072K2L / RT0805BRD07442RL / RT0805BRD0710KL,0805,M4 fitted; 0.1-percent thin film; four 2.2k /two 442R /two 10k; retain rejection margin with original sampling-cap tolerance; exact BOM_M4.csv,Baseband
 R43-R50,Matched phasing arms,Yageo RC0805FR-0715K8L,0805,M4 fitted; 15.8k 1-percent; eight equal resistors; no alignment trim,Audio
 C40-C43,Phasing capacitors,KEMET C0805C103G5GACTU,0805,M4 fitted; 10nF C0G 2-percent 50V; same part in both branches; substitutes must retain tolerance/dielectric,Audio
@@ -45,3 +44,10 @@ C44,Summer low-pass feedback,KEMET C0805C182G5GACTU,0805,M4 fitted; 1.8nF C0G 2-
 C45,Audio high-pass/DC isolation,KEMET C0805C473K5RACTU,0805,M4 fitted; 47nF X7R 10-percent 50V; 10k AF track gives nominal 339Hz pole,Audio
 C47,Headphone DC isolation,Nichicon UWT1A101MCL1GB,SMD electrolytic 6.3x5.4mm,M4 fitted; 100uF 10V 20-percent; Mass Production; positive terminal toward driver; standard Nichicon footprint,Audio
 J7,Stereo headphone jack,Same Sky SJ1-3533NG,3.5mm THT horizontal,M4 fitted; current catalogue; standard KiCad CUI footprint; tip AC output /ring protected ground /sleeve NC; series 2x32R headphones,Audio
+Q3,High-Z E-antenna source follower,onsemi MMBF4393LT1G,SOT-23,"M5 Active; D1/S2/G3; IDSS 5-30mA, |Vp| 0.5-3V; bounded 3V model includes triode; no device selection; exact BOM_M5",Sense
+Q4/Q5,Emitter driver / common-base cascode,"Nexperia BC847B,215",SOT-23,M5 Active; B1/E2/C3; cascode reduces winding feedback and phase error; RF parameters require hardware qualification,Sense
+RV4,Internal V/R balance,Bourns 3296W-1-102LF; 1k,THT3296W,ONE internal multi-turn trim; pin1 through 68ohm to Q4 emitter; 2/3 ground strapped; max resistance=min sense; no phase knob,Sense
+SW2,Momentary front/back button,E-Switch TL2230OAF140,THT DPDT,"OA momentary, not EE latching; REST1-2/4-5, pins1/4NC; PRESS2-3/5-6 powers stage AND connects winding return; local footprint",Sense
+D4,Low-capacitance E-input static protection,Texas Instruments TPD1E01B04DPYR,DPY X1SON 1x0.6mm,Active; bidirectional +/-3.6V; 0.20pF typ /0.23pF max; manufacturer-derived footprint; no many-pF TVS substitute; qualify assembly ESD,Sense
+J9,E-whip / counterpoise interface,Harwin M20-9990246,1x2/2.54mm THT,"1=E_ANT, 2=protected ground; short 20-22cm whip assumption; no long coax; mechanical antenna deferred",Sense
+R57-R65/C52-C55,V/R bias/isolation/bypass,Yageo/KEMET/Murata; exact BOM_M5,0805; R63 1206 0.25W,1% resistors; 10nF C0G coupling; 10uF X5R +100nF X7R local bypass; no second regulator,Sense

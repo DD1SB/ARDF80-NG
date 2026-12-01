@@ -1,8 +1,8 @@
-# Block interfaces — through Milestone 4
+# Block interfaces — through Milestone 5
 
 ## Sheet plan for KiCad
 
-All six native sheets exist under `hardware/kicad/`. `01_power` remains unchanged from M1. `02_antenna_rf` implements the external loop/tuning/coupling interface and is unchanged from M2. `03_vfo_clock` implements the analog VFO, buffer and Johnson divider and is unchanged from M3. `04_qsd_baseband` retains the passive QSD and adds one RF attenuation gang plus high-impedance differential preamplifiers. `05_audio` implements fixed phasing, summing/filtering, the ganged AF attenuation, reference and headphones. No V/R circuitry, routing or mechanics is implemented.
+All six native sheets exist under `hardware/kicad/`. `01_power` remains unchanged from M1. `02_antenna_rf` retains M2 loop/tuning/coupling and adds M5 E-antenna, momentary V/R and reserved-winding injection. `03_vfo_clock` implements the analog VFO, buffer and Johnson divider and is unchanged from M3. `04_qsd_baseband` retains the passive QSD and adds one RF attenuation gang plus high-impedance differential preamplifiers. `05_audio` implements fixed phasing, summing/filtering, the ganged AF attenuation, reference and headphones. M5 completes V/R direction sense. No routing or mechanics is implemented; receiver features are frozen.
 
 - `ardf80-ng.kicad_sch` — root hierarchy / title / inter-sheet nets
 - `01_power.kicad_sch`
@@ -64,19 +64,19 @@ See [MILESTONE_2.md](../docs/MILESTONE_2.md) for preserved pin/phase mapping and
 
 Nominal complete weak-setting response is approximately −3 dB at 274/1471 Hz and −6 dB at 178/2005 Hz, including the QSD pole and fixed phasing response. No separate AF volume control or filter switch exists.
 
-### Remaining future control reservation
+### Implemented momentary control
 
-`SENSE_SW` is a future name only; there is no V/R pushbutton circuit. M3 uses `TUNE_V` internally. M4 attenuation uses two passive potentiometer gangs, without a control-voltage interface, AGC or digital control.
+SW2 is a physical DPDT momentary button on sheet02; no `SENSE_SW` voltage interface or digital input is needed. M3 uses `TUNE_V` internally. M4 attenuation uses two passive potentiometer gangs, without a control-voltage interface, AGC or digital control.
 
 ## Mechanical external connections
 
 - J_USB: USB-C charge input
 - J_BATT: 1S cell / holder connection (or solder pads depending final mechanical design)
-- J_LOOP: J4, external W1/W_RX and gapped shield; future W_VR contacts reserved
+- J_LOOP: J4, external W1/W_RX and gapped shield; W_VR injection at pins5/6
 - J_SENSE: E-field whip connection
 - J_HP: 3.5 mm stereo headphone jack, capsules intended in series where practical
 
-M1 concrete references are **J1 = J_USB** and **J2 = J_BATT**. J1 is GCT USB4105-GF-A; J2 is JST B2B-PH-K-S (pin 1 cell positive, pin 2 raw cell negative). **M2 J4 = J_LOOP**, Harwin M20-9980446 or an equivalent ordinary 2×4/2.54 mm header. **M4 J7 = J_HP**, Same Sky SJ1-3533NG. J_SENSE remains a future name only.
+M1 concrete references are **J1 = J_USB** and **J2 = J_BATT**. J1 is GCT USB4105-GF-A; J2 is JST B2B-PH-K-S (pin 1 cell positive, pin 2 raw cell negative). **M2 J4 = J_LOOP**, Harwin M20-9980446 or an equivalent ordinary 2×4/2.54 mm header. **M4 J7 = J_HP**, Same Sky SJ1-3533NG. **M5 J9 = J_SENSE**, Harwin M20-9990246 1×2/2.54 mm: pin1=E_ANT whip, pin2=protected-ground counterpoise.
 
 **J3 is DNP**, a 1×3, 2.54 mm optional future external clock-regulator connection: pin 1 `BATT_SW`, pin 2 `BATT_PROT_N`, pin 3 `3V0_CLK`. Remove R11 before supplying pin 3 from any separate regulator. No second regulator is implemented or populated.
 
@@ -84,7 +84,7 @@ M1 concrete references are **J1 = J_USB** and **J2 = J_BATT**. J1 is GCT USB4105
 | --- | --- | --- |
 | 1 / 2 | W1 start / finish | `LOOP_W1_P` / protected ground |
 | 3 / 4 | W_RX start / finish | `RF_P` / `RF_N`, floating DC-biased pair |
-| 5 / 6 | Reserved W_VR start / finish | NC; no V/R circuit or winding required in M2 |
+| 5 / 6 | M5 W_VR start/dot / finish | `VR_WIND_HI` via SW2 to switched local supply / `VR_WIND_LO` Q5 collector |
 | 7 | Gapped electrostatic shield | `BATT_PROT_N`, single-point connection |
 | 8 | Spare | NC |
 
@@ -106,15 +106,15 @@ The shield MUST have a gap; never connect it into a shorted turn. Never connect 
 
 J5 is a Harwin M20-9990346 or equivalent 1×3 / 2.54 mm header for **external RV1**. Pin 1 goes to RV1's CCW terminal 1 (`TUNE_FLOOR`), pin 2 to wiper 2 (`TUNE_WIPER`), pin 3 to CW terminal 3 (`VFO_3V`). There is **no ground pin on J5**. Use a 10 kΩ linear pot; CW raises receive frequency. RV1 is included in purchasing BOM but excluded from board, with no footprint pending mechanical design. Keep this harness at DC and away from RF/clock traces.
 
-CT2 sets the fully-CW high endpoint; RV2 sets the fully-CCW low endpoint/span. Only these are internal alignment controls. There is no digital tuning control or additional operator knob. All U5 asynchronous controls are tied HIGH; its two clocks share TP13's master net. Use existing TP5/TP6 for S0/S1, not duplicate pads. The required progression stays **S1,S0=00→01→11→10**; absolute startup phase is arbitrary.
+CT2 sets the fully-CW high endpoint; RV2 sets the fully-CCW low endpoint/span. These are the two frequency alignment controls; M5 adds one internal V/R balance trimmer RV4. There is no digital tuning control or additional operator knob. All U5 asynchronous controls are tied HIGH; its two clocks share TP13's master net. Use existing TP5/TP6 for S0/S1, not duplicate pads. The required progression stays **S1,S0=00→01→11→10**; absolute startup phase is arbitrary.
 
-See [MILESTONE_3.md](../docs/MILESTONE_3.md) for supply/timing compatibility, exact U5 pinout, calculations and clock qualification. These connections and the complete M3 sheet remain unchanged through M4.
+See [MILESTONE_3.md](../docs/MILESTONE_3.md) for supply/timing compatibility, exact U5 pinout, calculations and clock qualification. These connections and the complete M3 sheet remain unchanged through M5.
 
 M4 selects the lower RF sideband. For full carrier-band coverage at a 1 kHz beat, the current construction alignment targets are **14.484 MHz master fully CW (CT2)** and **14.004 MHz fully CCW (RV2)**. LO/select frequency is then 3.501–3.621 MHz; carrier frequency is LO minus 1 kHz, giving 3.500–3.620 MHz. The same two controls and circuit remain; the M4 script verifies the conditional M3 tolerance envelope at these offset targets. Ranges earlier in this document describe the original M3 zero-beat targets.
 
 ## Implemented M4 attenuation and headphones
 
-RV3 is **one physical Bourns PDB182-K420K-103A2**, dual 10 kΩ A2/10%-midpoint audio taper. Its A/B schematic units share the same part reference. CW raises level/sensitivity; CCW reduces it. It is included once in purchasing BOM and excluded from board pending mechanical design, like RV1. Three retained ERC footprint-filter warnings identify RV1 and both RV3 units; no check is disabled or excluded.
+RV3 is **one physical Bourns PDB182-K420K-103A2**, dual 10 kΩ A2/10%-midpoint audio taper. Its A/B schematic units share the same part reference. CW raises level/sensitivity; CCW reduces it. It is included once in purchasing BOM and **mounted directly on the receiver PCB immediately behind the front panel near QSD/coupling**. Footprint `ARDF80:Potentiometer_Bourns_PDB182_K420K` maps nearest-shaft R1 to RF pads1/2/3 and rear R2 to AF pads4/5/6. J6/J8 are DNP and board excluded; no external RF attenuation harness is allowed. One retained ERC footprint-filter warning identifies only external DC tuning pot RV1; no check is disabled or excluded.
 
 | Header pin | RV3 terminal | Net / assignment |
 | --- | --- | --- |
@@ -125,7 +125,7 @@ RV3 is **one physical Bourns PDB182-K420K-103A2**, dual 10 kΩ A2/10%-midpoint a
 | J8.2 | 5, gang B wiper (2′) | `AF_LEVEL` |
 | J8.3 | 6, gang B CW (3′) | `AF_HP` |
 
-J6/J8 are Harwin M20-9990346 1×3 /2.54 mm headers. **Neither header has a ground terminal.** RF terminals float near 1.5 V; audio return is buffered 1.5 V. Keep the RF harness very short and its effective stray capacitance near/below the assumed 20 pF allowance. Do not ground RF_N or connect pot electrical terminals to its case. Verify the physical CW/wiper assignment from the drawing before wiring; polarity is not inferred from which side of the pot is viewed.
+J6/J8 retain historical Harwin M20-9990346 terminal-map symbols but **must not be assembled or routed as harness headers**. **Neither map has a ground terminal.** RF terminals float near 1.5 V; audio return is buffered 1.5 V. Use short PCB traces at the dual pot; its effective stray capacitance and clock feedthrough require hardware qualification. The earlier 20 pF model allowance is not permission for a long RF harness. Do not ground RF_N or connect pot electrical terminals to its case. Verify the physical CW/wiper assignment from the drawing before wiring; polarity is not inferred from which side of the pot is viewed.
 
 The modeled 1 kHz level reductions are about 11.6/21.7/43.5/66.0/76.8 dB at 90/75/50/10/5% CW travel. With 1% maximum residual in both gangs, the endpoint range is 77.7 dB; actual taper/feedthrough and useful range require qualification. Loading changes modeled loop Q approximately 22.7–27.8 with fixed R12=18 kΩ. The first gang attenuates before QSD/amplification, the second before headphone gain.
 
@@ -135,4 +135,22 @@ The modeled 1 kHz level reductions are about 11.6/21.7/43.5/66.0/76.8 dB at 90/7
 | R, ring | `BATT_PROT_N` | Capsule-series return |
 | S, sleeve | Explicit NC | Headphones' internal shared junction connects capsules in series |
 
-Use ordinary passive stereo headphones approximately 2×32 Ω, shared sleeve; their effective series load is 64 Ω. Electrical polarity between capsules is opposite. No DC is intentionally supplied to them. The design driver allowance is 0.8 V peak into 111 Ω total, about 1.66 mW delivered to the pair; power/distortion/stability and plug transients must be measured. There is no extra user volume control. No V/R electronics or PCB/mechanical work is implemented.
+Use ordinary passive stereo headphones approximately 2×32 Ω, shared sleeve; their effective series load is 64 Ω. Electrical polarity between capsules is opposite. No DC is intentionally supplied to them. The design driver allowance is 0.8 V peak into 111 Ω total, about 1.66 mW delivered to the pair; power/distortion/stability and plug transients must be measured. There is no extra user volume control. V/R is implemented in sheet02. No PCB/mechanical work is implemented.
+
+## Implemented M5 E-antenna and injection interface
+
+| Connection | Electrical requirement |
+| --- | --- |
+| J9.1 E_ANT | Short 20–22 cm-class whip assumption; high-Z gate feed through low-C D4 and R58=1 kΩ; no long coax; no gate test pad |
+| J9.2 | BATT_PROT_N counterpoise; never raw cell negative |
+| J4.5 W_VR start/dot | VR_WIND_HI; pressed SW2 connects to locally bypassed VR_3V; released open |
+| J4.6 W_VR finish | VR_WIND_LO; Q5 collector; winding supplies the cascode current |
+| W_VR | One three-turn insulated winding, same mean area/axis as W1; no connection to W1/W_RX/shield. Nominal L≈5.625 µH/M≈9 µH at assumed k=.8, not measured |
+| SW2 | TL2230OAF140 momentary DPDT: REST1–2/4–5,1/4 NC; PRESS2–3/5–6; powers stage and connects winding return. No latch/debounce |
+| RV4 | One INTERNAL 1 kΩ balance rheostat; pins2/3 grounded; pin1 through 68 Ω to Q4 emitter; maximum resistance=minimum injection |
+| TP17 | VR_3V local switched supply; DC probe |
+| TP18 | E_BUFFER Q3 source DC; current≈Vs/1 kΩ; do not use a long RF probe lead during field alignment |
+
+Dots: W1 start=J4.1 and W_VR start=J4.5, same winding circulation viewed from the same face. Reverse only J4.5/J4.6 if the intended front/rear sense reverses. W_RX/QSD/clock mapping remains unchanged. Align CT1 in normal magnetic mode with all windings fitted, then RV4 for rear audio minimum while holding the button in a distant stable transmitter field. Whip/counterpoise and operator/environment affect amplitude/phase; actual rear-null depth is unmeasured.
+
+The former one-turn auxiliary suggestion is replaced by the calculated three-turn M5 electrical requirement; frame/winding geometry and mechanical antenna construction remain deferred. Full device-spread, phase/loading/current assumptions and complete receiver qualification questions are in [MILESTONE_5.md](../docs/MILESTONE_5.md). No further receiver feature is planned before prototype hardware.

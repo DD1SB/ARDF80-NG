@@ -1,6 +1,6 @@
 # Design definition v0.1
 
-Milestones 1–4 implement the schematic signal path from tuned-loop coupling and clocked QSD through differential amplification, fixed image rejection, one-knob attenuation and headphones. Power, antenna and VFO/clock sheets remain byte-for-byte unchanged. M4 extends the QSD sheet at its RF input and raw outputs without changing existing core values or sampling assignments. See [MILESTONE_4.md](MILESTONE_4.md) for the current implementation, calculations and hardware qualification items, [MILESTONE_3.md](MILESTONE_3.md) for the clock, [MILESTONE_2.md](MILESTONE_2.md) for loop/QSD assumptions, and [MILESTONE_1.md](MILESTONE_1.md) for power. V/R, routing and mechanics remain deferred.
+Milestones 1–5 implement the complete schematic from tuned-loop coupling and clocked QSD through differential amplification, fixed image rejection, one-knob attenuation, headphones and momentary V/R sense. Power and VFO/clock sheets remain byte-for-byte unchanged; M5 extends the reserved antenna winding contacts. M4 extends the QSD sheet at its RF input and raw outputs without changing existing core values or sampling assignments. See [MILESTONE_5.md](MILESTONE_5.md) for the final electrical freeze, [MILESTONE_4.md](MILESTONE_4.md) for baseband/audio, calculations and hardware qualification items, [MILESTONE_3.md](MILESTONE_3.md) for the clock, [MILESTONE_2.md](MILESTONE_2.md) for loop/QSD assumptions, and [MILESTONE_1.md](MILESTONE_1.md) for power. PCB routing and mechanics remain deferred. There are no additional receiver features planned before prototype qualification.
 
 ## 1. Reference target
 
@@ -33,13 +33,14 @@ Clock chain:
   -> QSD select inputs
 ```
 
-Future sense chain (not implemented):
+Implemented M5 sense chain:
 
 ```
-E-field whip
-  -> low-current JFET sense stage
-  -> dedicated one-turn loop coupling winding
-  -> momentary F/B button
+E-field whip / low-C static protection
+  -> MMBF4393 source follower
+  -> BC847B emitter-degenerated driver + BC847B cascode
+  -> dedicated three-turn W_VR injection winding
+  -> one internal balance adjustment; momentary power + winding-return isolation
 ```
 
 Power chain:
@@ -54,16 +55,17 @@ USB-C 5 V
   -> 3V0_RX
 ```
 
-## 3. Decisions intentionally NOT frozen yet
+## 3. Hardware qualification within the electrical feature freeze
 
-These are resolved in the schematic design, not by building separate experimental boards:
+The receiver features/topology are frozen. These component/antenna assumptions require measurement on the first prototype:
 
 - exact loop inductance / turn geometry after CAD geometry is fixed;
 - final loop coupling strength/winding substitution after measurement (M2 default: six W1 turns to one W_RX turn; no PCB transformer);
 - actual dual-pot law/gang tracking, RF stray capacitance and useful strong-signal range (M4 electrical topology implemented);
 - VFO startup, actual tuning envelope and drift after first-hardware qualification (M3 values implemented);
 - actual I/Q balance and image rejection with the implemented fixed R/C network;
-- headphone stability, power/distortion and completed receiver current/noise performance.
+- headphone stability, power/distortion and completed receiver current/noise performance;
+- V/R transistor bias/phase, whip effective height/capacitance, W_VR coupling/parasitics, inactive loading and actual rear-null balance.
 
 Pads/options for one adjacent value on critical passives are acceptable on PCB v0.1. Dedicated SMA test architecture is not.
 
@@ -71,7 +73,7 @@ Pads/options for one adjacent value on critical passives are acceptable on PCB v
 
 A plain linear-pot shunt would compress useful RF attenuation into a small part of rotation. M4 instead implements a **dual 10 kΩ A2 audio-taper voltage divider**: one gang divides the floating W_RX voltage before the QSD; the second divides filtered audio before headphone gain. No active RF variable-gain device is needed. The manufacturer specifies 10% midpoint taper; the documented approximate law gives 43.5 dB total level reduction at half travel and 77.7 dB endpoint range with 1% residual resistance. CW is louder. No second level knob is added.
 
-The first gang changes QSD source resistance and hence the sampling pole; the model explicitly includes this. Fixed 18 kΩ loop damping is unchanged. Nominal modeled loaded Q varies about 22.7–27.8, with no LC detuning in the resistive model. RF harness parasitics remain a qualification item; keep that harness very short. Actual attenuation/overload performance is not guaranteed by the taper approximation.
+The first gang changes QSD source resistance and hence the sampling pole; the model explicitly includes this. Fixed 18 kΩ loop damping is unchanged. Nominal modeled loaded Q varies about 22.7–27.8, with no LC detuning in the resistive model. **M5 hard requirement:** RV3 mounts directly on the receiver PCB immediately behind the front panel, close to QSD/coupling. A long RF harness is not permitted; J6/J8 are DNP and board excluded. The manufacturer-derived dual-pot footprint resolves the previous external-control ambiguity. Actual attenuation/overload performance is not guaranteed by the taper approximation.
 
 ## 5. Power philosophy
 
@@ -81,7 +83,7 @@ A second LDO is not populated by default. The PCB should contain a 0-ohm/ferrite
 
 ## 6. Implemented M2 design
 
-The external air-core loop has a documented J4 interface for W1, floating W_RX, gapped shield ground and unconnected future W_VR/spare contacts. The approximately 220 mm/six-turn hypothesis does not define PCB mechanics. The shield must never form a shorted turn.
+The external air-core loop has a documented J4 interface for W1, floating W_RX, gapped shield ground and M5 W_VR injection contacts and one unconnected spare contact. The approximately 220 mm/six-turn hypothesis does not define PCB mechanics. The shield must never form a shorted turn.
 
 **DESIGN ASSUMPTION:** nominal L=22.5 µH, unloaded Q=150. C11=56 pF C0G/NP0, 2%, plus CT1=5.5–65 pF provides construction alignment. Including the assumed 2–8 pF parasitics, the tolerance calculation covers 18–27 µH over 3.500–3.620 MHz. Actual loop parameters are not measured. R12=18 kΩ provides fixed damping for band-centre alignment; M4 adds attenuation downstream of W_RX without modifying this sheet.
 
@@ -91,7 +93,7 @@ Default magnetic step-down is six W1 turns to one W_RX turn, with no PCB transfo
 
 Raw differential outputs have nominal 1.5 V common mode and an original estimated 1.43 kHz integration pole in the unity-coupling model. M4's OPA2320 inputs are high impedance/low bias; no raw-node shunts are added. With the attenuator fitted, the conditional weak-setting pole is about 1.45 kHz and varies with the knob. The fixed M4 phase/sum network rejects the upper RF sideband.
 
-**TO BE VERIFIED ON HARDWARE:** loop L/Q/parasitics, effective turns ratio/coupling, actual QSD loading and pole, clock artifacts and I/Q balance. There is no measured sensitivity, noise-figure or sideband-rejection claim. PCB placement/routing, mechanics and V/R remain deferred.
+**TO BE VERIFIED ON HARDWARE:** loop L/Q/parasitics, effective turns ratio/coupling, actual QSD loading and pole, clock artifacts and I/Q balance. There is no measured sensitivity, noise-figure or sideband-rejection claim. PCB placement/routing and mechanics remain deferred; M5 implements the reserved V/R function.
 
 ## 7. Implemented M3 design
 
@@ -101,7 +103,7 @@ The VFO uses Q2 BC847B, L1 Coilcraft 1008CS-182XGRC, 1.8 µH ±2%, C23/C24=27/22
 
 **DESIGN ASSUMPTION:** typical MACOM below 3 V curve and 18 pF effective loading give 14.000–14.480 MHz with 1.540–2.990 V bias. All 2,048 conditional tolerance corners fit the two adjustments; the actual diode curve/active parasitics are not guaranteed by this model. Allow 5–10 mA additional M3 current including sine-drive buffer current. Limited transient evidence supports startup/buffer crossing under its stated assumptions.
 
-**TO BE VERIFIED ON HARDWARE:** production startup, actual large-signal C/V, alignment range, warm-up/outdoor drift, supply pulling, clock duty/current and antenna feedthrough. Practical operation without continuous retuning is an acceptance goal, not a measured result. The M3 sheet is unchanged by M4.
+**TO BE VERIFIED ON HARDWARE:** production startup, actual large-signal C/V, alignment range, warm-up/outdoor drift, supply pulling, clock duty/current and antenna feedthrough. Practical operation without continuous retuning is an acceptance goal, not a measured result. The M3 sheet is unchanged through M5.
 
 ## 8. Implemented M4 design
 
@@ -111,6 +113,14 @@ The VFO uses Q2 BC847B, L1 Coilcraft 1008CS-182XGRC, 1.8 µH ±2%, C23/C24=27/22
 
 U10 TS922IDT supplies a gain-4.7/branch summer with 1.88 kHz pole and a headphone stage with audio gain 51/DC gain one. C45/10 kΩ pot gives a 339 Hz high-pass pole. The headphone output uses 47 Ω isolation and 100 µF coupling into series 2×32 Ω capsules: tip output, ring protected ground, sleeve NC. A 0.8 V peak driver allowance gives about 1.66 mW total capsule power; distortion/stability must be verified. M4 idle estimate is 8.4 mA; allow 12 mA plus approximately 3 mA signal-dependent current until measured.
 
-**TO BE VERIFIED ON HARDWARE:** image rejection with real I/Q mismatch/clock phase, audio/reference noise, DC offsets, all-stage clipping, actual dual-pot law/range, loop detuning/Q with its RF harness, headset transients/drive/distortion, current and antenna self-interference. See the reproducible gain/loading/tolerance calculations in [MILESTONE_4.md](MILESTONE_4.md). No V/R, AGC, extra user control, PCB routing or mechanical design is implemented.
+**TO BE VERIFIED ON HARDWARE:** image rejection with real I/Q mismatch/clock phase, audio/reference noise, DC offsets, all-stage clipping, actual dual-pot law/range, loop detuning/Q with the PCB-mounted RF pot, headset transients/drive/distortion, current and antenna self-interference. See the reproducible gain/loading/tolerance calculations in [MILESTONE_4.md](MILESTONE_4.md). M5 adds only the planned momentary V/R control. No AGC, extra mode, PCB routing or mechanical design is implemented.
 
 The fixed lower-sideband choice requires LO above the carrier. Align the existing M3 controls at 14.004–14.484 MHz master to cover 3.500–3.620 MHz carriers with a 1 kHz beat. The conditional M3 model passes all original 2048 tolerance corners at these targets. Its schematic, values and number of adjustments remain unchanged; actual alignment and drift still require hardware qualification.
+
+## 9. Implemented M5 direction sense and freeze
+
+**CONFIRMED:** current-production MMBF4393LT1G and BC847B,215 package/pin maps; momentary TL2230 OA contact sequence; TPD1E01B04DPYR 0.23 pF maximum capacitance; native connections and reproducible conditional arithmetic. One internal RV4=1 kΩ rheostat controls current-driver emitter feedback. A DPDT button energizes the local 47 Ω/10 µF/100 nF supply and connects the three-turn W_VR return only while pressed. Released, both paths open. Every return is protected ground; M1–M4 electrical values and sampling polarity are retained.
+
+**DESIGN ASSUMPTION:** 20–22 cm E whip, 0.10–0.11 m effective height, 3–8 pF antenna capacitance; three-turn W_VR on the same mean loop area, nominal M=9 µH. W1 dot=J4.1 / W_VR dot=J4.5, same circulation. If front/rear sense reverses, swap only J4.5/6. The bounded model reaches equal magnitude with RV4 approximately 10–542 Ω and phase −26.9…−13.4°, rather than assuming perfect phase. Expected added current is 1.74 mA at nominal balance, with a modeled 0.62–5.63 mA full-setting range. Whole-receiver estimates are 17.23 mA normal, 18.96 mA pressed and 36.41 mA conservative allowance.
+
+**TO BE VERIFIED ON HARDWARE:** DC/RF device spread at 3 V, actual balance and rear-null depth, inactive winding loading/detuning, E-input protection, operator/environment influence, clock pickup/re-radiation and switch clicks. Field alignment uses a distant transmitter, normal holding orientation and one rear-minimum adjustment. No phase knob or polarity switch is added. See [MILESTONE_5.md](MILESTONE_5.md) for the phasor model, current/runtime budget, complete integration review and all acceptance checks. Receiver electrical features are frozen; later work is prototype/layout/mechanical implementation and qualification of this design.
