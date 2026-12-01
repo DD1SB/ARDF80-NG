@@ -1,12 +1,32 @@
 // Corrected M6 fit concept: the47x168x33mm body is the HAND GRIP.
 // Original parametric geometry CC0. Not production enclosure cosmetics.
-// Loop and PCB planeXY, +Y top; F.CuZ0. Both rotary axes+X on ONE
-// narrow longitudinal primary control face. Adjacent +Z face is thumb/V-R.
+// Local electronics coordinates: PCB planeXY, +Y long axis, F.CuZ0.
+// Assembly: roll the COMPLETE body -90deg about its longitudinal centreline.
+// Loop stays inXY; rotary shafts become+Z and thumb/V-R faces-X.
 include <m6-parameters.scad>
 $fn=72;
 view="assembly";
 show_front_lid=false; show_rear_hatch=false; show_foil=true;
-show_access=true; show_components=true; show_whip=true; segment=0;
+show_components=true; show_whip=true; segment=0;
+// Validation volumes are independent of physical receiver parts.
+show_clearances=false;
+show_service_access=false;
+show_cable_envelopes=false;
+show_alignment_guides=false;
+show_access=false; //legacy shortcut for plug/tool envelopes
+body_roll_deg=-90;
+body_axis_z=(rear_z+front_z)/2; //retain the enclosure centre atX0/Z9.5
+// Local component-side service cover, near J4; all seven leads share this port.
+winding_exit_local=[-5.73,79,26];
+winding_exit_d=5.6;
+winding_wire_d=0.6;
+winding_bend_r=2.5;
+winding_service_reserve=3;
+include <winding-leads.scad>
+module roll_body(){
+ translate([0,0,body_axis_z])rotate([0,body_roll_deg,0])
+ translate([0,0,-body_axis_z])children();
+}
 module slab(x,y,z,w,h,d){translate([x,y,z])cube([w,h,d]);}
 module along_y(x,y,z,d,l){translate([x,y,z])rotate([-90,0,0])cylinder(d=d,h=l);}
 module along_x(x,y,z,d,l){translate([x,y,z])rotate([0,90,0])cylinder(d=d,h=l);}
@@ -22,8 +42,10 @@ module access_holes(){
  slab(case_w/2-7,usb_xy[1]-6,-2.3,12,12,8);
  slab(case_w/2-7,power_xy[1]-5,0,12,10,5); //existing recessed power/service slide
  along_y(12,case_h/2-8,18,4,16); //insulated flexible E-whip base
- // Left-upper paired RF/winding harness to110degree keyed exit comb.
- along_x(-case_w/2-4,72,0,5,12);
+ // Rounded upper cover exit: three labelled pairs plus insulated shield return.
+ translate([winding_exit_local[0],winding_exit_local[1],front_z-wall-1])cylinder(d=winding_exit_d,h=wall+2);
+ translate([winding_exit_local[0],winding_exit_local[1],front_z-.5])cylinder(d1=winding_exit_d,d2=winding_exit_d+1,h=.6);
+ translate([winding_exit_local[0],winding_exit_local[1],front_z-wall-.1])cylinder(d1=winding_exit_d+1,d2=winding_exit_d,h=.6);
  for(q=align_xy)translate([q[0],q[1],front_z-4])cylinder(d=5,h=8);
  for(s=[-1,1],t=[-1,1])along_x(s<0?-case_w/2-5:case_w/2-7,t*66,12,3.6,12);
  for(q=mount_xy)translate([q[0],q[1],rear_z-1])cylinder(d=3.6,h=front_z-rear_z+3);
@@ -116,17 +138,34 @@ module loop_shield(){
  color([.82,.45,.2,.6])translate([0,0,-foil_w/2])rotate([0,0,gap_angle+foil_gap/foil_r*180/PI/2])rotate_extrude(angle=360-foil_gap/foil_r*180/PI)translate([foil_r,0])square([.05,foil_w]);
 }
 module covers(){
- color([.65,.75,.85,.3])translate([0,0,-7])difference(){cylinder(r=foil_r,h=14);cylinder(r=110.4,h=15);}
+ color([.65,.75,.85,.3])difference(){
+  translate([0,0,-7])difference(){cylinder(r=foil_r,h=14);cylinder(r=110.4,h=15);}
+  // Small insulating-sleeve bore at the EXISTING comb for the sole J4.7 tail.
+  // Copper foil itself stays continuous here; its only gap remains90degrees.
+  rotate([0,0,exit_angle])along_x(110.2,0,0,1.2,1.3);
+ }
 }
 
 module struts(){
- // Four nonconductive forks with removable body tabs andnylonM3 frame clamps.
- for(s=[-1,1],t=[-1,1])color([.7,.75,.85])difference(){
-  intersection(){
-   hull(){slab(s<0?-case_w/2-4:case_w/2,t*66-4,9,4,8,6);slab(s<0?-47:39,t*97-5,-3,8,10,6);}
-   translate([0,0,-3])cylinder(r=108.3,h=18);
+ // Fixed frame ends; body-side tabs/holes follow the rigid longitudinal roll.
+ // The attachment interface adapts; no electronics part moves independently.
+ // Travel outside the rolled case before descending/rising to the frame.
+ // Lower +Z fork doglegs towardY-54 to clear the upward USB plug envelope.
+ for(s=[-1,1],t=[-1,1])let(
+  bridge_y=s>0&&t<0?-54:t*66,
+  tab_z=s>0?body_axis_z+case_w/2:body_axis_z-case_w/2-4,
+  inner_x=body_axis_z-15,
+  outer_x=s>0?(front_z-rear_z)/2+2:-(front_z-rear_z)/2-6
+ )color([.7,.75,.85])difference(){
+  union(){
+   hull(){roll_body()slab(s<0?-case_w/2-4:case_w/2,t*66-4,9,4,8,6);slab(inner_x,bridge_y-4,tab_z,6,8,4);}
+   hull(){slab(inner_x,bridge_y-4,tab_z,6,8,4);slab(outer_x,bridge_y-4,tab_z,4,8,4);}
+   intersection(){
+    hull(){slab(outer_x,bridge_y-4,tab_z,4,8,4);slab(s<0?-47:39,t*97-5,-3,8,10,6);}
+    translate([0,0,-case_w])cylinder(r=108.3,h=2*case_w);
+   }
   }
-  along_x(s<0?-case_w/2-5:case_w/2-1,t*66,12,3.6,6);
+  roll_body()along_x(s<0?-case_w/2-5:case_w/2-1,t*66,12,3.6,6);
   translate([s*104.5*cos(65),t*104.5*sin(65),-4])cylinder(d=3.6,h=8);
  }
 }
@@ -171,19 +210,60 @@ module board(){
  color([.12,.12,.12])slab(ntc_xy[0]-1,ntc_xy[1]-.6,0,2,1.2,.9);
  color([.2,.6,.7])slab(ntc_xy[0]-2,ntc_xy[1]-2,.9,4,4,2.6);
 }
-module access_envelopes(){
+module connector_clearances(){
  // Representative25mmheadphoneplug lower-left and28mmUSB lower-right.
  color([.1,.8,.3,.3])along_x(-49,jack_xy[1],7,10,25.5);
  color([.1,.8,.3,.3])slab(case_w/2,usb_xy[1]-6,-2.3,28,12,8);
+}
+module alignment_guides(){
  for(q=align_xy)color([.1,.8,.3,.2])translate([q[0],q[1],11])cylinder(d=4,h=30);
 }
-module assembly(){
- frame();windings();covers();if(show_foil)loop_shield();struts();enclosure();
+module service_access(){
+ // Battery lift through the component-side hatch; guide only, not a part.
+ color([.2,.6,1,.2])hull(){
+  along_y(battery_c[0],battery_c[1]-battery_l/2,battery_c[2],battery_d,battery_l);
+  along_y(battery_c[0],battery_c[1]-battery_l/2,battery_c[2]+40,battery_d,battery_l);
+ }
+}
+module access_envelopes(){connector_clearances();alignment_guides();}
+function unit_vec(v)=v/norm(v);
+function cable_tangent(p,i)=i==0?unit_vec(p[1]-p[0]):i==len(p)-1?unit_vec(p[i]-p[i-1]):unit_vec(unit_vec(p[i]-p[i-1])+unit_vec(p[i+1]-p[i]));
+module cable_tube(points,d){
+ // Closed swept mesh avoids hundreds of overlapping helper spheres.
+ n=12;last=len(points)-1;
+ rings=[for(i=[0:last],k=[0:n-1])let(
+  t=cable_tangent(points,i),a=unit_vec(cross(t,[0,0,1])),b=cross(t,a)
+ )points[i]+d/2*(cos(k*360/n)*a+sin(k*360/n)*b)];
+ vertices=concat(rings,[points[0],points[last]]);
+ faces=concat([for(k=[0:n-1])[(last+1)*n,k,(k+1)%n]],
+  [for(i=[0:last-1],k=[0:n-1],triangle=[0:1])triangle==0?
+   [i*n+k,(i+1)*n+k,(i+1)*n+(k+1)%n]:
+   [i*n+k,(i+1)*n+(k+1)%n,i*n+(k+1)%n]],
+  [for(k=[0:n-1])[(last+1)*n+1,last*n+(k+1)%n,last*n+k]]);
+ polyhedron(points=vertices,faces=faces,convexity=4);
+}
+module winding_leads(){
+ // Real insulated conductors, always present. Pair order and dots stay fixed.
+ for(i=[0:6])color(winding_lead_colors[i])cable_tube(winding_lead_paths[i],winding_wire_d);
+}
+module cable_envelopes(){
+ for(i=[0:6])color([.8,.3,.8,.25])cable_tube(winding_lead_paths[i],winding_wire_d+1);
+}
+module electronics_assembly(){
+ enclosure();
  if(show_front_lid)lid();if(show_rear_hatch)hatch();
- for(a=[45,135,225,315])rotate([0,0,a])splice();
  board();cradle();panel_button();
  color([.28,.5,.28])along_y(battery_c[0],battery_c[1]-battery_l/2,battery_c[2],battery_d,battery_l);
  if(show_whip)color([.9,.55,.1])along_y(12,case_h/2,18,1.5,210); //ahead of frameZ+/-9
- if(show_access)access_envelopes();
+}
+module assembly(){
+ frame();windings();covers();if(show_foil)loop_shield();struts();
+ for(a=[45,135,225,315])rotate([0,0,a])splice();
+ roll_body()electronics_assembly();
+ winding_leads();
+ if(show_clearances||show_access)roll_body()connector_clearances();
+ if(show_service_access)roll_body()service_access();
+ if(show_alignment_guides||show_access)roll_body()alignment_guides();
+ if(show_cable_envelopes)cable_envelopes();
 }
 if(view=="frame")frame();else if(view=="frame_quadrant")quadrant();else if(view=="splice")splice();else if(view=="enclosure")enclosure();else if(view=="lid")lid();else if(view=="cradle")cradle();else if(view=="hatch")hatch();else if(view=="rear_cover")rear_cover();else assembly();
