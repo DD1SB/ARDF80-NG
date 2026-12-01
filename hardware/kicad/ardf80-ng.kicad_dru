@@ -1,0 +1,7 @@
+(version 1)
+# J7 only: threaded jack overhang and the frozen rounded lower PCB corner.
+# 0.25mm copper-to-edge is compatible with ordinary routed-edge manufacture.
+# All other components retain the project's 0.5mm copper-to-edge constraint.
+(rule "PJ324M0 lower-edge pads"
+ (condition "A.Type == 'Pad' && A.memberOfFootprint('J7')")
+ (constraint edge_clearance (min 0.25mm)))

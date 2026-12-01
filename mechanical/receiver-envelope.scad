@@ -4,6 +4,7 @@
 // Assembly: roll the COMPLETE body -90deg about its longitudinal centreline.
 // Loop stays inXY; rotary shafts become+Z and thumb/V-R faces-X.
 include <m6-parameters.scad>
+include <j7-pj324m0.scad>
 $fn=72;
 view="assembly";
 show_front_lid=false; show_rear_hatch=false; show_foil=true;
@@ -37,8 +38,8 @@ module access_holes(){
  for(q=pot_axes){along_x(case_w/2-8,q[1],q[2],8.5,16);along_x(case_w/2-1,q[1],q[2],12,5);}
  // Side/thumb button is off board in captive insulated carrier, no rest preload.
  translate([vr_c[0],vr_c[1],front_z-4])cylinder(d=10.8,h=8);
- // Left lower headphone exit: NC sleeve must never touch grounded enclosure foil.
- along_x(-case_w/2-4,jack_xy[1],7,8,12);
+ // PJ-324M0 barrel is protected GND; foil is isolated to preserve TP4's sole bond.
+ jack_panel_cuts();
  slab(case_w/2-7,usb_xy[1]-6,-2.3,12,12,8);
  slab(case_w/2-7,power_xy[1]-5,0,12,10,5); //existing recessed power/service slide
  along_y(12,case_h/2-8,18,4,16); //insulated flexible E-whip base
@@ -52,8 +53,10 @@ module access_holes(){
 }
 module enclosure(){
  color([.72,.78,.86,.3])difference(){
-  shell_volume();
-  translate([0,0,rear_z+wall])linear_extrude(height=front_z-rear_z)rounded_rectangle(case_w-2*wall,case_h-2*wall,2.5);
+  union(){difference(){
+   shell_volume();
+   translate([0,0,rear_z+wall])linear_extrude(height=front_z-rear_z)rounded_rectangle(case_w-2*wall,case_h-2*wall,2.5);
+  }jack_panel_support();}
   access_holes();
  }
  // Rear boss height fixesPCB atZ=-1.6; independent front battery hatch.
@@ -176,6 +179,7 @@ module cradle(){
   slab(-5,ntc_xy[1]-5,2,10,10,14);
   //RV2 access notches theupper cradle end, clear of thecell.
   for(q=align_xy)translate([q[0],q[1],2])cylinder(d=5,h=28); //thermal pad pressure window
+  jack_body_clearance(); //only the new jack's lower cradle corner is relieved
  }
  // Removable padded clamp bridges at ends; fasten to frontcover, no cell contact.
  for(y=[battery_c[1]-27,battery_c[1]+27])color([.55,.65,.8])difference(){
@@ -203,8 +207,7 @@ module board(){
   color([.55,.55,.6])along_x(q[0]+6.5,q[1],q[2],6,13.5);
   color([.1,.1,.12])along_x(q[0]+12,q[1],q[2],18,12); //8mmshaft engagement
  }
- color([.1,.1,.12])slab(jack_xy[0]+1.2,jack_xy[1]-4.1,0,14,8.2,12.5);
- color([.5,.5,.5])along_x(jack_xy[0]-5.2,jack_xy[1],7,6,4);
+ headphone_jack();
  color([.5,.5,.5])slab(usb_xy[0]-4,usb_xy[1]-4.47,0,7.35,8.94,3.31);
  color([.1,.1,.12])slab(power_xy[0]-1.25,power_xy[1]-3.25,0,2.5,6.5,3.5);
  color([.12,.12,.12])slab(ntc_xy[0]-1,ntc_xy[1]-.6,0,2,1.2,.9);
@@ -212,13 +215,14 @@ module board(){
 }
 module connector_clearances(){
  // Representative25mmheadphoneplug lower-left and28mmUSB lower-right.
- color([.1,.8,.3,.3])along_x(-49,jack_xy[1],7,10,25.5);
+ color([.1,.8,.3,.3])along_x(jack_panel_outer_x-27,jack_xy[1],jack_axis_z,10,25);
  color([.1,.8,.3,.3])slab(case_w/2,usb_xy[1]-6,-2.3,28,12,8);
 }
 module alignment_guides(){
  for(q=align_xy)color([.1,.8,.3,.2])translate([q[0],q[1],11])cylinder(d=4,h=30);
 }
 module service_access(){
+ jack_service_access();
  // Battery lift through the component-side hatch; guide only, not a part.
  color([.2,.6,1,.2])hull(){
   along_y(battery_c[0],battery_c[1]-battery_l/2,battery_c[2],battery_d,battery_l);
@@ -253,6 +257,7 @@ module electronics_assembly(){
  enclosure();
  if(show_front_lid)lid();if(show_rear_hatch)hatch();
  board();cradle();panel_button();
+ if(show_foil)jack_foil_patch();
  color([.28,.5,.28])along_y(battery_c[0],battery_c[1]-battery_l/2,battery_c[2],battery_d,battery_l);
  if(show_whip)color([.9,.55,.1])along_y(12,case_h/2,18,1.5,210); //ahead of frameZ+/-9
 }
@@ -264,6 +269,7 @@ module assembly(){
  if(show_clearances||show_access)roll_body()connector_clearances();
  if(show_service_access)roll_body()service_access();
  if(show_alignment_guides||show_access)roll_body()alignment_guides();
+ if(show_clearances)roll_body()color([1,.4,.1,.15])jack_foil_keepout();
  if(show_cable_envelopes)cable_envelopes();
 }
 if(view=="frame")frame();else if(view=="frame_quadrant")quadrant();else if(view=="splice")splice();else if(view=="enclosure")enclosure();else if(view=="lid")lid();else if(view=="cradle")cradle();else if(view=="hatch")hatch();else if(view=="rear_cover")rear_cover();else assembly();

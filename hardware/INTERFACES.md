@@ -76,7 +76,7 @@ SW2 is a physical DPDT momentary button on sheet02; no `SENSE_SW` voltage interf
 - J_SENSE: E-field whip connection
 - J_HP: 3.5 mm stereo headphone jack, capsules intended in series where practical
 
-M1 concrete references are **J1 = J_USB** and **J2 = J_BATT**. J1 is GCT USB4105-GF-A; J2 is JST B2B-PH-K-S (pin 1 cell positive, pin 2 raw cell negative). **M2 J4 = J_LOOP**, Harwin M20-9980446 or an equivalent ordinary 2×4/2.54 mm header. **M4 J7 = J_HP**, Same Sky SJ1-3533NG. **M5 J9 = J_SENSE**, Harwin M20-9990246 1×2/2.54 mm: pin1=E_ANT whip, pin2=protected-ground counterpoise.
+M1 concrete references are **J1 = J_USB** and **J2 = J_BATT**. J1 is GCT USB4105-GF-A; J2 is JST B2B-PH-K-S (pin 1 cell positive, pin 2 raw cell negative). **M2 J4 = J_LOOP**, Harwin M20-9980446 or an equivalent ordinary 2×4/2.54 mm header. **J7 = J_HP** uses XKB PJ-324M0 / LCSC C2884986 in the current Rev-A release, replacing the original M4 Same Sky jack; see [controlled substitution review](../docs/J7_PJ324M0_REVA.md). **M5 J9 = J_SENSE**, Harwin M20-9990246 1×2/2.54 mm: pin1=E_ANT whip, pin2=protected-ground counterpoise.
 
 **J3 is DNP**, a 1×3, 2.54 mm optional future external clock-regulator connection: pin 1 `BATT_SW`, pin 2 `BATT_PROT_N`, pin 3 `3V0_CLK`. Remove R11 before supplying pin 3 from any separate regulator. No second regulator is implemented or populated.
 
@@ -131,9 +131,11 @@ The modeled 1 kHz level reductions are about 11.6/21.7/43.5/66.0/76.8 dB at 90/7
 
 | J7 contact | Implemented net | Headphone meaning |
 | --- | --- | --- |
-| T, tip | `HP_AC` | AC output after 47 Ω /100 µF |
-| R, ring | `BATT_PROT_N` | Capsule-series return |
-| S, sleeve | Explicit NC | Headphones' internal shared junction connects capsules in series |
+| 5, TIP | `HP_AC` | AC output after 47 Ω /100 µF |
+| 1, RING + threaded bushing | `BATT_PROT_N` | Capsule-series return; insulated from enclosure foil |
+| 2, SLEEVE | Explicit NC | Headphones' internal shared junction connects capsules in series |
+| 3, SLEEVE normally closed switch | Explicit NC | Opens from pin 2 with plug inserted |
+| 4, TIP normally closed switch | Explicit NC | Opens from pin 5 with plug inserted |
 
 Use ordinary passive stereo headphones approximately 2×32 Ω, shared sleeve; their effective series load is 64 Ω. Electrical polarity between capsules is opposite. No DC is intentionally supplied to them. The design driver allowance is 0.8 V peak into 111 Ω total, about 1.66 mW delivered to the pair; power/distortion/stability and plug transients must be measured. There is no extra user volume control. V/R is implemented in sheet02. M6 adds PCB placement and mechanical fit interfaces, without copper routing.
 
@@ -168,7 +170,7 @@ PCB mm from top-left (+X right/+Y down), origin(100,100); CAD centre (0,0), +Y u
 | J10 switch harness | PCB(7,48);1=SW2.2/3V0_A,2=SW2.3/VR_FEED,3=SW2.5/VR_WIND_HI,4=SW2.6/VR_3V;≤25 mm secured wires;1/4 switch contacts remainNC |
 | J4 loop | (13,5), upper end;≤55 mm paired leads to110° keyed comb;6W1/1W_RX/3W_VR and pin/polarity assignments unchanged |
 | J9 E antenna | (29,7), upper near gate;≤20 mm feed to CAD(12,84,18) whip base |
-| J7 headphone | (1.7,155.5),+90°,lower-left; NC sleeve insulated from foil; series2×32Ω |
+| J7 headphone | (−0.25,154.3),0°,lower-left; PJ-324M0 body-front/barrel datum; pin5 HP_AC, pin1 protected GND, pins2/3/4 NC; series2×32Ω |
 | J1 USB-C | (36.2,146.5),+90°,lower-right service exit; bottom-facing plug would hit loop |
 | J2 pack /RT1 | J2(35,136),RT1(20,115.5),bothF.Cu; insulated longitudinal18650 above low-profile parts; no spring contacts |
 | SW1 retained power | (38,119),+90°,recessed side service slide |
@@ -184,7 +186,7 @@ Case **47 ×168 ×33 mm** and18650 centre CAD(0,−35.5,12.9) fit inside219.6 me
 
 **CONFIRMED BY DESIGN/DRC:** complete native routing, zero global unrouted/ERC/DRC issues, independent all-pad parity; final three protected-ground zones and five localized RF/VFO exclusions. M7A/M7B track geometry and every corrected-M6 mechanical anchor remain frozen. Two LDO ground stitches and prototype/service legends are the only conductive/legend additions. Historical “future copper” statements above describe their milestone snapshots.
 
-J2.1positive/J2.2raw negative; USB shell, TP12 and TP4 protected ground; **TP1 is USB5V**, not a ground reference. J4.7 is the sole external gapped-loop-shield terminal. TP4 is a separate removable enclosure-foil lead/contact; foil must stay clear of the raw cell can/tab and J7 NC sleeve. Four mounting holes remain isolated NPTH with insulating forks. Inspect physical shield/pack wiring independently of PCB DRC.
+J2.1positive/J2.2raw negative; USB shell, TP12 and TP4 protected ground; **TP1 is USB5V**, not a ground reference. J4.7 is the sole external gapped-loop-shield terminal. TP4 is the sole deliberate removable enclosure-foil lead/contact. Keep foil clear of raw cell metal and at least **3 mm from the complete J7 body/barrel/nut**: its bushing is protected ground, but must not form a second foil bond; sleeve pin2 stays floating. Four mounting holes remain isolated NPTH with insulating forks. Inspect physical shield/pack wiring independently of PCB DRC.
 
 J10 four wires pair1/2 and3/4 where compatible with switch terminals, restrained≤25 mm at the unchanged thumb exit. No PCB SW2 or extra filter. RV1/RV3 remain direct-mounted and collinear, headphone tip/ring series64 Ω, lower-left; charging USB lower-right. Alignment access remains CT1/CT2/RV2/RV4 through frozen cover holes.
 

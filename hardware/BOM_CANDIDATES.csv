@@ -43,7 +43,7 @@ C40-C43,Phasing capacitors,KEMET C0805C103G5GACTU,0805,M4 fitted; 10nF C0G 2-per
 C44,Summer low-pass feedback,KEMET C0805C182G5GACTU,0805,M4 fitted; 1.8nF C0G 2-percent 50V; 47k feedback gives 1881Hz pole,Audio
 C45,Audio high-pass/DC isolation,KEMET C0805C473K5RACTU,0805,M4 fitted; 47nF X7R 10-percent 50V; 10k AF track gives nominal 339Hz pole,Audio
 C47,Headphone DC isolation,Nichicon UWT1A101MCL1GB,SMD electrolytic 6.3x5.4mm,M4 fitted; 100uF 10V 20-percent; Mass Production; positive terminal toward driver; standard Nichicon footprint,Audio
-J7,Stereo headphone jack,Same Sky SJ1-3533NG,3.5mm THT horizontal,M6 local standard-derived SJ1-3533NG footprint: identical pads; front-lip silk moved to F.Fab; left-edge insertion,Audio
+J7,Threaded stereo headphone jack,XKB PJ-324M0 / LCSC C2884986,3.5mm five-pin THT M6 threaded,Rev-A local verified PJ-324M0 footprint; manual assembly; pin1 ring+bushing protected GND; pin2 sleeve NC; pins3/4 NC; pin5 HP_AC; foil keepout 3mm,Audio
 Q3,High-Z E-antenna source follower,onsemi MMBF4393LT1G,SOT-23,"M5 Active; D1/S2/G3; IDSS 5-30mA, |Vp| 0.5-3V; bounded 3V model includes triode; no device selection; exact BOM_M5",Sense
 Q4/Q5,Emitter driver / common-base cascode,"Nexperia BC847B,215",SOT-23,M5 Active; B1/E2/C3; cascode reduces winding feedback and phase error; RF parameters require hardware qualification,Sense
 RV4,Internal V/R balance,Bourns 3296W-1-102LF; 1k,THT3296W,ONE internal multi-turn trim; pin1 through 68ohm to Q4 emitter; 2/3 ground strapped; max resistance=min sense; no phase knob,Sense

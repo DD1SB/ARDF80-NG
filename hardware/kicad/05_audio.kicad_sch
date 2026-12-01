@@ -1847,7 +1847,7 @@
       )
       (embedded_fonts no)
     )
-    (symbol "Connector_Audio:AudioJack3"
+    (symbol "ARDF80:PJ324M0"
       (exclude_from_sim no)
       (in_bom yes)
       (on_board yes)
@@ -1863,7 +1863,7 @@
           )
         )
       )
-      (property "Value" "AudioJack3"
+      (property "Value" "PJ324M0"
         (at 0 6.35 0)
         (show_name no)
         (do_not_autoplace no)
@@ -1895,7 +1895,7 @@
           )
         )
       )
-      (property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+      (property "Description" "PJ-324M0: 1 RING/bushing; 2 SLEEVE; 3 SLEEVE NC; 4 TIP NC; 5 TIP; user manufacturer/contact verified"
         (at 0 0 0)
         (show_name no)
         (do_not_autoplace no)
@@ -1928,7 +1928,7 @@
           )
         )
       )
-      (symbol "AudioJack3_0_1"
+      (symbol "PJ324M0_0_1"
         (rectangle
           (start -5.08 -5.08)
           (end -6.35 -2.54)
@@ -1998,19 +1998,21 @@
             (type none)
           )
         )
-      )
-      (symbol "AudioJack3_1_1"
+       (polyline (pts (xy 2.54 5.08) (xy 1.7 5.08) (xy 1.7 2.89)) (stroke (width .254) (type default)) (fill (type none)))
+ (polyline (pts (xy 2.54 -5.08) (xy 1.7 -5.08) (xy 1.7 -2.89)) (stroke (width .254) (type default)) (fill (type none)))
+)
+      (symbol "PJ324M0_1_1"
         (pin passive line
           (at 5.08 0 180)
           (length 2.54)
-          (name ""
+          (name "RING_BUSHING"
             (effects
               (font
                 (size 1.27 1.27)
               )
             )
           )
-          (number "R"
+          (number "1"
             (effects
               (font
                 (size 1.27 1.27)
@@ -2021,14 +2023,14 @@
         (pin passive line
           (at 5.08 2.54 180)
           (length 2.54)
-          (name ""
+          (name "SLEEVE"
             (effects
               (font
                 (size 1.27 1.27)
               )
             )
           )
-          (number "S"
+          (number "2"
             (effects
               (font
                 (size 1.27 1.27)
@@ -2039,14 +2041,14 @@
         (pin passive line
           (at 5.08 -2.54 180)
           (length 2.54)
-          (name ""
+          (name "TIP"
             (effects
               (font
                 (size 1.27 1.27)
               )
             )
           )
-          (number "T"
+          (number "5"
             (effects
               (font
                 (size 1.27 1.27)
@@ -2054,7 +2056,13 @@
             )
           )
         )
-      )
+       (pin passive line (at 5.08 5.08 180) (length 2.54)
+ (name "SLEEVE_NC" (effects (font (size 1.27 1.27))))
+ (number "3" (effects (font (size 1.27 1.27)))))
+ (pin passive line (at 5.08 -5.08 180) (length 2.54)
+ (name "TIP_NC" (effects (font (size 1.27 1.27))))
+ (number "4" (effects (font (size 1.27 1.27)))))
+)
       (embedded_fonts no)
     )
   )
@@ -8335,7 +8343,7 @@
     (uuid "5520a486-f3d3-53d1-8022-72fa37d5d86c")
   )
 	(symbol
-    (lib_id "Connector_Audio:AudioJack3")
+    (lib_id "ARDF80:PJ324M0")
     (at 396.24 195.58 180)
     (unit 1)
     (in_bom yes)
@@ -8350,7 +8358,7 @@
         )
       )
     )
-    (property "Value" "SJ1-3533NG"
+    (property "Value" "PJ-324M0"
       (at 396.24 185.42000000000002 0)
       (effects
         (font
@@ -8358,7 +8366,7 @@
         )
       )
     )
-    (property "Footprint" "ARDF80:Jack_3.5mm_SameSky_SJ1-3533NG_M6"
+    (property "Footprint" "ARDF80:Jack_3.5mm_XKB_PJ-324M0_Threaded"
       (at 396.24 195.58 180)
       (effects
         (font
@@ -8367,7 +8375,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://jp.sameskydevices.com/product/resource/sj1-353xng.pdf"
+    (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/eefa0619a0ce1477276391a20adcc6f1.pdf?productCode=C2884986"
       (at 396.24 195.58 180)
       (effects
         (font
@@ -8376,7 +8384,7 @@
         (hide yes)
       )
     )
-    (property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+    (property "Description" "Threaded M6 TRS, five contacts; verified 1=RING/bushing 2=SLEEVE 3=SLEEVE_NC 4=TIP_NC 5=TIP"
       (at 396.24 195.58 180)
       (effects
         (font
@@ -8385,7 +8393,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "Same Sky (formerly CUI Devices)"
+    (property "Manufacturer" "XKB Connection"
       (at 396.24 195.58 0)
       (effects
         (font
@@ -8394,7 +8402,7 @@
         (hide yes)
       )
     )
-    (property "MPN" "SJ1-3533NG"
+    (property "MPN" "PJ-324M0"
       (at 396.24 195.58 0)
       (effects
         (font
@@ -8403,7 +8411,7 @@
         (hide yes)
       )
     )
-    (property "Supplier" ""
+    (property "Supplier" "LCSC"
       (at 396.24 195.58 0)
       (effects
         (font
@@ -8412,7 +8420,7 @@
         (hide yes)
       )
     )
-    (property "LCSC" ""
+    (property "LCSC" "C2884986"
       (at 396.24 195.58 0)
       (effects
         (font
@@ -8430,7 +8438,7 @@
         (hide yes)
       )
     )
-    (property "Notes" "Stereo TRS; TIP=HP_AC, RING=protectedGND, SLEEVE deliberately NC. Ordinary shared-sleeve 2x32ohm capsules in series64ohm. No jack power-switch function"
+    (property "Notes" "PJ-324M0 verified: 5 TIP=HP_AC; 1 RING+bushing=protectedGND; 2 SLEEVE floating; 3/4 unused NC switches. Stereo 2x32ohm series64ohm. Keep grounded enclosure foil >=3mm from all jack/nut metal; TP4 sole foil bond."
       (at 396.24 195.58 0)
       (effects
         (font
@@ -8439,15 +8447,17 @@
         (hide yes)
       )
     )
-    (pin "R"
+    (pin "1"
       (uuid "3cf3411a-534d-5ead-be5f-09cef7800323")
     )
-    (pin "S"
+    (pin "2"
       (uuid "8d75f230-0558-5342-aeea-83013bf330f4")
     )
-    (pin "T"
+    (pin "5"
       (uuid "b8625273-19a4-5872-8fd2-90b0019be9bc")
     )
+    (pin "3" (uuid "304dd41f-23f0-41f5-b65b-5d57eb6ae36e"))
+    (pin "4" (uuid "3b76bcbd-c3ca-48db-9390-d3b78ef51726"))
     (instances
       (project "ardf80-ng"
         (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
@@ -9334,4 +9344,8 @@
     (uuid "2fea9377-713f-5b4d-b693-e96a17c042e7")
   )
 	(embedded_fonts no)
+
+ (no_connect (at 391.16 190.5) (uuid "954b5e8f-0a1f-46ae-aac9-b55915a24cb1"))
+
+ (no_connect (at 391.16 200.66) (uuid "f6ca7b9b-035c-4e69-af6b-eaad7f01a6e0"))
 )
