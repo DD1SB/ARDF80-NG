@@ -1,47 +1,104 @@
-# Power block v0.1
+# Power block — implemented Milestone 1
 
-## Source
+The complete circuit is `hardware/kicad/01_power.kicad_sch`. The exact purchasing list is [../hardware/BOM_M1.csv](../hardware/BOM_M1.csv). Future receiver sheets contain interfaces only. The native PCB is empty: layout requirements below describe later work, not existing copper.
 
-The original FoxIdent `BatterySupply` sheet is the reference for USB-C, TP4056 charging, NTC supervision and DW01A/FS8205A cell protection. The topology has already been field-used by the user and should be copied rather than re-invented.
+## Architecture
 
-## Changes for ARDF80-NG
+```text
+USB-C J1, 5 V
+  -> U1 TP4056, RPROG = 3.3 kΩ, approximately 0.364 A nominal
+  -> 1S, 4.2 V-charge Li-ion cell at J2
+  -> U2 DW01A + Q1 FS8205A low-side protection
+  -> SW1 physical receiver switch
+  -> U3 TPS7A2030PDBVR, fixed 3.0 V
+  -> 3V0_RX
+       -> R10, 0 Ω / 0805 -> 3V0_A   + C9, 1 µF
+       -> R11, 0 Ω / 0805 -> 3V0_CLK + C10, 1 µF
+```
 
-### Charger current
+Protection switches the **negative return**, not the positive conductor. All USB, charger, LDO and future receiver ground connections use `BATT_PROT_N`.
 
-The old EasyEDA file has RPROG = 1.2 kΩ (roughly 1 A target). A later design note requires >= 3.1 kΩ after the prototype PCB showed that standard-width charge traces were too marginal at 1 A.
+| Net | Implemented meaning |
+| --- | --- |
+| `USB_5V` | USB input; U1 VCC/CE, NTC divider and status LEDs |
+| `BATT_PROT_P` | U1 BAT, J2 cell positive and SW1 input; unswitched |
+| `BATT_RAW_P` | Descriptive cell-positive alias of `BATT_PROT_P`, not a second copper net |
+| `BATT_RAW_N` | J2 cell negative; U2 GND and C4 return; Q1 S1 only |
+| `PROT_D_COMMON` | Q1 pins 2 and 5; internal common drain, also wired together |
+| `BATT_PROT_N` | Q1 S2; protected system/USB ground |
+| `BATT_SW` | SW1 output; U3 VIN/EN and optional J3 input |
+| `3V0_RX` | U3 output before distribution links |
+| `3V0_A`, `3V0_CLK` | Separate nets after their links; no second regulator |
 
-For ARDF80-NG use **3.3 kΩ, 1%** as the default RPROG. This targets roughly 0.36 A and reduces connector/trace/thermal stress. The PCB charge path should nevertheless be routed generously, so a later 2.4 kΩ or 2.0 kΩ option is electrically possible if faster charging is desired and USB source-current handling is deliberately addressed.
+Never bridge `BATT_RAW_N` to `BATT_PROT_N` through a pour, shield, test connection or sensor return. J2 pin 1 is positive, pin 2 raw negative; check actual cell cable polarity independently of its connector housing.
 
-### Regulator
+## FoxIdent reconciliation
 
-Replace AP2112K-3.3 with **TPS7A2030PDBVR** (3.0 V fixed, SOT-23-5) as the receiver LDO.
+The immutable EasyEDA Pro archive's `BatterySupply` sheet was inspected directly, including device metadata, symbols, wires and footprints. M1 retains its UMW TP4056, PUOLOP DW01A, FUXINSEMI FS8205A and Vishay NTC variants. Passives move from the source's largely 0603 packages to ordinary 0805 parts.
 
-Recommended local population:
+| Function | FoxIdent source | M1 |
+| --- | --- | --- |
+| Charger | U2 TP4056, C725790 | U1 TP4056, ESOP-8 with grounded pad 9 |
+| RPROG | R7 1.2 kΩ, plus later minimum-resistance note | R3 **3.3 kΩ, 1%** |
+| TEMP feed | R2 4.7 kΩ | R4 4.7 kΩ |
+| NTC parallel resistor | R3 51 kΩ | R5 51 kΩ |
+| NTC | U1 NTCS0805E3103JMT | RT1, same MPN |
+| Protection VCC feed | R9 100 Ω | R8 100 Ω |
+| Protection bypass | C4 100 nF to raw negative | C4, same topology |
+| VM sense resistor | R8 47 kΩ to protected negative | R9 **47 kΩ**, retained |
+| Protection FET | Q1 FS8205A, C908265 | Q1 **six-pin SOT-23-6**, same device |
+| Receiver regulator | AP2112K-3.3 | U3 **TPS7A2030PDBVR**, 3.0 V |
+| USB connector | SHOU HAN TYPE-C 16PIN 2MD(073) | GCT USB4105-GF-A, standard footprint |
+| Receiver switch | SHOU HAN SK12D07VG3 | C&K JS102011SAQN, standard footprint |
 
-- CIN: 4.7 µF X7R/X5R + 100 nF close to VIN/GND
-- COUT: 4.7 µF X7R/X5R + 100 nF close to VOUT/GND
-- EN: tied to switched protected battery input
-- optional 0 Ω links from 3V0_RX to `3V0_A` and `3V0_CLK`; allow replacement of the clock link by ferrite or a future second regulator.
+The initial candidate BOM's SOP/TSSOP-8 FS8205A description was ambiguous. Actual source **C908265 is SOT-23-6**: S1=1, D-common=2/5, S2=3, G2=4, G1=6. A project symbol implements this mapping; an eight-pin 8205A is not footprint-compatible. See the manufacturer's [FS8205A datasheet](https://atta.szlcsc.com/upload/public/pdf/source/20201027/C908265_C6F1A5E0FB14735EF799FEF607A99450.pdf).
 
-### Ground naming
+U2 pin 1 OD drives Q1 G1/pin 6; U2 pin 3 OC drives Q1 G2/pin 4. U2 pin 2 **CS** in KiCad is **VM** in the source. U2 pin 6 and its VCC bypass return use raw negative. TD/pin 4 remains unconnected.
 
-Preserve the proven protection topology and explicitly keep the cell-negative/protection-side naming distinct while drawing the charger/protection block. Do not collapse the DW01A/FS8205A low-side protection nodes by convenience.
+**Protection review question:** the supplied [DW01A typical circuit](https://atta.szlcsc.com/upload/public/pdf/source/20190109/C351410_3E9B9491D1909DF24C48D1B9CD871392.pdf) uses **1 kΩ** from VM to system negative, while the proven FoxIdent archive uses **47 kΩ**. M1 preserves the source value. Before hardware release, confirm the field-used population and measure overcurrent, short-circuit and charger-detection/recovery behavior with the selected device. ERC cannot validate thresholds or timing.
 
-Suggested names:
+## USB and charging
 
-- `BATT_RAW_P` — cell positive
-- `BATT_RAW_N` — cell negative before protection FETs
-- `BATT_PROT_P` — protected positive (same positive rail in the usual topology)
-- `BATT_PROT_N` — protected system ground after FS8205A
-- `USB_5V`
-- `3V0_RX`
-- `3V0_A`
-- `3V0_CLK`
+R1/R2 are separate **5.1 kΩ, 1%** CC pull-downs. All four VBUS contacts are joined; all ground contacts and shell tabs go to protected ground. Data and SBU contacts have explicit NC markers. [GCT USB4105](https://gct.co/connector/usb4105) replaces the source connector mechanically while retaining its power topology.
 
-## USB-C
+R3 is **Yageo RC0805FR-073K3L, 3.3 kΩ, 1%**. Nominal `Icharge = 1200 / 3300 = 0.364 A`; actual current includes IC tolerance and thermal regulation. Do not fit the old 1.2 kΩ / approximately 1 A population. CE is tied to USB_5V. C1 connector bulk, C2 local input and C3 BAT bypass are each 10 µF/16 V. U1 exposed pad 9 goes to protected ground. See the [selected UMW charger datasheet](https://atta.szlcsc.com/upload/public/pdf/source/20260112/BFDDE94816D572E50DF64828AB6A22F7.pdf).
 
-Reuse the existing TYPE-C 16PIN 2MD(073) footprint if desired. CC1 and CC2 each receive 5.1 kΩ Rd to system USB ground. USB D+/D- are not needed by the receiver and may remain unconnected. Shield tabs go to ground mechanically/electrically as in the proven design.
+D1 red/D2 green and their 1 kΩ resistors are USB-only charging/completion indicators. There is no USB data enumeration, PD negotiation or source-current detection; use a **5 V charging adapter capable of at least 0.5 A**.
 
-## Charge / receive behavior
+There is no load-sharing circuit or automatic interlock. SW1 is downstream of protection, allowing charging with receive off. Keep **SW1 off while charging**, since receive loads can affect termination. Receiver noise/performance measurements assume USB is disconnected.
 
-The power switch is downstream of the protected battery so the receiver can be off while charging. No automatic interlock is added in v0.1; documentation should state that receiver measurements/performance assume operation without an attached charger.
+## NTC supervision
+
+RT1 is **Vishay NTCS0805E3103JMT**, 10 kΩ at 25 °C, 5% resistance tolerance, B25/85=3570 K. R4 feeds TEMP through 4.7 kΩ from USB; RT1 and R5=51 kΩ are in parallel from TEMP to **protected ground**. This copies the source; TEMP is not grounded to disable supervision.
+
+```text
+TEMP / USB_5V = (RT1 || 51 kΩ) / (4.7 kΩ + RT1 || 51 kΩ)
+```
+
+The ratio is approximately **0.640 at 25 °C**. Applying nominal 80%/45% TEMP limits to a nominal B-value approximation gives about **29.8 kΩ / 4.16 kΩ**, or **0.1 °C / 48.6 °C**. These are calculated indications, not guaranteed or measured trip temperatures. Resistor, NTC and IC tolerances and mounting matter. Check the actual [Vishay resistance curve](https://www.vishay.com/docs/29044/ntcs0805e3t.pdf) against the selected cell's charging limits.
+
+**Mechanical/thermal review question:** RT1 must reliably track cell temperature and be isolated from charger self-heating. M1 retains its 0805 footprint; the empty PCB does not resolve cell/enclosure coupling. A TEMP short to ground disables sensing by TP4056 behavior, so this is not independent fail-safe protection. Verify both temperature endpoints and assembled coupling before charging a prototype; an arbitrary NTC or a 0–45 °C cell cannot be assumed to match the retained network.
+
+## Low-noise receiver supply and separation
+
+U3 is **Texas Instruments TPS7A2030PDBVR**, fixed 3.0 V, SOT-23-5 DBV. VIN/pin 1 and EN/pin 3 use BATT_SW; GND/pin 2 uses BATT_PROT_N; pin 4 NC remains unconnected; OUT/pin 5 is 3V0_RX. C5/C6 at the input and C7/C8 at the output each provide **4.7 µF + 100 nF**. The [TI datasheet](https://www.ti.com/lit/ds/symlink/tps7a20.pdf) specifies 300 mA maximum output and at least 0.47 µF effective output capacitance for stability; account for ceramic DC bias and thermal limits.
+
+Regulation is lost as the cell approaches LDO dropout; DW01A cutoff does not guarantee 3.0 V. The later load budget must fit U3 and SW1's **0.3 A at 6 V** rating. No buck, boost, secondary LDO or other receiver conversion is present.
+
+R10/R11 are fitted **0 Ω in standard 0805 footprints**, permitting same-size ferrites after current/impedance review. C9/C10 provide 1 µF at the boundaries; later blocks still need local bypassing.
+
+**J3 is DNP.** The 1×3, 2.54 mm footprint reserves an external clock LDO interface: 1=BATT_SW, 2=BATT_PROT_N, 3=3V0_CLK. **Remove R11** before separately supplying pin 3. This allows a future external regulator without revising the main board or paralleling outputs. M1 implements no second regulator. Analog/clock grounds remain continuous protected ground.
+
+## Footprints, sourcing and later layout
+
+All footprints are standard KiCad 10; only the FS8205A symbol is local. U1 uses `Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm`; its exposed-pad dimensions match the selected ESOP-8 package. U2/Q1 use `Package_TO_SOT_SMD:SOT-23-6`, U3 `Package_TO_SOT_SMD:SOT-23-5`. Passives, thermistor and LEDs use ordinary 0805 footprints.
+
+Manufacturer, MPN and Notes are supplied for every purchasing item; known LCSC codes are recorded and unknown codes left blank. GCT, TI, C&K, JST, Vishay, Yageo, Murata and KEMET provide options beyond LCSC/JLCPCB, including DigiKey/Mouser; equivalent passives may also come from Reichelt. No single supplier is mandatory. Verify stock and exact package/pinout before ordering, especially the Chinese charger/protection variants. Battery/holder selection remains external mechanical work.
+
+At the later PCB milestone, use generous charge/cell copper; solder U1's pad to protected ground with thermal vias; isolate raw negative except through Q1; place U3 capacitors at its pins; keep charger return current away from RF returns; retain both supply boundaries and J3. **No current-carrying traces or thermal layout have been implemented or validated in M1.**
+
+## ERC
+
+`python3 scripts/verify-m1.py` runs ERC, audits KiCad-exported connectivity and footprint pad coverage, and verifies source hashes. The final KiCad 10.0.6 result is **0 errors, 0 warnings, 0 exclusions, no disabled checks**; [reports are committed](validation/m1/).
+
+NC markers identify unused USB data/SBU pins, DW01A TD, LDO NC, SW1's unused throw, unused root exports and component-free future supply endpoints. Power flags identify USB, raw negative, protected return, switched battery and the resistor-fed DW01A supply; they create no copper connection between those nets. No warning has been suppressed.

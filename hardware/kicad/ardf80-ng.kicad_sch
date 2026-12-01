@@ -1,0 +1,705 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "fc39af63-8aab-5e9e-be02-2e395778c159")
+	(paper "A3")
+	(title_block
+		(title "ARDF80-NG / hierarchy and reserved interfaces")
+		(date "2026-10-07")
+		(rev "M1")
+		(company "80 m ARDF / Foxoring receiver")
+		(comment 1 "Milestone 1: power and KiCad foundation only")
+	)
+	(lib_symbols)
+	(text "USB_5V and BATT_PROT_P remain unswitched. BATT_SW is reserved for a future clock LDO via J3.\n3V0_RX feeds separate 0805 links for 3V0_A and 3V0_CLK. BATT_PROT_N is the continuous system ground.\nReference material is immutable. Receiver power measurements assume an unattached charger."
+		(exclude_from_sim no)
+		(at 20.32 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2f7e49f8-76ae-58a5-aeca-5da7e74cb187")
+	)
+	(text "Only sheet 01 contains implemented circuitry. See docs/POWER.md and docs/MILESTONE_1.md."
+		(exclude_from_sim no)
+		(at 20.32 261.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "5378e57f-3a4f-5b90-8d8e-3bb378697c07")
+	)
+	(text "Future receiver blocks contain hierarchical interfaces only; no RF, clock, baseband or audio circuitry is populated.\nSignal interface names are documented on each placeholder. Supplies are connected to the power sheet."
+		(exclude_from_sim no)
+		(at 20.32 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "76914e2d-1b9b-5872-9b0b-f5842d14c44b")
+	)
+	(text "MILESTONE 1 / KiCad foundation + complete power section"
+		(exclude_from_sim no)
+		(at 20.32 15.24 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+			(justify left top)
+		)
+		(uuid "bdd64087-9883-5607-8b35-e672bfd1ea77")
+	)
+	(no_connect
+		(at 101.6 88.9)
+		(uuid "12af5617-86dc-5c55-84c9-db57f3323ef5")
+	)
+	(no_connect
+		(at 101.6 82.55)
+		(uuid "3886695a-88d0-5d0e-85bf-04a7fa7f75e9")
+	)
+	(no_connect
+		(at 101.6 69.85)
+		(uuid "8b760f77-f622-522d-b922-74d5d7dcc909")
+	)
+	(no_connect
+		(at 101.6 63.5)
+		(uuid "bcc59fa5-eaae-58ca-bf12-a76429d1c397")
+	)
+	(wire
+		(pts
+			(xy 157.48 191.77) (xy 149.86 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1377a64e-dc6a-58f3-b0e2-25c607fd770f")
+	)
+	(wire
+		(pts
+			(xy 157.48 63.5) (xy 149.86 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15437623-88e5-54ec-951e-6b981e981fa9")
+	)
+	(wire
+		(pts
+			(xy 101.6 95.25) (xy 109.22 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "175a97da-99ec-5bca-9a0e-7d94da8d6e6e")
+	)
+	(wire
+		(pts
+			(xy 101.6 76.2) (xy 109.22 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ade827f-456c-576d-bad8-b94df1ff573d")
+	)
+	(wire
+		(pts
+			(xy 297.18 76.2) (xy 289.56 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a27ad6c-c159-5203-bde0-9efe10a67f6e")
+	)
+	(wire
+		(pts
+			(xy 297.18 69.85) (xy 289.56 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2faa5f84-9381-5631-85be-5a6c923ea440")
+	)
+	(wire
+		(pts
+			(xy 297.18 63.5) (xy 289.56 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35f28167-dace-5431-b338-e1ecfb92d213")
+	)
+	(wire
+		(pts
+			(xy 297.18 185.42) (xy 289.56 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4840bc04-1968-52bd-9bb7-b0ac2051c2a1")
+	)
+	(wire
+		(pts
+			(xy 101.6 101.6) (xy 109.22 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ba8490f-6b90-5990-abf4-241c3555acaa")
+	)
+	(wire
+		(pts
+			(xy 157.48 69.85) (xy 149.86 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbbedb70-9f14-54b7-926e-11aebfbfdfc3")
+	)
+	(wire
+		(pts
+			(xy 157.48 185.42) (xy 149.86 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e28bb04a-d026-5b8a-be12-d7e12b8806c8")
+	)
+	(wire
+		(pts
+			(xy 297.18 191.77) (xy 289.56 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e40fd417-c879-5e06-b275-6ead4d72e5d1")
+	)
+	(label "3V0_CLK"
+		(at 109.22 101.6 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "2809d86b-8e53-57dc-b137-11760c21f063")
+	)
+	(label "3V0_A"
+		(at 109.22 95.25 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "357e56de-aa2c-50c4-948b-b67b78488ec3")
+	)
+	(label "BATT_PROT_N"
+		(at 149.86 69.85 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "37bcad65-96e0-589d-9e28-df8bcac3a357")
+	)
+	(label "3V0_A"
+		(at 149.86 185.42 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "3dbcfcfa-264f-53c3-8146-00d1e485aa97")
+	)
+	(label "BATT_PROT_N"
+		(at 149.86 191.77 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "4ae187e9-216c-51a7-8d6a-8d9f38908149")
+	)
+	(label "BATT_PROT_N"
+		(at 289.56 191.77 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e2623ec-4be9-590e-8e6b-e3653686b680")
+	)
+	(label "3V0_A"
+		(at 289.56 185.42 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "53c266c5-08d9-5b9d-816f-04924344d454")
+	)
+	(label "BATT_PROT_N"
+		(at 109.22 76.2 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "748c3ca2-c6a5-5010-8169-3a3294c9a907")
+	)
+	(label "BATT_PROT_N"
+		(at 289.56 76.2 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "77f640d0-cc11-55a1-b7cd-3aaa2de935b2")
+	)
+	(label "3V0_A"
+		(at 149.86 63.5 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "8a26a032-3f21-56b5-baaf-f879526e7136")
+	)
+	(label "3V0_A"
+		(at 289.56 63.5 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "9b959213-6d61-5775-8175-263e4427b8dc")
+	)
+	(label "3V0_CLK"
+		(at 289.56 69.85 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "f594e9d2-826d-5abb-96bc-3772d035a863")
+	)
+	(sheet
+		(at 20.32 53.34)
+		(size 81.28 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3e0577de-b9db-5050-89e0-7c9ea8e0aab4")
+		(property "Sheetname" "01 Power"
+			(at 20.32 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_power.kicad_sch"
+			(at 20.32 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_5V" passive
+			(at 101.6 63.5 0)
+			(uuid "7f79930a-9ee9-5c98-a0bc-421ee3b60ca9")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(pin "BATT_PROT_P" passive
+			(at 101.6 69.85 0)
+			(uuid "c72619ec-79e1-5d1e-9969-4eb3598a410a")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(pin "BATT_PROT_N" passive
+			(at 101.6 76.2 0)
+			(uuid "2aa0cdca-e135-55d9-8252-4794be735780")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(pin "BATT_SW" passive
+			(at 101.6 82.55 0)
+			(uuid "4c3d36b2-5033-57a6-8364-f53c1505bb7f")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V0_RX" passive
+			(at 101.6 88.9 0)
+			(uuid "00822d51-707a-52c5-ab83-bd9190ea1b61")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V0_A" passive
+			(at 101.6 95.25 0)
+			(uuid "18f381fa-9ad7-5904-ae65-5825fa109e07")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V0_CLK" passive
+			(at 101.6 101.6 0)
+			(uuid "96ce28c0-06ed-5bd4-8b59-2a88b23c818f")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ardf80-ng"
+				(path "/fc39af63-8aab-5e9e-be02-2e395778c159"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 53.34)
+		(size 86.36 71.12)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4bb287d7-2f41-5ae9-92af-befd30f5749c")
+		(property "Sheetname" "02 Antenna / RF / sense - placeholder"
+			(at 157.48 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_antenna_rf.kicad_sch"
+			(at 157.48 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V0_A" passive
+			(at 157.48 63.5 180)
+			(uuid "022b9690-fb24-5c16-990d-9ae9a8a091f9")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_PROT_N" passive
+			(at 157.48 69.85 180)
+			(uuid "1fa5d6c5-b3ae-5aa1-ae17-a989b353bb86")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ardf80-ng"
+				(path "/fc39af63-8aab-5e9e-be02-2e395778c159"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 297.18 175.26)
+		(size 91.44 66.04)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5080e7b2-5cb5-5150-a6cc-df9d32feba1c")
+		(property "Sheetname" "05 Audio / headphone - placeholder"
+			(at 297.18 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_audio.kicad_sch"
+			(at 297.18 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V0_A" passive
+			(at 297.18 185.42 180)
+			(uuid "8b486c86-e8ce-54b5-8ff2-205208b2b380")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_PROT_N" passive
+			(at 297.18 191.77 180)
+			(uuid "dcecf0d3-9988-5493-a219-ee42e97115ca")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ardf80-ng"
+				(path "/fc39af63-8aab-5e9e-be02-2e395778c159"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 175.26)
+		(size 86.36 66.04)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8ce769aa-a2a3-5b23-9cc5-2320e6562db7")
+		(property "Sheetname" "04 QSD / baseband - placeholder"
+			(at 157.48 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_qsd_baseband.kicad_sch"
+			(at 157.48 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V0_A" passive
+			(at 157.48 185.42 180)
+			(uuid "5b87b027-dc95-5a1f-a410-9e75c84ebf8c")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_PROT_N" passive
+			(at 157.48 191.77 180)
+			(uuid "dafbd9a2-d3c2-5c21-8391-39254ab66121")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ardf80-ng"
+				(path "/fc39af63-8aab-5e9e-be02-2e395778c159"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 297.18 53.34)
+		(size 91.44 71.12)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d20af1e9-2f56-5a17-bda3-ec127de58ff5")
+		(property "Sheetname" "03 VFO / quadrature clock - placeholder"
+			(at 297.18 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_vfo_clock.kicad_sch"
+			(at 297.18 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V0_A" passive
+			(at 297.18 63.5 180)
+			(uuid "15a2e4fb-a795-5ef2-8a5e-5e0fd3c9d9fc")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "3V0_CLK" passive
+			(at 297.18 69.85 180)
+			(uuid "4c5bf899-097a-507b-a8cb-5b9c40896cef")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "BATT_PROT_N" passive
+			(at 297.18 76.2 180)
+			(uuid "bfe1fe58-3f1b-5a95-83ea-7f121ec6ca74")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ardf80-ng"
+				(path "/fc39af63-8aab-5e9e-be02-2e395778c159"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

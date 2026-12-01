@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "filename": "ardf80-ng.kicad_pro",
+    "version": 3
+  },
+  "erc": {
+    "erc_exclusions": [],
+    "meta": {
+      "version": 0
+    },
+    "rule_severities": {
+      "single_global_label": "warning",
+      "four_way_junction": "warning",
+      "simulation_model_issue": "warning",
+      "footprint_filter": "warning"
+    }
+  },
+  "schematic": {
+    "meta": {
+      "version": 1
+    },
+    "connection_grid_size": 50.0,
+    "page_layout_descr_file": "",
+    "drawing": {
+      "field_names": []
+    }
+  },
+  "net_settings": {
+    "meta": {
+      "version": 4
+    },
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12
+      }
+    ],
+    "netclass_patterns": []
+  },
+  "text_variables": {
+    "AUTHOR": "ARDF80-NG",
+    "SUBJECT": "Milestone 1 power foundation"
+  }
+}

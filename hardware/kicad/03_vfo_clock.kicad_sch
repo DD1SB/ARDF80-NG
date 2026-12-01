@@ -1,0 +1,93 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "fdd97bce-2d26-565a-8389-f961417c13e3")
+	(paper "A4")
+	(title_block
+		(title "ARDF80-NG / 03 VFO / quadrature clock - placeholder")
+		(date "2026-10-07")
+		(rev "M1")
+		(company "80 m ARDF / Foxoring receiver")
+		(comment 1 "Milestone 1: power and KiCad foundation only")
+	)
+	(lib_symbols)
+	(text "This block is intentionally unimplemented.\nSupply ports reserve distribution from the power sheet.\nSignal names are reservations; add signal pins with circuit implementation.\nNo components, signal processing or future component values are present."
+		(exclude_from_sim no)
+		(at 25.4 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "be683caf-08bc-58a9-b5af-7ecb06f8fc03")
+	)
+	(text "M1 PLACEHOLDER / interfaces only"
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+			(justify left top)
+		)
+		(uuid "c0f23aaf-03a8-55ca-bd4a-71c73d8e4225")
+	)
+	(text "Reserved future signal interfaces:\nInputs: TUNE_CTRL\nOutputs: QSD_S0, QSD_S1"
+		(exclude_from_sim no)
+		(at 25.4 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "eec11036-f7ba-5a04-b885-e1bd812a2c7c")
+	)
+	(no_connect
+		(at 50.8 76.2)
+		(uuid "24ea77bb-bc95-52bd-aefe-d5b327189d8d")
+	)
+	(no_connect
+		(at 50.8 91.44)
+		(uuid "689ee940-c54b-52e1-b37f-0dab9126671f")
+	)
+	(no_connect
+		(at 50.8 83.82)
+		(uuid "bded44df-55cb-58c2-8c4f-3649e7b290d9")
+	)
+	(hierarchical_label "3V0_CLK"
+		(shape passive)
+		(at 50.8 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6ad2b21d-9cdc-5c41-91af-f56a470eb5b7")
+	)
+	(hierarchical_label "3V0_A"
+		(shape passive)
+		(at 50.8 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "71407db6-089f-5b3a-8076-e3ead32a55c8")
+	)
+	(hierarchical_label "BATT_PROT_N"
+		(shape passive)
+		(at 50.8 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "da53f74a-3e07-5657-b4b2-2fb6083ad73f")
+	)
+)

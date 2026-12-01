@@ -1,0 +1,78 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b9342c6a-e8de-5144-9104-d978d503ece6")
+	(paper "A4")
+	(title_block
+		(title "ARDF80-NG / 04 QSD / baseband - placeholder")
+		(date "2026-10-07")
+		(rev "M1")
+		(company "80 m ARDF / Foxoring receiver")
+		(comment 1 "Milestone 1: power and KiCad foundation only")
+	)
+	(lib_symbols)
+	(text "Reserved future signal interfaces:\nInputs: RF_P, RF_N, QSD_S0, QSD_S1\nOutputs: I_BB, Q_BB, AUDIO_SUM"
+		(exclude_from_sim no)
+		(at 25.4 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4b970b5c-47c9-5d0b-8e9c-fcf9fb88d646")
+	)
+	(text "This block is intentionally unimplemented.\nSupply ports reserve distribution from the power sheet.\nSignal names are reservations; add signal pins with circuit implementation.\nNo components, signal processing or future component values are present."
+		(exclude_from_sim no)
+		(at 25.4 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "5e6981ec-d169-5a73-9eea-e2cb5d20bb9d")
+	)
+	(text "M1 PLACEHOLDER / interfaces only"
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+			(justify left top)
+		)
+		(uuid "d0944b17-c26b-5a7f-8360-9c4bc795813f")
+	)
+	(no_connect
+		(at 50.8 83.82)
+		(uuid "2de09180-af5e-526b-a695-da3be204db86")
+	)
+	(no_connect
+		(at 50.8 76.2)
+		(uuid "bb809ebd-f8bc-5c2d-95c8-9946d19ddef0")
+	)
+	(hierarchical_label "3V0_A"
+		(shape passive)
+		(at 50.8 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d1c224b7-2856-522f-b4cc-87786878fbe3")
+	)
+	(hierarchical_label "BATT_PROT_N"
+		(shape passive)
+		(at 50.8 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ee93525d-0092-516d-a285-cc4296c66d2b")
+	)
+)

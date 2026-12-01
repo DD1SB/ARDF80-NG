@@ -1,0 +1,78 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4c2da52b-4315-5c3c-b2df-314c167445b0")
+	(paper "A4")
+	(title_block
+		(title "ARDF80-NG / 05 Audio / headphone - placeholder")
+		(date "2026-10-07")
+		(rev "M1")
+		(company "80 m ARDF / Foxoring receiver")
+		(comment 1 "Milestone 1: power and KiCad foundation only")
+	)
+	(lib_symbols)
+	(text "M1 PLACEHOLDER / interfaces only"
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+			(justify left top)
+		)
+		(uuid "0637c057-a068-5e10-8e1c-86a030ce7dc3")
+	)
+	(text "This block is intentionally unimplemented.\nSupply ports reserve distribution from the power sheet.\nSignal names are reservations; add signal pins with circuit implementation.\nNo components, signal processing or future component values are present."
+		(exclude_from_sim no)
+		(at 25.4 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "5fa2edd8-41f5-5858-96ee-7907b5768ac7")
+	)
+	(text "Reserved future signal interfaces:\nInputs: I_BB, Q_BB, AUDIO_SUM, ATTEN_CTRL\nOutputs: AUDIO_OUT"
+		(exclude_from_sim no)
+		(at 25.4 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c81be035-1b60-5979-96b3-8f11e3907063")
+	)
+	(no_connect
+		(at 50.8 83.82)
+		(uuid "6d05ab7a-7965-55a1-a010-929ea16e5750")
+	)
+	(no_connect
+		(at 50.8 76.2)
+		(uuid "d7806b53-c0b7-5301-95f4-16519bab00df")
+	)
+	(hierarchical_label "BATT_PROT_N"
+		(shape passive)
+		(at 50.8 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "77cb6410-8993-5252-96eb-838ea458f4d9")
+	)
+	(hierarchical_label "3V0_A"
+		(shape passive)
+		(at 50.8 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e2778e9f-ab0e-5ad0-9644-2a5d49ed9d16")
+	)
+)

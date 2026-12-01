@@ -1,5 +1,7 @@
 # Design definition v0.1
 
+Milestone 1 implements only the documented power chain in `hardware/kicad/01_power.kicad_sch`. The remaining signal/clock chains below remain design definitions, with empty hierarchical placeholders. See [MILESTONE_1.md](MILESTONE_1.md) for implementation and validation results.
+
 ## 1. Reference target
 
 The receiver is intended as a durable replacement for simple 80 m beginner/Foxoring receivers (PRX80/PRX80S class). The FJRX85 remains a performance reference, not a feature target.

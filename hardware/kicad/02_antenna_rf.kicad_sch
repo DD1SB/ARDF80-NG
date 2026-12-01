@@ -1,0 +1,78 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "6b6480d8-1e0e-5fe6-bad7-6c74fc2dd124")
+	(paper "A4")
+	(title_block
+		(title "ARDF80-NG / 02 Antenna / RF / sense - placeholder")
+		(date "2026-10-07")
+		(rev "M1")
+		(company "80 m ARDF / Foxoring receiver")
+		(comment 1 "Milestone 1: power and KiCad foundation only")
+	)
+	(lib_symbols)
+	(text "M1 PLACEHOLDER / interfaces only"
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+			(justify left top)
+		)
+		(uuid "4410083d-47dd-56fb-8ff4-b5d19fd26a7a")
+	)
+	(text "Reserved future signal interfaces:\nInputs: ATTEN_CTRL, SENSE_SW\nOutputs: RF_P, RF_N"
+		(exclude_from_sim no)
+		(at 25.4 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4e4a9adc-d4b8-57de-b032-d63de251dd54")
+	)
+	(text "This block is intentionally unimplemented.\nSupply ports reserve distribution from the power sheet.\nSignal names are reservations; add signal pins with circuit implementation.\nNo components, signal processing or future component values are present."
+		(exclude_from_sim no)
+		(at 25.4 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "9a986f8a-1266-54cb-b530-768844bc1afc")
+	)
+	(no_connect
+		(at 50.8 76.2)
+		(uuid "8b6ee3e4-f866-58b9-be24-533553af5775")
+	)
+	(no_connect
+		(at 50.8 83.82)
+		(uuid "fab0852a-4362-59ae-8f87-4ee97bc1b083")
+	)
+	(hierarchical_label "BATT_PROT_N"
+		(shape passive)
+		(at 50.8 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "27ac250e-bc30-53ed-b7b0-8c6dfd62ec96")
+	)
+	(hierarchical_label "3V0_A"
+		(shape passive)
+		(at 50.8 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6bee6d72-76bd-5dc2-8ef6-a02aa74ee1aa")
+	)
+)
