@@ -24,6 +24,8 @@ winding_wire_d=0.6;
 winding_bend_r=2.5;
 winding_service_reserve=3;
 include <winding-leads.scad>
+// Optional preview guide only; never called by a physical part export.
+include <antenna-build-view.scad>
 module roll_body(){
  translate([0,0,body_axis_z])rotate([0,body_roll_deg,0])
  translate([0,0,-body_axis_z])children();
@@ -297,4 +299,5 @@ module assembly(){
  if(show_clearances)roll_body()color([1,.4,.1,.15])jack_foil_keepout();
  if(show_cable_envelopes)cable_envelopes();
 }
-if(view=="frame")frame();else if(view=="frame_quadrant")quadrant();else if(view=="splice")splice();else if(view=="enclosure")enclosure();else if(view=="lid")lid();else if(view=="cradle")cradle();else if(view=="hatch")hatch();else if(view=="rear_cover")rear_cover();else assembly();
+// Physical part selections take priority over every build/debug flag.
+if(view=="frame")frame();else if(view=="frame_quadrant")quadrant();else if(view=="splice")splice();else if(view=="enclosure")enclosure();else if(view=="lid")lid();else if(view=="cradle")cradle();else if(view=="hatch")hatch();else if(view=="rear_cover")rear_cover();else if(view=="antenna_build"||build_view)antenna_build_view();else assembly();

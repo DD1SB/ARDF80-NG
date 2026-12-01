@@ -99,24 +99,96 @@ J4.7 is the **ONLY defined electrical connection of the loop shield**. J4.2 and 
 
 Angles are measured in the fixed loop XY plane, from +X toward +Y, viewed from +Z. The current complete electronics/grip group is rolled −90° about Y; **the loop, grooves, shield and angles do not roll**. Winding order below uses fixed loop Z, avoiding ambiguous enclosure “front/back” descriptions.
 
-| Groove (rear −Z to front +Z) | CAD index | Centre Z | Assigned turn | Winding start/finish at 110° comb | J4 pins |
-| --- | --- | ---: | --- | --- | --- |
-| 1 | 0 | −5.4 | W1 turn 1 | Start/dot here | 1 / 2 for complete W1 |
-| 2 | 1 | −4.2 | W1 turn 2 | Continue same winding | 1 / 2 |
-| 3 | 2 | −3.0 | W1 turn 3 | Continue | 1 / 2 |
-| 4 | 3 | −1.8 | W1 turn 4 | Continue | 1 / 2 |
-| 5 | 4 | −0.6 | W1 turn 5 | Continue | 1 / 2 |
-| 6 | 5 | +0.6 | W1 turn 6 | Finish here | 1 / 2 |
-| 7 | 6 | +1.8 | W_RX, one turn | Both ends at comb; no dot | 3 / 4 |
-| 8 | 7 | +3.0 | W_VR turn 1 | Start/dot here | 5 / 6 for complete W_VR |
-| 9 | 8 | +4.2 | W_VR turn 2 | Continue | 5 / 6 |
-| 10 | 9 | +5.4 | W_VR turn 3 | Finish here | 5 / 6 |
+### Winding placement and groove map
+
+**CONFIRMED BY FROZEN REV-A DESIGN:** the ten paths are stacked across the frame's axial depth at the **same radius**, not at ten different loop diameters. They are turns of **three separate windings**, not ten electrically independent windings. The physical order is taken from the actual `frame()`/`windings()` CAD and its unchanged groove assignments:
+
+| Groove (−Z to +Z) | CAD index | Centre Z, mm | Winding | Turn number | Direction in build views | Start/end relationship at 110° comb |
+| --- | --- | ---: | --- | ---: | --- | --- |
+| G1 | 0 | −5.4 | W1 | 1 | CW illustration* | **W1• start → J4.1**; continue to G2 |
+| G2 | 1 | −4.2 | W1 | 2 | Same as G1* | From G1, then G3 |
+| G3 | 2 | −3.0 | W1 | 3 | Same as G1* | From G2, then G4 |
+| G4 | 3 | −1.8 | W1 | 4 | Same as G1* | From G3, then G5 |
+| G5 | 4 | −0.6 | W1 | 5 | Same as G1* | From G4, then G6 |
+| G6 | 5 | +0.6 | W1 | 6 | Same as G1* | From G5; **W1 end → J4.2** |
+| G7 | 6 | +1.8 | W_RX | 1 | Either; two-headed arrow | Both ends at comb → **J4.3 / J4.4**; no dot |
+| G8 | 7 | +3.0 | W_VR | 1 | Same as W1* | **W_VR• start → J4.5**; continue to G9 |
+| G9 | 8 | +4.2 | W_VR | 2 | Same as W1* | From G8, then G10 |
+| G10 | 9 | +5.4 | W_VR | 3 | Same as W1* | From G9; **W_VR end → J4.6** |
+
+*CW arrows are an **illustration convention viewed from loop +Z**, following the existing drawn comb endpoints. Absolute CW/CCW circulation is not an additional frozen requirement. Record W1's circulation from its dot and use the **same relative circulation for W_VR from its dot**. W_RX has no required polarity; its two-headed arrow deliberately does not choose one. In the preview, round markers identify the two dotted starts; square markers identify the other ends and shield tail. Markers/arrows are oversized annotations, not wire or frame dimensions.
+
+The grooves are on the **outside circumference** of the winding support, facing radially outward. The relieved C-section inside the frame is not the winding channel. With covers removed, install W1 in G1–G6 first, then W_RX in G7 and W_VR in G8–G10. The wires lie in the Ø0.8 groove profiles at R109.8. Their Ø0.6 preview bodies use the same centrelines and comb cut as the original winding model; they are not floating approximations. Fit the nonconductive R110.4–111.2 sleeve over them afterward, then copper foil **outside the sleeve**. The printed outer retaining lips are separate from the groove stack. The cross-section below shows this relationship without depending on perspective.
+
+![All ten paths on the frozen grooves](validation/antenna-build-view/B-all-windings.png)
+
+![True radial cross-section and explicit groove indices](validation/antenna-build-view/F-cross-section.png)
 
 All starts, ends and transitions between successive grooves belong at the keyed comb. CAD shows individual circular turns interrupted at that comb, not a complete spiral transition or solder/crimp termination. Exact transition dressing, retention and joint details are **TO BE FINALIZED BEFORE PRODUCTION BUILD**; verify they fit without shorting or crossing neighbouring grooves. Do not add turns or move a winding to another position.
 
 The [current mechanical assembly notes](../mechanical/README.md) define the upper component-side cover port: local **(−5.73,79,26)**, world/assembly **(−16.5,79,3.77)**, **Ø5.6**, with 0.5 mm inner/outer chamfers. Three labelled pairs and one insulated shield-return wire pass through it. [winding-leads.scad](../mechanical/winding-leads.scad) contains their separate routes from native J4 pads to the comb.
 
 Retain the **≤55 mm external route allowance**, paired winding leads, removable strain restraint and service access. CAD's longest external route is about 35.16 mm, or 38.16 mm including its 3 mm reserve. The shield lead has a longer internal route; 55 mm is not its complete cut length. Disconnect J4 before removing the cover and release the restraint instead of pulling winding ends. Actual jackets, bends, connector fit and strain relief are **TO BE VERIFIED ON REV-A HARDWARE**.
+
+The circular paths stop at the 110° comb; the coloured service leads start at those frozen endpoints and run through the upper cover port toward their actual J4 anchors. In the exit view the upper cover is ghosted, labels identify all seven leads, and the teal wire is the **sole J4.7 shield return**. W1 and W_VR turn-to-turn connections remain at the comb, but exact crossover dressing is **TO BE FINALIZED BEFORE PRODUCTION BUILD**. No new crossover route is asserted by the visualization. Dry-route each continuous winding and its leads without changing groove positions or adding turns.
+
+![Comb, upper service-cover port, seven leads and J4 connections](validation/antenna-build-view/G-lead-exit.png)
+
+![Separate shield and magnified six millimetre gap](validation/antenna-build-view/H-shield.png)
+
+The shield's **6 mm full-width gap is at 90°**, separate from the lead exit at 110°. Install it only after inspecting the winding insulation and fitting the insulating sleeve. **DO NOT BRIDGE SHIELD GAP.** The shield image uses the actual thin foil geometry, with an enlarged camera detail rather than an enlarged physical gap or foil thickness.
+
+### Build-preview controls and images
+
+Open [receiver-envelope.scad](../mechanical/receiver-envelope.scad) and select **`view="antenna_build"`** for an F5 preview; `build_view=true` is an equivalent shortcut when a physical part view is not selected. The default assembly view and all physical part modules retain their frozen geometry. The added [build-view helper](../mechanical/antenna-build-view.scad) contains only optional visualization geometry.
+
+| Control | Effect in build preview |
+| --- | --- |
+| `show_windings` | All ten dummy conductor paths on/off |
+| `show_w1`, `show_wrx`, `show_wvr` | Select winding groups and their service-lead pairs independently |
+| `show_shield` | Separate semi-transparent foil and its single return on/off |
+| `show_winding_labels`, `show_winding_direction` | Groove/connector annotations and direction arrows on/off |
+| `show_section_view` | True orthographic radial/axial section at 15°, between ribs and away from joints/comb/gap |
+| `show_build_frame`, `show_build_cover` | Frame and nonconductive sleeve independently on/off |
+| `build_cutaway` | Removes a 50° right-hand frame/sleeve sector **for inspection only** |
+| `build_frame_alpha`, `build_cover_alpha`, `build_shield_alpha` | Preview transparency; conductors stay opaque |
+| `show_build_leads` | Frozen seven service paths and endpoint markers on/off |
+| `build_detail="exit"`, `show_build_body=true` | Close-up geometry with ghosted upper service-cover context |
+
+**Build mode is preview-only:** ordinary STL/F6 rendering in this mode fails with an explicit export-guard message. Use the physical part selections below for printing. Those selections take priority even if build/debug flags are accidentally enabled, so dummy wires, labels, arrows, ghosted covers and cutaways cannot enter the frame STL through this mode.
+
+The eight fixed-camera images and regeneration commands are indexed in [the build-view review](validation/antenna-build-view/README.md): [A normal loop](validation/antenna-build-view/A-normal.png), [B all paths](validation/antenna-build-view/B-all-windings.png), [C W1 only](validation/antenna-build-view/C-w1.png), [D W_RX only](validation/antenna-build-view/D-wrx.png), [E W_VR only](validation/antenna-build-view/E-wvr.png), [F section](validation/antenna-build-view/F-cross-section.png), [G exit](validation/antenna-build-view/G-lead-exit.png), [H shield/gap](validation/antenna-build-view/H-shield.png). W1 is red, W_RX blue and W_VR purple in B–H; A shows the unchanged complete assembly with CGAL rendering. Camera projection is orthographic throughout.
+
+### Frozen frame print/export mode
+
+Set **`build_view=false; view="frame"`** to export the full frozen ring. It has **228 mm OD**, so the available usable print area must accommodate that diameter. For the existing nominal 220 mm bed strategy, export **four quarters** with `view="frame_quadrant"; segment=0..3`, plus **four copies** of `view="splice"`. No segmentation or joint geometry is changed.
+
+| Print output generated locally | Physical selection / quantity |
+| --- | --- |
+| `build/antenna-reva-print/frame.stl` | `view="frame"`; one full ring |
+| `build/antenna-reva-print/frame-quadrant-0.stl` | `view="frame_quadrant"; segment=0`; angles 45°–135° |
+| `build/antenna-reva-print/frame-quadrant-1.stl` | `segment=1`; 135°–225° |
+| `build/antenna-reva-print/frame-quadrant-2.stl` | `segment=2`; 225°–315° |
+| `build/antenna-reva-print/frame-quadrant-3.stl` | `segment=3`; 315°–45° across 0° |
+| `build/antenna-reva-print/splice.stl` | `view="splice"`; print four |
+| `build/antenna-reva-print/insulating-sleeve.stl` | Existing `covers()` module only; full Ø222.4 sleeve, requiring adequate bed area |
+
+Fit all four quarters and splices first, register joints at **45°/135°/225°/315°**, and verify groove alignment before winding. The established order remains frame assembly → W1 → W_RX → W_VR → insulation checks → removable sleeve → gapped copper shield → final wiring/alignment. Do not wind separate quarter coils or introduce electrical joints at the frame joints. The sleeve export is the existing unsegmented CAD part; this task does not invent smaller-bed sleeve segmentation or clip geometry.
+
+Generate and verify those meshes with:
+
+```sh
+python3 scripts/verify-antenna-build-view.py
+```
+
+On a system with OpenSCAD on PATH, a direct full-frame export is:
+
+```sh
+mkdir -p build/antenna-reva-print
+openscad -D 'view="frame"' -D 'build_view=false' -o build/antenna-reva-print/frame.stl mechanical/receiver-envelope.scad
+```
+
+The [validation record](validation/antenna-build-view/validation.json) compares baseline and current print meshes and checks closed/manifold output, unchanged physical-module bodies and parameters, 6/1/3 paths in the actual grooves, shield/exit angles, and build-mode export rejection. Local meshes remain generated working outputs under ignored `build/`; regeneration does not touch the fabrication package. Physical print fit and actual wire/foil construction remain **TO BE VERIFIED ON REV-A HARDWARE**.
 
 ## 4. What each winding does
 
