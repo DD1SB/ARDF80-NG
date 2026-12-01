@@ -77,4 +77,11 @@
     (options "")
     (descr "Project trimmer footprint; manufacturer drawing 28528")
   )
+  (lib
+    (name "Potentiometer_THT")
+    (type "KiCad")
+    (uri "${KICAD10_FOOTPRINT_DIR}/Potentiometer_THT.pretty")
+    (options "")
+    (descr "Standard KiCad library")
+  )
 )

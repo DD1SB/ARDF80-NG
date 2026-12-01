@@ -1,6 +1,6 @@
 # Power block — implemented Milestone 1
 
-The complete circuit is `hardware/kicad/01_power.kicad_sch`, byte-for-byte unchanged in M2. The M1 purchasing list is [../hardware/BOM_M1.csv](../hardware/BOM_M1.csv); [../hardware/BOM_M2.csv](../hardware/BOM_M2.csv) includes the current complete project. M2 adds the tuned loop interface and QSD, with U4/local bypass powered from `3V0_A`; clock generation and audio remain placeholders. The native PCB is empty: layout requirements below describe later work, not existing copper.
+The complete circuit is `hardware/kicad/01_power.kicad_sch`, byte-for-byte unchanged through M3. The historical M1 purchasing list is [BOM_M1.csv](../hardware/BOM_M1.csv); [BOM_M3.csv](../hardware/BOM_M3.csv) includes the current complete project. M2 powers U4/local bypass from `3V0_A`; M3 powers its buffer/divider from `3V0_CLK` and adds a local 10 Ω / 10 µF / 100 nF quiet VFO feed. No second regulator is added. Audio remains a placeholder. The native PCB is empty: layout requirements below describe later work, not existing copper. See [MILESTONE_3.md](MILESTONE_3.md) for the additional 5–10 mA M3 current allowance and qualification items.
 
 ## Architecture
 
@@ -99,6 +99,8 @@ At the later PCB milestone, use generous charge/cell copper; solder U1's pad to 
 
 ## ERC
 
-`python3 scripts/verify-m1.py` runs ERC, audits KiCad-exported connectivity and footprint pad coverage, and verifies source hashes. The final KiCad 10.0.6 result is **0 errors, 0 warnings, 0 exclusions, no disabled checks**; [reports are committed](validation/m1/).
+At the M1 checkout, `python3 scripts/verify-m1.py` runs ERC, audits KiCad-exported connectivity and footprint pad coverage, and verifies source hashes. The final KiCad 10.0.6 result is **0 errors, 0 warnings, 0 exclusions, no disabled checks**; [reports are committed](validation/m1/).
 
 NC markers identify unused USB data/SBU pins, DW01A TD, LDO NC, SW1's unused throw, unused root exports and component-free future supply endpoints. Power flags identify USB, raw negative, protected return, switched battery and the resistor-fed DW01A supply; they create no copper connection between those nets. No warning has been suppressed.
+
+Current full-project validation uses `scripts/verify-m3.py`; M1 power retains its zero-error/zero-warning circuit. The complete M3 project has one documented warning for off-board RV1, unrelated to the power section.

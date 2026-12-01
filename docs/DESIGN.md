@@ -1,6 +1,6 @@
 # Design definition v0.1
 
-Milestones 1 and 2 implement power, the external loop/tuned input interface, passive magnetic coupling and the double-balanced QSD through raw differential I/Q. Power is unchanged from M1. Clock, attenuation, sense, baseband amplification/image rejection and audio remain future design definitions. See [MILESTONE_2.md](MILESTONE_2.md) for calculations, assumptions and validation, and [MILESTONE_1.md](MILESTONE_1.md) for the historical power foundation.
+Milestones 1–3 implement power, the external loop/tuned input interface, passive magnetic coupling, double-balanced QSD, and the analog VFO/buffer/Johnson clock. Power and M2 antenna/QSD sheets remain unchanged. Raw differential I/Q ends at sheet 04; attenuation, sense, baseband amplification/image rejection and audio remain future design definitions. See [MILESTONE_3.md](MILESTONE_3.md) for current implementation and hardware qualification items, [MILESTONE_2.md](MILESTONE_2.md) for loop/QSD assumptions, and [MILESTONE_1.md](MILESTONE_1.md) for power.
 
 ## 1. Reference target
 
@@ -27,8 +27,9 @@ printed shielded loop
 Clock chain:
 
 ```
-14.00 ... 14.48 MHz analog LC VFO
-  -> /4 quadrature divider
+14.00 ... 14.48 MHz BC847B Colpitts LC VFO + dual-varactor knob
+  -> AC-coupled 74LVC1G14 buffer
+  -> two-flip-flop 74LVC74A Johnson /4
   -> QSD select inputs
 ```
 
@@ -60,7 +61,7 @@ These are resolved in the schematic design, not by building separate experimenta
 - exact loop inductance / turn geometry after CAD geometry is fixed;
 - final loop coupling strength/winding substitution after measurement (M2 default: six W1 turns to one W_RX turn; no PCB transformer);
 - exact shape of the manual RF attenuation law;
-- exact 14 MHz VFO L/C/varactor values;
+- VFO startup, actual tuning envelope and drift after first-hardware qualification (M3 values implemented);
 - exact I/Q phase-combiner R/C values and audio filter order;
 - final headphone coupling arrangement.
 
@@ -92,8 +93,18 @@ The external air-core loop has a documented J4 interface for W1, floating W_RX, 
 
 Default magnetic step-down is six W1 turns to one W_RX turn, with no PCB transformer. The ideal-coupling calculation gives approximately 403 Ω differential source resistance after loss/damping. The commutated QSD input is frequency dependent; the simple model's approximately 1.78 kΩ input and Q≈23.5 are conditional estimates, not hardware facts. Winding/passive substitutions are documented without extra jumpers or regulators.
 
-**CONFIRMED:** SN74CBTLV3253D supports 2.3–3.6 V and is compatible with M1's regulated 3.0 V rail. Two opposing switch banks share four 270 nF/50 V X7R capacitors. Gray-code selects run 00→01→11→10; each decoded state is 25% duty and each storage capacitor is driven 50% of the time. No clock generator is implemented.
+**CONFIRMED:** SN74CBTLV3253D supports 2.3–3.6 V and is compatible with M1's regulated 3.0 V rail. Two opposing switch banks share four 270 nF/50 V X7R capacitors. Gray-code selects run 00→01→11→10; each decoded state is 25% duty and each storage capacitor is driven 50% of the time. M3 now supplies the documented Johnson clock; the M2 circuit itself is unchanged.
 
 Raw differential outputs have nominal 1.5 V common mode and an estimated 1.43 kHz integration pole in the unity-coupling model. The later amplifier must have high input impedance and low bias current; no image-reject network is present, so both sidebands still reach baseband.
 
 **TO BE VERIFIED ON HARDWARE:** loop L/Q/parasitics, effective turns ratio/coupling, actual QSD loading and pole, clock artifacts and I/Q balance. There is no simulated or measured sensitivity, noise-figure or sideband-rejection claim. PCB placement/routing, mechanical design and every later receiver stage remain deferred.
+
+## 7. Implemented M3 design
+
+**CONFIRMED:** U5 Nexperia 74LVC74AD operates over 1.65–3.6 V, U6 74LVC1G14GV over 1.65–5.5 V, compatible with regulated M1 3 V. Both FF clocks share the buffered master; D0=not S1 and D1=S0 produce 00→01→11→10 from any binary startup state. All asynchronous inputs are tied HIGH; decoded sampling intervals are 25%, preserving M2's opposing banks and 50% total sampling duty per capacitor. Existing TP5/TP6 test S0/S1; TP13 tests the master.
+
+The VFO uses Q2 BC847B, L1 Coilcraft 1008CS-182XGRC, 1.8 µH ±2%, C23/C24=27/220 pF C0G, CT2=5.5–65 pF, and D3 MACOM MAVR-000405-0287FT dual common-cathode varactor through 100 pF C0G. RV1 is a 10 kΩ linear off-board knob through J5; CW increases frequency. CT2 aligns the high end, RV2=20 kΩ sets span/low end. One primary LDO remains; 10 Ω / 10 µF / 100 nF isolates the VFO from the existing clock rail.
+
+**DESIGN ASSUMPTION:** typical MACOM below 3 V curve and 18 pF effective loading give 14.000–14.480 MHz with 1.540–2.990 V bias. All 2,048 conditional tolerance corners fit the two adjustments; the actual diode curve/active parasitics are not guaranteed by this model. Allow 5–10 mA additional M3 current including sine-drive buffer current. Limited transient evidence supports startup/buffer crossing under its stated assumptions.
+
+**TO BE VERIFIED ON HARDWARE:** production startup, actual large-signal C/V, alignment range, warm-up/outdoor drift, supply pulling, clock duty/current and antenna feedthrough. Practical operation without continuous retuning is an acceptance goal, not a measured result. M3 implements no attenuation, V/R, I/Q phase cancellation, baseband/audio amplification, routing or mechanical design.

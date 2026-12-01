@@ -6,10 +6,10 @@
 	(paper "A3")
 	(title_block
 		(title "ARDF80-NG / hierarchy and reserved interfaces")
-		(date "2026-10-07")
-		(rev "M2")
+		(date "2026-10-08")
+		(rev "M3")
 		(company "80 m ARDF / Foxoring receiver")
-		(comment 1 "M2: tuned loop input, passive QSD and raw differential I/Q")
+		(comment 1 "M3: analog VFO and Johnson quadrature clock; M1/M2 intact")
 	)
 	(lib_symbols)
 	(text "USB_5V and BATT_PROT_P remain unswitched. BATT_SW is reserved for a future clock LDO via J3.\n3V0_RX feeds separate 0805 links for 3V0_A and 3V0_CLK. BATT_PROT_N is the continuous system ground.\nReference material is immutable. Receiver power measurements assume an unattached charger."
@@ -23,7 +23,7 @@
 		)
 		(uuid "2f7e49f8-76ae-58a5-aeca-5da7e74cb187")
 	)
-	(text "M2 ends at I_BB_P/N and Q_BB_P/N. No VFO, divider, V/R, attenuator, AF stage or PCB routing. See docs/MILESTONE_2.md."
+	(text "M3 ends at QSD clocks and raw I/Q. No attenuator, V/R, image-reject, AF stage or PCB routing. See docs/MILESTONE_3.md."
 		(exclude_from_sim no)
 		(at 20.32 261.62 0)
 		(effects
@@ -34,7 +34,7 @@
 		)
 		(uuid "5378e57f-3a4f-5b90-8d8e-3bb378697c07")
 	)
-	(text "Sheets 01, 02 and 04 contain implemented power, tuned loop input and QSD.\nClock/VFO and audio remain placeholders. Raw differential I/Q ends at sheet 04."
+	(text "Sheets 01..04 implement power, tuned loop, analog VFO/clock and passive QSD.\nRaw differential I/Q ends at sheet04; audio remains an empty placeholder."
 		(exclude_from_sim no)
 		(at 20.32 25.4 0)
 		(effects
@@ -45,7 +45,7 @@
 		)
 		(uuid "76914e2d-1b9b-5872-9b0b-f5842d14c44b")
 	)
-	(text "MILESTONE 2 / tuned loop input + double-balanced QSD"
+	(text "MILESTONE 3 / analog VFO + Johnson quadrature clock"
 		(exclude_from_sim no)
 		(at 20.32 15.24 0)
 		(effects
@@ -927,7 +927,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "d20af1e9-2f56-5a17-bda3-ec127de58ff5")
-		(property "Sheetname" "03 Future clock / interface only"
+		(property "Sheetname" "03 Analog VFO / quadrature clock"
 			(at 297.18 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)

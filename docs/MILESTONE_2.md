@@ -1,5 +1,7 @@
 # Milestone 2 — tuned loop input and passive QSD
 
+This is the historical M2 snapshot at commit `64f0cf54fcdbe268ab597aeb1c3a8c01b214ec22`. Current status is [M3](MILESTONE_3.md); M2 circuit sheets and exports remain preserved. Run the M2-only verifier in the M2 checkout.
+
 M2 extends the native KiCad 10 hierarchy from M1 commit `6a132f63f9169e2ac0268d6b2c563db728a3fbe7`. It implements the antenna connector, parallel resonance and fixed loading network in `02_antenna_rf.kicad_sch`, and the double-balanced QSD in `04_qsd_baseband.kicad_sch`. It ends at **raw differential I/Q**, before any amplification or image-reject processing. The clock sheet exposes connections only. Power, the M1 FS8205A library and the empty PCB are byte-for-byte unchanged.
 
 The DF1FO Spätzle remains the immediate architectural reference. Its supplied document attributes roughly 4 dB of its sensitivity deficit to antenna size, 3 dB to image-sideband noise, and the remainder to AF bandwidth. A larger magnetic loop and quadrature detection provide the architecture for addressing the first two losses. **M2 does not yet reject an image sideband and establishes no sensitivity improvement.** The later phase-combination stage remains necessary. No FJRX85 feature set is reproduced.
