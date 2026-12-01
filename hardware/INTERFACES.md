@@ -179,3 +179,13 @@ PCB mm from top-left (+X right/+Y down), origin(100,100); CAD centre (0,0), +Y u
 Case **47 ×168 ×33 mm** and18650 centre CAD(0,−35.5,12.9) fit inside219.6 mean/228 frame/208 clear-ID loop. Both pots exit one narrow longitudinal control face; V/R is laterally offset on the adjacent thumb face. Four insulating end forks preserve central grip and serviceable loop attachment. Five backside LDO/bypass parts only; future B.Cu ground continuity is required, not implemented.
 
 **Footprint correction:** priorRV3 pad numbers were mirrored relative to manufacturer shaft-side view. Labels1↔3/4↔6 are corrected; lands, circuitry and CW-louder intent remain. Actual part fit/CW law, hand reach, thermal contact and RF behaviour need physical qualification. See [M6](../docs/MILESTONE_6.md) for exact drawing conventions, plug/cell envelopes, shield/service rules and routing constraints.
+
+## M7C released Rev-A PCB interfaces
+
+**CONFIRMED BY DESIGN/DRC:** complete native routing, zero global unrouted/ERC/DRC issues, independent all-pad parity; final three protected-ground zones and five localized RF/VFO exclusions. M7A/M7B track geometry and every corrected-M6 mechanical anchor remain frozen. Two LDO ground stitches and prototype/service legends are the only conductive/legend additions. Historical “future copper” statements above describe their milestone snapshots.
+
+J2.1positive/J2.2raw negative; USB shell, TP12 and TP4 protected ground; **TP1 is USB5V**, not a ground reference. J4.7 is the sole external gapped-loop-shield terminal. TP4 is a separate removable enclosure-foil lead/contact; foil must stay clear of the raw cell can/tab and J7 NC sleeve. Four mounting holes remain isolated NPTH with insulating forks. Inspect physical shield/pack wiring independently of PCB DRC.
+
+J10 four wires pair1/2 and3/4 where compatible with switch terminals, restrained≤25 mm at the unchanged thumb exit. No PCB SW2 or extra filter. RV1/RV3 remain direct-mounted and collinear, headphone tip/ring series64 Ω, lower-left; charging USB lower-right. Alignment access remains CT1/CT2/RV2/RV4 through frozen cover holes.
+
+[Release files](fabrication/rev-a/README.md), [BOM_REVA.csv](BOM_REVA.csv) and generic positions define final assembly. CPL lower-left,+Xright/+Yup differs from original upper-left plot datum by+160 mmY; native rotations must be checked against the assembly service's tape/library convention. JLC convenience files contain a known-ID subset, not all parts. [Bring-up](../docs/BRINGUP_REVA.md) and [acceptance](../docs/ACCEPTANCE_REVA.md) define unmeasured hardware gates. No hardware order is made.
