@@ -1,66 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760">
-<rect width="900" height="760" fill="white"/>
-<style>text{font-family:sans-serif;fill:#263238} .d{font-size:13px} .l{font-size:17px}</style>
-<text x="35" y="30" class="l">ARDF80-NG / M6 fit envelope</text>
-<text x="35" y="52" class="d">Nominal design dimensions (mm); physical ergonomics and RF effects unverified</text>
-<circle cx="250" cy="470" r="171.0" fill="#e2e8f0" stroke="#263238" stroke-width="1.5"/>
-<circle cx="250" cy="470" r="156.0" fill="white" stroke="#263238" stroke-width="1.5"/>
-<circle cx="250" cy="470" r="166.8" fill="none" stroke="#a56b37" stroke-width="2"/>
-<path d="M245.5,303.2 L254.5,303.2" stroke="white" stroke-width="9" fill="none"/>
-<circle cx="250" cy="470" r="164.7" fill="none" stroke="#266745" stroke-width="0.8"/>
-<path d="M250,389.0 L250,74.0" stroke="#bf8000" stroke-width="3" fill="none"/>
-<text x="260" y="140.0" class="d">210 whip</text>
-<rect x="176.5" y="389.0" width="147.0" height="162.0" fill="#eef2f6" stroke="#263238" stroke-width="1.5" stroke-dasharray=""/>
-<rect x="182.5" y="395.0" width="135.0" height="150.0" fill="#d5e9df" stroke="#266745" stroke-width="1.5" stroke-dasharray=""/>
-<rect x="235.9" y="420.875" width="28.200000000000003" height="98.25" fill="none" stroke="#326d39" stroke-width="1.5" stroke-dasharray="5 3"/>
-<circle cx="188.5" cy="401.0" r="2.4000000000000004" fill="white" stroke="#263238" stroke-width="1.5"/>
-<circle cx="311.5" cy="401.0" r="2.4000000000000004" fill="white" stroke="#263238" stroke-width="1.5"/>
-<circle cx="188.5" cy="539.0" r="2.4000000000000004" fill="white" stroke="#263238" stroke-width="1.5"/>
-<circle cx="311.5" cy="539.0" r="2.4000000000000004" fill="white" stroke="#263238" stroke-width="1.5"/>
-<rect x="202.0" y="359.0" width="27.0" height="18.0" fill="#6d7883" stroke="#263238" stroke-width="1.5" stroke-dasharray=""/>
-<rect x="271.0" y="359.0" width="27.0" height="18.0" fill="#6d7883" stroke="#263238" stroke-width="1.5" stroke-dasharray=""/>
-<text x="176" y="351" class="d">atten.</text>
-<text x="264" y="351" class="d">tuning</text>
-<circle cx="260.5" cy="428.0" r="7.5" fill="#eed499" stroke="#263238" stroke-width="1.5"/>
-<text x="268" y="433.0" class="d">V/R</text>
-<path d="M176.5,417.5 L95.5,413.6" stroke="#48596e" stroke-width="7" fill="none"/>
-<path d="M323.5,417.5 L404.5,413.6" stroke="#48596e" stroke-width="7" fill="none"/>
-<path d="M250,551.0 L250,626.0" stroke="#48596e" stroke-width="8" fill="none"/>
-<rect x="139.0" y="507.5" width="37.5" height="15.0" fill="#86b594" stroke="#263238" stroke-width="1.5" stroke-dasharray=""/>
-<rect x="287.5" y="551.0" width="18.0" height="42.0" fill="#86b594" stroke="#263238" stroke-width="1.5" stroke-dasharray=""/>
-<text x="120" y="531" class="d">headphone</text>
-<text x="307" y="569" class="d">USB-C</text>
-<circle cx="194.5" cy="449.0" r="3.75" fill="none" stroke="#bb3847" stroke-width="1.5"/>
-<text x="199.5" y="443.0" class="d">CT1</text>
-<circle cx="298.0" cy="431.0" r="3.75" fill="none" stroke="#bb3847" stroke-width="1.5"/>
-<text x="303.0" y="425.0" class="d">CT2</text>
-<circle cx="279.9325" cy="432.725" r="3.75" fill="none" stroke="#bb3847" stroke-width="1.5"/>
-<text x="284.9325" y="426.725" class="d">RV2</text>
-<circle cx="252.9325" cy="453.725" r="3.75" fill="none" stroke="#bb3847" stroke-width="1.5"/>
-<text x="257.9325" y="447.725" class="d">RV4</text>
-<path d="M70,655 L430,655" stroke="#263238" stroke-width="1.5" fill="none"/>
-<path d="M70,649 L70,661" stroke="#263238" stroke-width="1.5" fill="none"/>
-<path d="M430,649 L430,661" stroke="#263238" stroke-width="1.5" fill="none"/>
-<text x="145" y="679" class="d">Frame OD 228 / W1 mean 219.6</text>
-<text x="35" y="714" class="d">Front view: enclosure inside loop; dashed green = centred rear cell</text>
-<text x="490" y="95" class="l">Fixed integration constraints</text>
-<text x="490" y="127" class="d">PCB:90 ×100 ×1.6 / two layers</text>
-<text x="490" y="153" class="d">Case:98 ×108 ×56</text>
-<text x="490" y="179" class="d">Primary:serviceable insulated18650 pack</text>
-<text x="490" y="205" class="d">RV3:direct PCB mount; no RF harness</text>
-<text x="490" y="231" class="d">RV1:short DC harness / captive carrier</text>
-<text x="490" y="257" class="d">Momentary front-face V/R plunger</text>
-<text x="490" y="283" class="d">Upper-left winding exit / top E-whip</text>
-<text x="490" y="309" class="d">Bottom USB and recessed power slide</text>
-<text x="490" y="335" class="d">Loop foil:6mm gap at90°</text>
-<text x="490" y="361" class="d">Enclosure foil:single TP4 ground lead</text>
-<text x="520" y="425" class="d">Side cut envelope (+Z → front)</text>
-<rect x="606.5" y="469.0" width="84.0" height="162.0" fill="#eef2f6" stroke="#263238" stroke-width="1.5" stroke-dasharray=""/>
-<rect x="647.6" y="475.0" width="2.4000000000000004" height="150.0" fill="#266745" stroke="#263238" stroke-width="1.5" stroke-dasharray=""/>
-<rect x="616.4" y="500.875" width="28.200000000000003" height="98.25" fill="#a6c89c" stroke="#263238" stroke-width="1.5" stroke-dasharray=""/>
-<rect x="644.6" y="547" width="1.6500000000000001" height="6" fill="#39b5bd" stroke="#263238" stroke-width="1.5" stroke-dasharray=""/>
-<rect x="656.0" y="475.0" width="25.5" height="17.25" fill="#6d7883" stroke="#263238" stroke-width="1.5" stroke-dasharray=""/>
-<text x="520" y="658" class="d">Cell → insulating pad → backside RT1 → PCB</text>
-<text x="520" y="682" class="d">Solder tails ≤0.8; closest cell gap 1.2</text>
-<text x="520" y="706" class="d">Rear hatch independent of winding/frame</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<rect width="1000" height="760" fill="white"/>
+<style>text{font-family:sans-serif;fill:#263238;font-size:13px}.title{font-size:19px}</style>
+<text x="30" y="30" class="title">ARDF80-NG / corrected M6: the central body is the hand grip</text>
+<text x="30" y="54" class="">Rejected:90x100 PCB /98x108x56 case. Selected:40x160 PCB /47x168x33 case. No routing.</text>
+<circle cx="235" cy="465" r="193.79999999999998" fill="#e2e8f0" stroke="#263238"/>
+<circle cx="235" cy="465" r="176.79999999999998" fill="white" stroke="#263238"/>
+<circle cx="235" cy="465" r="186.66" fill="none" stroke="#266745"/>
+<circle cx="235" cy="465" r="189.04" fill="none" stroke="#a56b37"/>
+<path d="M230,275.96000000000004 L240,275.96000000000004" stroke="white" stroke-width="9" fill="none"/>
+<rect x="195.05" y="322.20000000000005" width="79.89999999999999" height="285.59999999999997" fill="#eef2f6" stroke="#263238" stroke-width="1.3" stroke-dasharray=""/>
+<rect x="201.0" y="329.0" width="68.0" height="272.0" fill="#d5e9df" stroke="#266745" stroke-width="1.3" stroke-dasharray=""/>
+<rect x="214.6" y="466.275" width="40.8" height="118.14999999999999" fill="none" stroke="#326d39" stroke-width="1.3" stroke-dasharray="5 3"/>
+<rect x="195.9" y="431.0" width="78.2" height="127.5" fill="none" stroke="#907544" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="207.8" cy="335.8" r="2.72" fill="white" stroke="#263238"/>
+<circle cx="262.2" cy="335.8" r="2.72" fill="white" stroke="#263238"/>
+<circle cx="207.8" cy="570.4" r="2.72" fill="white" stroke="#263238"/>
+<circle cx="262.2" cy="594.2" r="2.72" fill="white" stroke="#263238"/>
+<rect x="252.85" y="362.15" width="16.15" height="28.9" fill="#9aa5af" stroke="#263238" stroke-width="1.3" stroke-dasharray=""/>
+<rect x="289.4" y="361.3" width="20.4" height="30.599999999999998" fill="#53606e" stroke="#263238" stroke-width="1.3" stroke-dasharray=""/>
+<text x="313.2" y="380.6" class="">frequency</text>
+<rect x="252.85" y="406.35" width="16.15" height="28.9" fill="#9aa5af" stroke="#263238" stroke-width="1.3" stroke-dasharray=""/>
+<rect x="289.4" y="405.5" width="20.4" height="30.599999999999998" fill="#53606e" stroke="#263238" stroke-width="1.3" stroke-dasharray=""/>
+<text x="313.2" y="424.8" class="">attenuation / level</text>
+<circle cx="214.6" cy="407.2" r="8.5" fill="#eed499" stroke="#263238"/>
+<text x="151" y="395.2" class="">V/R thumb face</text>
+<path d="M201.0,577.2 L159.928,625.99" stroke="#48596e" stroke-width="7" fill="none"/>
+<path d="M269.0,577.2 L310.072,625.99" stroke="#48596e" stroke-width="7" fill="none"/>
+<path d="M201.0,352.8 L159.928,304.01" stroke="#48596e" stroke-width="7" fill="none"/>
+<path d="M269.0,352.8 L310.072,304.01" stroke="#48596e" stroke-width="7" fill="none"/>
+<path d="M255.4,322.20000000000005 L255.4,-34.80000000000001" stroke="#bf8000" stroke-width="3" fill="none"/>
+<text x="264" y="95" class="">210mm flexible E-whip assumption</text>
+<rect x="151.7" y="584.85" width="43.35" height="17.0" fill="#86b594" stroke="#263238" stroke-width="1.3" stroke-dasharray=""/>
+<text x="113" y="619.35" class="">headphones left/lower</text>
+<rect x="274.1" y="567.85" width="47.6" height="20.4" fill="#86b594" stroke="#263238" stroke-width="1.3" stroke-dasharray=""/>
+<text x="323.4" y="582.05" class="">USB right/lower</text>
+<circle cx="216.3" cy="366.4" r="4.25" fill="none" stroke="#bb3847"/>
+<text x="188.3" y="360.4" class="">CT1</text>
+<circle cx="216.3" cy="442.9" r="4.25" fill="none" stroke="#bb3847"/>
+<text x="188.3" y="436.9" class="">CT2</text>
+<circle cx="216.2235" cy="462.705" r="4.25" fill="none" stroke="#bb3847"/>
+<text x="188.2235" y="456.705" class="">RV2</text>
+<circle cx="229.8235" cy="390.455" r="4.25" fill="none" stroke="#bb3847"/>
+<text x="201.8235" y="384.455" class="">RV4</text>
+<text x="35" y="692" class="">Loop-plane viewXY: frameOD228 / winding mean219.6 / case-to-loop corner gap16.9mm.</text>
+<text x="35" y="715" class="">Dashed green:longitudinal cell above low-profile parts. Brown dashed:provisional grip region.</text>
+<text x="525" y="90" class="title">ONE primary control face (+X)</text>
+<text x="525" y="114" class="">Both axes parallel +X; sameZ12.5 line;26mm vertical pitch.</text>
+<rect x="607.0" y="257" width="66" height="336" fill="#eef2f6" stroke="#263238" stroke-width="1.3" stroke-dasharray=""/>
+<path d="M646.0,285 L646.0,405" stroke="#aeb5be" stroke-width="1.3" fill="none"/>
+<circle cx="646.0" cy="321" r="18" fill="#53606e" stroke="#263238"/>
+<text x="682" y="325" class="">FREQUENCY</text>
+<circle cx="646.0" cy="373" r="18" fill="#53606e" stroke="#263238"/>
+<text x="682" y="377" class="">ATTENUATION / LEVEL</text>
+<text x="735" y="238" class="">6mm18-tooth shafts /20mm projection</text>
+<text x="735" y="263" class="">18mm knobs /8mm edge clearance</text>
+<text x="735" y="288" class="">M7 nuts fix both pots to the panel</text>
+<text x="525" y="624" class="">V/R is on the adjacent broad thumb face;25mm secured harness.</text>
+<text x="525" y="648" class="">Grip cross-section47x33; cell service through removable cover/hatch.</text>
+<text x="525" y="672" class="">Physical mockup must verify reach, comfort and cable behaviour.</text>
 </svg>

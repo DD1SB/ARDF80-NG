@@ -1,8 +1,8 @@
 {
-  "classification": "DESIGN ASSUMPTION; fit arithmetic is confirmed, ergonomics/RF effects require a physical prototype",
+  "classification": "CONFIRMED BY CAD: nominal fit arithmetic; DESIGN ASSUMPTION: dimensions/masses; TO BE VERIFIED ON PHYSICAL PROTOTYPE: grip, fit, thermal and RF behaviour",
   "board": {
-    "width": 90,
-    "height": 100,
+    "width": 40,
+    "height": 160,
     "thickness": 1.6,
     "origin": [
       100,
@@ -14,27 +14,27 @@
         4
       ],
       [
-        86,
+        36,
         4
       ],
       [
         4,
-        96
+        142
       ],
       [
-        86,
-        96
+        36,
+        156
       ]
     ],
     "hole_diameter": 3.2
   },
   "case": {
-    "width": 98,
-    "height": 108,
-    "front_z": 27,
-    "rear_z": -29,
+    "width": 47,
+    "height": 168,
+    "front_z": 26,
+    "rear_z": -7,
     "wall": 2.5,
-    "corner_radius": 6
+    "corner_radius": 5
   },
   "battery": {
     "primary": "18650",
@@ -43,15 +43,15 @@
     "length": 65.5,
     "centre": [
       0,
-      0,
-      -13
+      -35.5,
+      12.9
     ],
     "mass_g": 47,
-    "retention": "pre-tabbed insulated pack with keyed JST-PH cable, PETG cradle and removable padded clamp; no spring contacts",
+    "retention": "Longitudinal factory-tabbed insulated cell above low-profile F.Cu parts; removable component-side hatch and padded cradle/clamp; no spring contacts",
     "bay": [
-      25,
-      76,
-      23
+      24,
+      69.5,
+      20.6
     ]
   },
   "loop": {
@@ -79,7 +79,7 @@
     "foil_width": 14,
     "shield_gap_mm": 6,
     "shield_gap_angle_deg": 90,
-    "lead_exit_angle_deg": 160,
+    "lead_exit_angle_deg": 110,
     "joint_angles_deg": [
       45,
       135,
@@ -88,164 +88,235 @@
     ]
   },
   "controls": {
+    "RV1": {
+      "board_xy": [
+        36.4,
+        28
+      ],
+      "rotation_deg": -90,
+      "body_diameter": 17,
+      "body_depth": 9.5,
+      "body_front_offset": 3.6,
+      "shaft_axis_z": 12.5,
+      "shaft_diameter": 6,
+      "shaft_length": 20,
+      "bushing_length": 6.5,
+      "panel_hole": 8.5,
+      "knob_diameter": 18,
+      "knob_length": 12,
+      "mount": "Direct PCB PDB181-K420K-103B; mechanical-only substitution, same10k linear pin functions"
+    },
     "RV3": {
       "board_xy": [
-        22,
-        3.8
+        36.2,
+        54
       ],
+      "rotation_deg": -90,
+      "body_diameter": 17,
+      "body_depth": 11.5,
+      "body_front_offset": 3.8,
       "shaft_axis_z": 12.5,
       "shaft_diameter": 6,
       "shaft_length": 20,
-      "panel_hole": 7.5,
-      "knob_diameter": 18
-    },
-    "RV1": {
-      "panel_xy": [
-        23,
-        51.5
-      ],
-      "shaft_axis_z": 12.5,
-      "shaft_diameter": 6,
-      "shaft_length": 20,
-      "body": [
-        11.4,
-        6.8,
-        11.4
-      ],
+      "bushing_length": 6.5,
+      "panel_hole": 8.5,
       "knob_diameter": 18,
-      "harness_max_mm": 30,
-      "mount": "captive two-piece PETG carrier for original bushingless rear-mount PTV09A-4020U-B103; DC wires to J5"
+      "knob_length": 12,
+      "mount": "Unchanged PDB182-K420K-103A2 directly PCB mounted; no RF harness"
     },
     "SW2": {
-      "board_xy": [
-        52,
-        22
+      "board_mounted": false,
+      "panel_centre": [
+        -12,
+        34,
+        26
       ],
+      "body_size": [
+        7,
+        7,
+        7
+      ],
+      "carrier_size": [
+        11,
+        11,
+        11
+      ],
+      "body_bottom_z": 12.5,
       "actuator_height": 12.5,
       "plunger_diameter": 10,
-      "plunger_top_z": 27.5,
-      "travel_allowance": 1.5
+      "plunger_top_z": 26.5,
+      "travel_allowance": 1.5,
+      "harness_max_mm": 25,
+      "connector": "J10",
+      "connector_xy": [
+        7,
+        48
+      ],
+      "mount": "Removable insulated panel carrier on adjacent broad thumb face; PCB excluded, no switch footprint"
     }
   },
   "ntc": {
     "board_xy": [
-      45,
-      50
+      20,
+      115.5
     ],
-    "side": "B.Cu",
+    "side": "F.Cu",
     "component_height_allowance": 0.9,
-    "insulating_pad_uncompressed": 1.5,
-    "solder_tail_max_below_board": 0.8
+    "insulating_pad_uncompressed": 3.5,
+    "solder_tail_max_below_board": 0.5
   },
   "alignment": {
     "CT1": [
-      8,
-      36
+      9,
+      22
     ],
     "CT2": [
-      77,
-      24
+      9,
+      67
     ],
     "RV2": [
-      64.955,
-      25.15
+      8.955,
+      78.65
     ],
     "RV4": [
-      46.955,
-      39.15
+      16.955,
+      36.15
     ],
     "hole_diameter": 5
   },
   "zones": [
     {
       "id": "A",
-      "name": "Tuned loop",
+      "name": "Loop / CT1",
       "rect": [
-        0,
-        13,
-        16,
-        45
+        1,
+        1,
+        19,
+        33
       ]
     },
     {
       "id": "B",
       "name": "RF pot / QSD",
       "rect": [
-        13,
-        0,
-        35,
-        29
+        1,
+        40,
+        40,
+        60
       ]
     },
     {
       "id": "C",
-      "name": "VFO / tune DC",
+      "name": "E input / V-R",
       "rect": [
-        58,
-        14,
-        88,
-        51
+        19,
+        5,
+        39,
+        39
       ]
     },
     {
       "id": "D",
-      "name": "Clock logic",
+      "name": "VFO / tuning",
       "rect": [
-        56,
-        51,
-        88,
-        72
+        1,
+        61,
+        28,
+        84
       ]
     },
     {
       "id": "E",
-      "name": "I/Q / phasing",
+      "name": "Clock divider",
       "rect": [
-        15,
-        29,
-        36,
-        74
+        28,
+        67,
+        39,
+        95
       ]
     },
     {
       "id": "F",
-      "name": "Audio / reference",
+      "name": "I-Q / phasing",
       "rect": [
-        0,
-        48,
-        55,
-        97
+        1,
+        94,
+        39,
+        124
       ]
     },
     {
       "id": "G",
-      "name": "Charge / protection",
+      "name": "Audio / headphone",
       "rect": [
-        64,
-        72,
-        89,
-        100
+        1,
+        124,
+        28,
+        160
       ]
     },
     {
       "id": "H",
-      "name": "LDO / distribution",
+      "name": "Charge / protection",
       "rect": [
-        47,
-        74,
-        64,
-        100
+        20,
+        140,
+        39,
+        160
       ]
     },
     {
       "id": "I",
-      "name": "E input / V-R",
+      "name": "RX LDO / links",
       "rect": [
-        35,
-        0,
-        58,
-        43
+        28,
+        124,
+        39,
+        139
       ]
     }
-  ]
+  ],
+  "correction": {
+    "rejected_commit": "a9f047f0354ad055fcf7e5d693e06740ade33d61",
+    "rejected_board_mm": [
+      90,
+      100
+    ],
+    "reason": "Central enclosure is the hand grip inside the loop; broad square body rejected after ergonomic review."
+  },
+  "connectors": {
+    "J4": [
+      13,
+      5
+    ],
+    "J9": [
+      29,
+      7
+    ],
+    "J10": [
+      7,
+      48
+    ],
+    "J7": [
+      1.7,
+      155.5
+    ],
+    "J1": [
+      36.2,
+      146.5
+    ],
+    "J2": [
+      35,
+      136
+    ],
+    "SW1": [
+      38,
+      119
+    ],
+    "TP4": [
+      30.5,
+      153.8
+    ],
+    "J1_rotation_deg": 90
+  }
 }

@@ -104,7 +104,7 @@ The shield MUST have a gap; never connect it into a shorted turn. Never connect 
 | `QSD_S1`, TP6 | R30 output; existing QSD pin 2, 3.500–3.620 MHz / 50%, quadrature |
 | `BATT_PROT_N`, TP12 | Continuous protected ground for every M3 return/test |
 
-J5 is a Harwin M20-9990346 or equivalent 1×3 / 2.54 mm header for **external RV1**. Pin 1 goes to RV1's CCW terminal 1 (`TUNE_FLOOR`), pin 2 to wiper 2 (`TUNE_WIPER`), pin 3 to CW terminal 3 (`VFO_3V`). There is **no ground pin on J5**. Use a 10 kΩ linear pot; CW raises receive frequency. RV1 is included in purchasing BOM but excluded from board, with no PCB footprint; M6 defines its captive rear-mount panel carrier and ≤30 mm DC harness. Keep this harness at DC and away from RF/clock traces.
+RV1 is directly PCB-mounted **Bourns PDB181-K420K-103B, 10 kΩ linear**, after the M6 mechanical correction. J5 is a **DNP, board-excluded historical terminal map**: 1=`TUNE_FLOOR`/CCW, 2=`TUNE_WIPER`, 3=`VFO_3V`/CW. There is no ground contact and no fitted tuning harness. Original pin nets and analog tuning law remain; CW raises frequency. Its common-face geometry with RV3 is specified below.
 
 CT2 sets the fully-CW high endpoint; RV2 sets the fully-CCW low endpoint/span. These are the two frequency alignment controls; M5 adds one internal V/R balance trimmer RV4. There is no digital tuning control or additional operator knob. All U5 asynchronous controls are tied HIGH; its two clocks share TP13's master net. Use existing TP5/TP6 for S0/S1, not duplicate pads. The required progression stays **S1,S0=00→01→11→10**; absolute startup phase is arbitrary.
 
@@ -114,7 +114,7 @@ M4 selects the lower RF sideband. For full carrier-band coverage at a 1 kHz beat
 
 ## Implemented M4 attenuation and headphones
 
-RV3 is **one physical Bourns PDB182-K420K-103A2**, dual 10 kΩ A2/10%-midpoint audio taper. Its A/B schematic units share the same part reference. CW raises level/sensitivity; CCW reduces it. It is included once in purchasing BOM and **mounted directly on the receiver PCB immediately behind the front panel near QSD/coupling**. Footprint `ARDF80:Potentiometer_Bourns_PDB182_K420K` maps nearest-shaft R1 to RF pads1/2/3 and rear R2 to AF pads4/5/6. J6/J8 are DNP and board excluded; no external RF attenuation harness is allowed. One retained ERC footprint-filter warning identifies only external DC tuning pot RV1; no check is disabled or excluded.
+RV3 is **one physical Bourns PDB182-K420K-103A2**, dual 10 kΩ A2/10%-midpoint audio taper. Its A/B schematic units share the same part reference. CW raises level/sensitivity; CCW reduces it. It is included once in purchasing BOM and **mounted directly on the receiver PCB immediately behind the front panel near QSD/coupling**. Footprint `ARDF80:Potentiometer_Bourns_PDB182_K420K` maps nearest-shaft R1 to RF pads1/2/3 and rear R2 to AF pads4/5/6. J6/J8 are DNP and board excluded; no external RF attenuation harness is allowed. Current corrected ERC has no warnings; no check is disabled or excluded.
 
 | Header pin | RV3 terminal | Net / assignment |
 | --- | --- | --- |
@@ -155,16 +155,27 @@ Dots: W1 start=J4.1 and W_VR start=J4.5, same winding circulation viewed from th
 
 The former one-turn auxiliary suggestion is replaced by the calculated three-turn M5 electrical requirement; M6 defines the frame/winding geometry concept; construction and RF qualification remain physical-prototype work. Full device-spread, phase/loading/current assumptions and complete receiver qualification questions are in [MILESTONE_5.md](../docs/MILESTONE_5.md). No further receiver feature is planned before prototype hardware.
 
-## M6 physical interfaces (PCB mm from top-left)
+## Corrected M6 physical interfaces
 
-- PCB90 ×100 ×1.6 mm, two layers, origin(100,100); four locked3.2 mm mounting holes at(4,4),(86,4),(4,96),(86,96). No copper routing/pours.
-- RV3(22,3.8), upper-edge shaft, directly PCB mounted; RF gang1/2/3, AF4/5/6 unchanged. Body/tab/shaft reserve verified against Bourns drawing. J6/J8 stay DNP/off-board; no RF harness.
-- RV1 original bushingless rear-mount pot in captive carrier, axis mechanicalX=+23/Z=12.5; J5(57,10), ≤30 mm DC wires; no ground on J5.
-- SW2(52,22), nonconductive front-lid plunger; J7(1.7,80), 90°/left insertion; J1(76,96.2), bottom insertion; SW1(35,98), recessed bottom service slide.
-- J2(67,74) and RT1(45,50) on B.Cu; insulated pre-tabbed18650 pack centre behind PCB; no spring contacts, no raw can/protected-ground contact.
-- J4(5,16): paired W1/W_RX/W_VR, shield return, ≤80 mm through left strut to160° frame comb. Grooves rear→front:1–6 W1,7 W_RX,8–10 W_VR. Dots/pins unchanged.
-- J9(45,7): ≤20 mm E-input lead to insulated whip base at mechanical(0,54,18); flexible210 mm whip assumption.
-- CT1(8,36), CT2(77,24), RV2 actual screw(64.955,25.15), RV4 actual screw(46.955,39.15): Ø5 mm front alignment access, removable insulating plugs.
-- Existing TP4(58,92): single short removable protected-ground lead to **enclosure** copper foil. Loop foil has its separate **6 mm deliberate gap at90°** and one J4.7 return; do not bridge it through case/struts/fasteners.
+PCB mm from top-left (+X right/+Y down), origin(100,100); CAD centre (0,0), +Y up, F.CuZ0. PCB **40 ×160 ×1.6 mm**, two layers; no tracks/vias/pours. The previous90 ×100 floorplan was rejected because the enclosure is the one-hand grip inside the loop.
 
-Case98 ×108 ×56 mm is centred inside219.6 mm mean-winding /228 mm outer frame. Full coordinate conventions, drawing sources, plug/body envelopes, service provisions, and routing constraints are in [MILESTONE_6.md](../docs/MILESTONE_6.md). Mechanical dimensions and antenna effects require physical-prototype verification; no changed pin assignment or new electronic feature is implied.
+| Interface | Corrected position / requirement |
+| --- | --- |
+| RV1 frequency | Direct PCB PDB181-K420K-103B,10k linear; anchor(36.4,28),−90°; J5 DNP/board-excluded map |
+| RV3 attenuation/level | Direct PCB PDB182-K420K-103A2, anchor(36.2,54),−90°; RF1/2/3,AF4/5/6; J6/J8 DNP/excluded; no RF flying wires |
+| Common shaft line | CAD X20/Z12.5,+X; RV1Y52,RV3Y26;26 mm spacing; identical6 mm18-tooth shafts/20 mm projection and18 mm knobs |
+| SW2 V/R | Off-board TL2230OAF140, no PCB footprint; cap CAD(−12,34,26), adjacent broad thumb face, not rotary axis |
+| J10 switch harness | PCB(7,48);1=SW2.2/3V0_A,2=SW2.3/VR_FEED,3=SW2.5/VR_WIND_HI,4=SW2.6/VR_3V;≤25 mm secured wires;1/4 switch contacts remainNC |
+| J4 loop | (13,5), upper end;≤55 mm paired leads to110° keyed comb;6W1/1W_RX/3W_VR and pin/polarity assignments unchanged |
+| J9 E antenna | (29,7), upper near gate;≤20 mm feed to CAD(12,84,18) whip base |
+| J7 headphone | (1.7,155.5),+90°,lower-left; NC sleeve insulated from foil; series2×32Ω |
+| J1 USB-C | (36.2,146.5),+90°,lower-right service exit; bottom-facing plug would hit loop |
+| J2 pack /RT1 | J2(35,136),RT1(20,115.5),bothF.Cu; insulated longitudinal18650 above low-profile parts; no spring contacts |
+| SW1 retained power | (38,119),+90°,recessed side service slide |
+| Alignment access | CT1(9,22),CT2(9,67),RV2 screw(8.955,78.65),RV4 screw(16.955,36.15);Ø5 mm cover access |
+| TP4 shield ground | (30.5,153.8),removable enclosure foil lead; separate loop foil6 mm gap90°/singleJ4.7 return |
+| Mounting holes | FourØ3.2NPTH: (4,4),(36,4),(4,142),(36,156); non-copper keepouts |
+
+Case **47 ×168 ×33 mm** and18650 centre CAD(0,−35.5,12.9) fit inside219.6 mean/228 frame/208 clear-ID loop. Both pots exit one narrow longitudinal control face; V/R is laterally offset on the adjacent thumb face. Four insulating end forks preserve central grip and serviceable loop attachment. Five backside LDO/bypass parts only; future B.Cu ground continuity is required, not implemented.
+
+**Footprint correction:** priorRV3 pad numbers were mirrored relative to manufacturer shaft-side view. Labels1↔3/4↔6 are corrected; lands, circuitry and CW-louder intent remain. Actual part fit/CW law, hand reach, thermal contact and RF behaviour need physical qualification. See [M6](../docs/MILESTONE_6.md) for exact drawing conventions, plug/cell envelopes, shield/service rules and routing constraints.

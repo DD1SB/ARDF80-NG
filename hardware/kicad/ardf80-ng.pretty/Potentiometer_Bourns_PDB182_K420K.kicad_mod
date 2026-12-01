@@ -3,7 +3,7 @@
   (generator "pcbnew")
   (generator_version "10.0")
   (layer "F.Cu")
-  (descr "Bourns PDB18 Rev05/26 p3/PDB182-K: dual10k horizontal PCB control. R1 nearest shaft pads1/2/3; R2 rear pads4/5/6. 5mm terminal and gang pitches; 1mm leads, conservative1.6mm drill. Shaft -Y; front face Y=-3.8; axis12.5mm abovePCB. Body11.5mm deep. Do not use long RF harness. Verify print/part fit before layout.")
+  (descr "Bourns PDB18 Rev05/26 p3/PDB182-K: dual10k horizontal PCB control. R1 nearest shaft pads1/2/3; R2 rear pads4/5/6. 5mm terminal and gang pitches; 1mm leads, conservative1.6mm drill. Shaft -Y; front face Y=-3.8; axis12.5mm abovePCB. Body11.5mm deep. Do not use long RF harness. M6 correction: terminal numbering follows shaft-side view (1 left,3 right): with shaft toward PCB -Y, pad1 is +X and pad3 -X. No land/hole movement. Verify part fit before layout.")
   (tags "ARDF80 M5 manufacturer drawing")
   (attr through_hole)
   (embedded_fonts no)
@@ -95,7 +95,7 @@
       )
     )
   )
-  (pad "1" thru_hole rect
+  (pad "3" thru_hole rect
     (at -5 0)
     (size 2.6 2.6)
     (drill 1.6)
@@ -109,14 +109,14 @@
     (layers "*.Cu" "*.Mask")
     (uuid "578a673b-4e14-5d19-a026-3c494ac112ef")
   )
-  (pad "3" thru_hole circle
+  (pad "1" thru_hole circle
     (at 5 0)
     (size 2.6 2.6)
     (drill 1.6)
     (layers "*.Cu" "*.Mask")
     (uuid "d801e6e5-cb21-5520-b1e5-ae9ceb94a609")
   )
-  (pad "4" thru_hole circle
+  (pad "6" thru_hole circle
     (at -5 5)
     (size 2.6 2.6)
     (drill 1.6)
@@ -130,7 +130,7 @@
     (layers "*.Cu" "*.Mask")
     (uuid "4a3aea5e-d1e5-5ed5-bb75-3fc16fb39da1")
   )
-  (pad "6" thru_hole circle
+  (pad "4" thru_hole circle
     (at 5 5)
     (size 2.6 2.6)
     (drill 1.6)

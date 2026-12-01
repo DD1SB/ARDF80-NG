@@ -5519,7 +5519,7 @@
     )
     (uuid "fb6a07a2-e65b-5f32-b1fa-2f1e8d13c1fd")
   )
-  (text "Single operating knob / DC wiring only"
+  (text "Single operating knob / directly PCB mounted"
     (at 20.32 137.16 0)
     (effects
       (font
@@ -5534,7 +5534,7 @@
     (at 50.8 167.64 180)
     (unit 1)
     (in_bom yes)
-    (on_board no)
+    (on_board yes)
     (dnp no)
     (uuid "207ba785-9d01-5b6e-924b-8af3447ac38f")
     (property "Reference" "RV1"
@@ -5553,7 +5553,7 @@
         )
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "ARDF80:Potentiometer_Bourns_PDB181_K420K"
       (at 50.8 167.64 180)
       (effects
         (font
@@ -5562,7 +5562,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://www.bourns.com/docs/product-datasheets/PTV09.pdf"
+    (property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/PDB18.pdf"
       (at 50.8 167.64 180)
       (effects
         (font
@@ -5589,7 +5589,7 @@
         (hide yes)
       )
     )
-    (property "MPN" "PTV09A-4020U-B103"
+    (property "MPN" "PDB181-K420K-103B"
       (at 50.8 167.64 0)
       (effects
         (font
@@ -5598,7 +5598,7 @@
         (hide yes)
       )
     )
-    (property "Supplier" "Mouser 652-PTV09A-4020UB103; DigiKey PTV09A-4020U-B103-ND"
+    (property "Supplier" "DigiKey PDB181-K420K-103B-ND; Mouser 652-PDB181-K420K103B"
       (at 50.8 167.64 0)
       (effects
         (font
@@ -5607,7 +5607,7 @@
         (hide yes)
       )
     )
-    (property "LCSC" ""
+    (property "LCSC" "C6251250"
       (at 50.8 167.64 0)
       (effects
         (font
@@ -5616,7 +5616,7 @@
         (hide yes)
       )
     )
-    (property "Notes" "External control, NOT a board component. Pin1 CCW=floor; pin2 wiper; pin3 CW=VFO_3V. 10k linear +/-20%; 280deg electrical travel. Mechanical mounting deferred"
+    (property "Notes" "M6 correction: directly PCB-mounted single10k linear +/-20%, B0 taper. Mechanical replacement for PTV09A-4020U-B103; identical DC pin1 CCW=floor,2 wiper,3 CW=VFO_3V. Same PDB18 6mm18-tooth/20mm shaft,12.5mm axis as RV3. Both shafts parallel +X on one narrow primary control face, vertically aligned. J5 DNP/off-board terminal map; no user harness."
       (at 50.8 167.64 0)
       (effects
         (font
@@ -5625,7 +5625,7 @@
         (hide yes)
       )
     )
-    (property "Status" "Current catalogue"
+    (property "Status" "Current catalogue; distributor Active (2026-10-08)"
       (at 50.8 167.64 0)
       (effects
         (font
@@ -5720,8 +5720,8 @@
     (at 91.44 167.64 0)
     (unit 1)
     (in_bom yes)
-    (on_board yes)
-    (dnp no)
+    (on_board no)
+    (dnp yes)
     (uuid "0b2f8d70-2693-538d-a336-7e43b231e86c")
     (property "Reference" "J5"
       (at 91.44 160.02 0)
@@ -5802,7 +5802,7 @@
         (hide yes)
       )
     )
-    (property "Notes" "Off-board RV1 wiring: pin1 CCW floor; pin2 wiper; pin3 CW quiet supply. No ground on this header; connect exactly as shown"
+    (property "Notes" "M6 correction: DNP / board-excluded terminal map only. RV1 directly PCB mounted. Pin1 CCW=TUNE_FLOOR,2=TUNE_WIPER,3 CW=VFO_3V; none is ground. Do not fit a tuning harness."
       (at 91.44 167.64 0)
       (effects
         (font

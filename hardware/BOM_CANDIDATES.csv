@@ -26,16 +26,16 @@ Q2,Colpitts VFO transistor,"Nexperia BC847B,215",SOT-23,M3 fitted; Production; g
 D3,Dual tuning varactor,MACOM MAVR-000405-0287FT,SOT-23,M3 fitted; common cathode 3; anodes 1/2; C/V below 3 V typical; C3272764 / DigiKey 1465-MAVR-000405-0287FTCT-ND / Mouser 937-MAVR0004050287FT,VFO
 L1,VFO resonator inductor,Coilcraft 1008CS-182XGRC; 1.8uH,1008CS ceramic core,M3 fitted; 2%; SRF 160 MHz min; Q >=28 min at 50 MHz only; custom manufacturer land pattern; Mouser 994-1008CS-182XGRC,VFO
 CT2,VFO high-end alignment,Vishay BFC280832659; 5.5-65pF,THT 5x10mm pattern,M3 fitted; existing CT1 footprint; PP film 150 V; internal high-end setting; max 10 cycles,VFO
-RV1,Normal analog tuning knob,Bourns PTV09A-4020U-B103; 10k linear,Off-board control,M6 original bushingless rear-mount PTV09A-4020U-B103 in captive panel carrier; 6mm40tooth shaft; short <=30mm DC J5 harness,VFO
+RV1,Normal analog tuning knob,Bourns PDB181-K420K-103B; 10k linear,PCB-mounted single rotary control,"M6 mechanical-only substitution; same pin functions/value; shaft6mm18tooth20mm; PCB(36.4,28); common +X shaft line withRV3; DigiKey2564744/Mouser652-PDB181-K420K103B/LCSC C6251250",VFO
 RV2,Internal tuning-span adjustment,Bourns 3296W-1-203LF; 20k,THT 3296W,M3 fitted; +/-10%; wiper 2 strapped to grounded 3; second and last alignment control,VFO
-J5,External tuning-pot interface,Harwin M20-9990346,1x3 2.54mm THT,M3 fitted; 1 floor / 2 wiper / 3 quiet rail; no ground contact,VFO
+J5,External tuning-pot interface,Harwin M20-9990346,1x3 2.54mm THT,M6 DNP and board-excluded historical DC terminal map; direct PCB RV1;1floor/2wiper/3quiet rail; no ground,VFO
 C23-C25,VFO feedback/DC block,KEMET C0805C270G5GACTU / C0805C221G5GACTU / C0805C101G5GACTU,0805,M3 fitted; 27/220/100pF; C0G 2% 50 V; exact MPNs in BOM_M3.csv,VFO
 C26-C27,VFO buffer coupling/input divider,KEMET C0805C220G5GACTU / C0805C100G5GACTU,0805,M3 fitted; 22pF coupling /10pF shunt; C0G 2% 50 V; 130k/100k input bias,VFO
 R31-R32 / C32-C33,Johnson feedback hold margin,Yageo 470R / KEMET 10pF C0G,0805,M3 fitted; 470ohm/10pF at each D input; feedback before QSD output damping,Clock
 R28-R30,Clock/select edge damping,Yageo 100R /220R,0805,M3 fitted ; 100 ohm master; 220 ohm each QSD select; no extra fan-out,Clock
 U10,Summer and headphone driver,STMicroelectronics TS922IDT,SOIC-8,M4 fitted; ACTIVE / volume production; 2.7-12V; 3V headphone curves checked; audio gain 51/DC gain 1; 64R capsules plus 47R isolation,Audio
 U11,Buffered audio half-supply reference,Texas Instruments TLV9001IDBVR,SOT-23-5,M4 fitted; ACTIVE; 1.8-5.5V; non-U DBV pinout; independent 10k/10k bypassed divider; no QSD_VCM loading,Audio
-RV3,One normal attenuation knob,Bourns PDB182-K420K-103A2,PCB-mounted dual rotary control,"M6 PCB(22,3.8), directly behind upper panel; exact Bourns K-family body/shaft/tabs; RF1/2/3; AF4/5/6; no flying wires",Attenuation
+RV3,One normal attenuation knob,Bourns PDB182-K420K-103A2,PCB-mounted dual rotary control,"M6 correctedPCB(36.2,54); directly behind same control face asRV1; RF1/2/3 AF4/5/6; mirrored pad-number labels corrected per shaft-side drawing, lands unchanged; no RF harness",Attenuation
 J6/J8,Historical RF/AF terminal maps,Harwin M20-9990346,1x3 2.54mm THT,M5 DNP and board excluded; do not assemble or route harness headers; actual RV3 PCB footprint,Attenuation
 R35-R40 / R51-R52,I/Q gain and summing weights,Yageo RT0805BRD072K2L / RT0805BRD07442RL / RT0805BRD0710KL,0805,M4 fitted; 0.1-percent thin film; four 2.2k /two 442R /two 10k; retain rejection margin with original sampling-cap tolerance; exact BOM_M4.csv,Baseband
 R43-R50,Matched phasing arms,Yageo RC0805FR-0715K8L,0805,M4 fitted; 15.8k 1-percent; eight equal resistors; no alignment trim,Audio
@@ -47,8 +47,9 @@ J7,Stereo headphone jack,Same Sky SJ1-3533NG,3.5mm THT horizontal,M6 local stand
 Q3,High-Z E-antenna source follower,onsemi MMBF4393LT1G,SOT-23,"M5 Active; D1/S2/G3; IDSS 5-30mA, |Vp| 0.5-3V; bounded 3V model includes triode; no device selection; exact BOM_M5",Sense
 Q4/Q5,Emitter driver / common-base cascode,"Nexperia BC847B,215",SOT-23,M5 Active; B1/E2/C3; cascode reduces winding feedback and phase error; RF parameters require hardware qualification,Sense
 RV4,Internal V/R balance,Bourns 3296W-1-102LF; 1k,THT3296W,ONE internal multi-turn trim; pin1 through 68ohm to Q4 emitter; 2/3 ground strapped; max resistance=min sense; no phase knob,Sense
-SW2,Momentary front/back button,E-Switch TL2230OAF140,THT DPDT,"OA momentary, not EE latching; REST1-2/4-5, pins1/4NC; PRESS2-3/5-6 powers stage AND connects winding return; local footprint",Sense
+SW2,Momentary front/back button,E-Switch TL2230OAF140,Off-board momentary DPDT,"M6 panel carrier CAD(-12,34,26), PCB-excluded/no footprint; <=25mm four wires toJ10; same OA press2-3/5-6,1/4NC; no latch",Sense
 D4,Low-capacitance E-input static protection,Texas Instruments TPD1E01B04DPYR,DPY X1SON 1x0.6mm,Active; bidirectional +/-3.6V; 0.20pF typ /0.23pF max; manufacturer-derived footprint; no many-pF TVS substitute; qualify assembly ESD,Sense
-J9,E-whip / counterpoise interface,Harwin M20-9990246,1x2/2.54mm THT,"M6 top-centre PCB(45,7); <=20mm feed; insulated210mm flexible whip in front of loop; physical RF qualification required",Sense
+J9,E-whip / counterpoise interface,Harwin M20-9990246,1x2/2.54mm THT,"M6 upperPCB(29,7);<=20mm E feed towhipbase CAD(12,84,18); gate node extremelyshort; hardware RF qualification",Sense
 R57-R65/C52-C55,V/R bias/isolation/bypass,Yageo/KEMET/Murata; exact BOM_M5,0805; R63 1206 0.25W,1% resistors; 10nF C0G coupling; 10uF X5R +100nF X7R local bypass; no second regulator,Sense
 CELL,Primary M6 serviceable pack,Molicel INR-18650-P30B; qualified pre-tabbed insulated pack,18650;18.8x65.5mm reserve,3000mAh; keyed JST-PH; removable cradle; no spring contacts; verify charging window/NTC and pack polarity,Mechanical
+J10,Panel V/R service termination,Harwin M20-9990446,1x4 2.54mm THT,"PCB(7,48);1=3V0_A/2=VR_FEED/3=VR_WIND_HI/4=VR_3V; same existing switch nets, no new circuit; <=25mm harness",Sense

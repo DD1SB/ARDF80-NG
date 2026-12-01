@@ -12,6 +12,222 @@
     (comment 1 "M5 electrical feature freeze; hardware qualification pending; no layout")
   )
 	(lib_symbols
+(symbol "Connector_Generic:Conn_01x04"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04"
+			(at 0 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x04_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -6.35)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 		(symbol "Connector_Generic:Conn_02x04_Odd_Even"
 			(pin_names
 				(offset 1.016)
@@ -3405,7 +3621,7 @@
     (at 335.28 53.34 0)
     (unit 1)
     (in_bom yes)
-    (on_board yes)
+    (on_board no)
     (dnp no)
     (uuid "b3738cf5-9c64-59c4-bc02-7f5003f01c35")
     (property "Reference" "SW2"
@@ -3424,7 +3640,7 @@
         )
       )
     )
-    (property "Footprint" "ARDF80:SW_E-Switch_TL2230"
+    (property "Footprint" ""
       (at 335.28 53.34 0)
       (effects
         (font
@@ -3496,7 +3712,7 @@
         (hide yes)
       )
     )
-    (property "Notes" "OA momentary/DPDT, not EE latching. REST1-2/4-5 (1/4NC); PRESS2-3/5-6. Pole1 powers whole V/R stage; pole2 opens W_VR return in normal mode. PCB mounted"
+    (property "Notes" "M6 correction: OFF-BOARD side-panel momentary DPDT in removable insulated carrier; short secured <=25mm four-wire harness to J10. No PCB switch footprint. OA momentary not EE latching; REST1-2/4-5 (1/4NC),PRESS2-3/5-6. Same M5 power/winding-return isolation."
       (at 335.28 53.34 0)
       (effects
         (font
@@ -7120,4 +7336,30 @@
     (uuid "07e451f5-f6a9-5f01-a0ca-398b9c609e6d")
   )
 	(embedded_fonts no)
+
+(symbol (lib_id "Connector_Generic:Conn_01x04") (at 370.84 76.2 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1267053c-1552-5df9-918e-d4120e0089c7")
+(property "Reference" "J10" (at 370.84 66.04 0) (effects (font (size 1.016 1.016)) ))
+(property "Value" "V/R PANEL HARNESS" (at 370.84 68.58 0) (effects (font (size 1.016 1.016)) ))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical" (at 374.64 70.7 0) (effects (font (size 1.016 1.016)) (hide yes)))
+(property "Datasheet" "https://www.harwin.com/products/M20-9990446" (at 374.64 70.7 0) (effects (font (size 1.016 1.016)) (hide yes)))
+(property "Manufacturer" "Harwin" (at 374.64 70.7 0) (effects (font (size 1.016 1.016)) (hide yes)))
+(property "MPN" "M20-9990446" (at 374.64 70.7 0) (effects (font (size 1.016 1.016)) (hide yes)))
+(property "Supplier" "Mouser/DigiKey (Harwin M20 series)" (at 374.64 70.7 0) (effects (font (size 1.016 1.016)) (hide yes)))
+(property "LCSC" "" (at 374.64 70.7 0) (effects (font (size 1.016 1.016)) (hide yes)))
+(property "Status" "Current catalogue" (at 374.64 70.7 0) (effects (font (size 1.016 1.016)) (hide yes)))
+(property "Notes" "M6 mechanical termination ONLY:1 SW2.2=3V0_A;2 SW2.3=VR_FEED;3 SW2.5=VR_WIND_HI;4 SW2.6=VR_3V. Off-board switch pins1/4 remain NC. <=25mm secured harness; keep winding-return pair short and away from E_ANT/clock." (at 374.64 70.7 0) (effects (font (size 1.016 1.016)) (hide yes)))
+(pin "1" (uuid "35988f25-2d47-5e96-8c62-73cb0fcabb06"))
+(pin "2" (uuid "2d375a17-c07c-5436-988b-63ef59217f61"))
+(pin "3" (uuid "541702e5-e807-58f4-a555-4fe4e4bee579"))
+(pin "4" (uuid "087f2a5a-70ab-57e4-9754-92392b3a4628"))
+(instances (project "ardf80-ng" (path "/fc39af63-8aab-5e9e-be02-2e395778c159/4bb287d7-2f41-5ae9-92af-befd30f5749c" (reference "J10") (unit 1)))) )
+(wire (pts (xy 365.76 73.66) (xy 347.98 73.66)) (stroke (width 0) (type default)) (uuid "bbfe7f01-5be3-5707-b7e8-e1c78b56454a"))
+(label "3V0_A" (at 347.98 73.66 180) (effects (font (size 1.016 1.016)) (justify right bottom)) (uuid "924db6a6-1ead-5de6-9f04-184225b8f506"))
+(wire (pts (xy 365.76 76.2) (xy 347.98 76.2)) (stroke (width 0) (type default)) (uuid "a948223a-5561-59aa-aa77-fc5f9e6169f8"))
+(label "VR_FEED" (at 347.98 76.2 180) (effects (font (size 1.016 1.016)) (justify right bottom)) (uuid "a855da0c-eef5-5aad-8030-499ffa447943"))
+(wire (pts (xy 365.76 78.74) (xy 347.98 78.74)) (stroke (width 0) (type default)) (uuid "e12a92d9-63b6-5720-8e06-eb9fc3582a30"))
+(label "VR_WIND_HI" (at 347.98 78.74 180) (effects (font (size 1.016 1.016)) (justify right bottom)) (uuid "ce9d5b6e-7417-5232-8f26-7da5b2fb4d54"))
+(wire (pts (xy 365.76 81.28) (xy 347.98 81.28)) (stroke (width 0) (type default)) (uuid "ef91b2a3-6223-5a02-8030-9e7022be00de"))
+(label "VR_3V" (at 347.98 81.28 180) (effects (font (size 1.016 1.016)) (justify right bottom)) (uuid "676d5033-8ef6-5a70-988b-5c943cd6ceb5"))
+(text "M6: SW2 OFF-BOARD / side thumb button\nJ10 wires1/2 ->SW2.2/3;3/4 ->SW2.5/6\nSecure <=25mm harness; no board switch footprint." (at 320.04 96.52 0) (effects (font (size 1.016 1.016)) (justify left top)) (uuid "e6c9bb04-140a-5e96-bacb-b7bef9f3c87f"))
 )
