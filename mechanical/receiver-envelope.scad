@@ -5,6 +5,7 @@
 // Loop stays inXY; rotary shafts become+Z and thumb/V-R faces-X.
 include <m6-parameters.scad>
 include <j7-pj324m0.scad>
+include <antenna-fdm-parameters.scad>
 $fn=72;
 view="assembly";
 show_front_lid=false; show_rear_hatch=false; show_foil=true;
@@ -97,57 +98,91 @@ module rear_cover(){
  }
 }
 module frame(){
+ // Every layer is contained in the layer below: flat base, vertical walls,
+ // through holes and TOP-open subtractive grooves/tray. No bridges or roofs.
  color([.7,.75,.85])difference(){
-  union(){
-   translate([0,0,-loop_depth/2])difference(){cylinder(r=110,h=loop_depth);cylinder(r=loop_inner_r,h=loop_depth+1);}
-   // Broader LOCAL inner-flange ears leave solid material around joint holes.
-   for(a=[45,135,225,315],z=[-9,7])rotate([0,0,a])slab(100,-12,z,8,24,2);
+  // Resolve outlines/holes and the groove-band union in 2D first. Only two
+  // 3D cuts are needed, avoiding a separate CGAL boolean for each groove.
+  translate([0,0,fdm_bottom])linear_extrude(height=fdm_height)fdm_base_outline();
+  translate([0,0,fdm_top-fdm_groove_d])linear_extrude(height=fdm_groove_d+1)
+   union(){for(i=[0:9])fdm_groove(i);}
+  fdm_open_exit();
+ }
+}
+module fdm_base_outline(){
+ difference(){
+  fdm_footprint();
+  for(a=[65,115,245,295])rotate(a)translate([104.5,0])circle(d=3.6);
+  for(a=[45,135,225,315])rotate(a)for(y=[-9,-3.5,3.5,9])translate([fdm_joint_r,y])circle(d=abs(y)==9?3.6:3.4);
+ }
+}
+module fdm_tray_outline(){
+ rotate(exit_angle)translate([fdm_id_r-1,-fdm_exit_w/2])square([fdm_od_r-fdm_id_r+2,fdm_exit_w]);
+}
+module fdm_footprint(){
+ union(){
+  difference(){circle(r=fdm_od_r,$fn=720);circle(r=fdm_id_r,$fn=720);}
+  // Quarter fallback ears are flat, integral and wholly inside the OD.
+  for(a=[45,135,225,315])rotate(a)translate([fdm_ear_r,-12])square([8,24]);
+ }
+}
+module fdm_holes(z,h){
+ for(a=[65,115,245,295])rotate([0,0,a])translate([104.5,0,z])cylinder(d=3.6,h=h);
+ for(a=[45,135,225,315])rotate([0,0,a])for(y=[-9,-3.5,3.5,9])
+  translate([fdm_joint_r,y,z])cylinder(d=abs(y)==9?3.6:3.4,h=h);
+}
+module fdm_groove(i){
+ if(i<5)difference(){circle(r=fdm_radii[i]+fdm_groove_w/2,$fn=720);circle(r=fdm_radii[i]-fdm_groove_w/2,$fn=720);}
+ else difference(){
+  offset(delta=-(i-5)*fdm_pitch+fdm_groove_w/2)polygon(fdm_g6_outline);
+  offset(delta=-(i-5)*fdm_pitch-fdm_groove_w/2)polygon(fdm_g6_outline);
+ }
+}
+module fdm_open_exit(){
+ // An open radial tray, with 45-degree top-edge chamfers. A separately
+ // printed flat cover is fitted AFTER winding; there is no integral tunnel.
+ rotate([0,0,exit_angle]){
+  slab(fdm_id_r-1,-fdm_exit_w/2,fdm_top-fdm_exit_d,fdm_od_r-fdm_id_r+2,fdm_exit_w,fdm_exit_d+1);
+  hull(){
+   slab(fdm_id_r-1,-fdm_exit_w/2,fdm_top-fdm_exit_chamfer,fdm_od_r-fdm_id_r+2,fdm_exit_w,.001);
+   slab(fdm_id_r-1,-fdm_exit_w/2-fdm_exit_chamfer,fdm_top,fdm_od_r-fdm_id_r+2,fdm_exit_w+2*fdm_exit_chamfer,.001);
   }
-  // Ten separate indexed grooves; all wire enters/leaves at the keyed comb.
-  for(i=[0:9])translate([0,0,(i-4.5)*groove_pitch])rotate_extrude()translate([loop_r,0])circle(d=.8,$fn=12);
-  rotate([0,0,exit_angle])slab(104,-2,-7,10,4,14);
-  // Open inner relief leaves2mm winding wall +2mm upper/lower flanges.
-  translate([0,0,-7])difference(){cylinder(r=108,h=14);cylinder(r=103.9,h=15);}
-  // Repeatable quarter registration: two3mm insulating dowels + two nylonM3s.
-  for(a=[45,135,225,315])rotate([0,0,a])for(y=[-9,-3.5,3.5,9])translate([104.5,y,-10])cylinder(d=abs(y)==9?3.6:3.4,h=20);
  }
- // Twelve ribs stiffen the relieved C-section without a heavy solid ring.
- for(a=[0:30:330])color([.7,.75,.85])rotate([0,0,a])slab(104,-2.5,-7,4,5,14);
- // Two insulating retaining lips support foil cover/outer clips, no metal ring.
- // Four inner insulated attachment ears at65/115/245/295degrees; all stay
- // insideR108.3, clear of winding grooves atR109.4..110.2.
- for(a=[65,115,245,295])color([.7,.75,.85])rotate([0,0,a])difference(){
-  slab(100,-4,-3,8.3,8,6);translate([104.5,0,-4])cylinder(d=3.6,h=8);
- }
- for(z=[-9,7.5])color([.7,.75,.85])translate([0,0,z])difference(){cylinder(r=loop_outer_r,h=1.5);cylinder(r=110,h=2);}
 }
 module quadrant(){
- // Four nominal quarters fit a 220mm printer; joint planes at45/135/225/315deg.
- // Dowel-indexed internal splice fits the relieved channel. No foil bridge.
+ // Fallback only. Full 228mm ring is preferred on the QIDI Q2 280mm bed.
+ // Joint planes remain45/135/225/315deg; flat splice now mounts underneath.
  intersection(){frame();rotate([0,0,45+90*segment])linear_extrude(height=40,center=true)polygon([[0,0],[200,0],[0,200]]);}
 }
 module splice(){
  color([.7,.75,.85])difference(){
-  intersection(){slab(98,-12,-6.6,10,24,13.2);translate([0,0,-6.6])cylinder(r=107.7,h=13.2);}
-  for(y=[-9,-3.5,3.5,9])translate([104.5,y,-7])cylinder(d=abs(y)==9?3.6:3.4,h=14);
+  slab(fdm_ear_r,-12,fdm_bottom-fdm_splice_t,8,24,fdm_splice_t);
+  for(y=[-9,-3.5,3.5,9])translate([fdm_joint_r,y,fdm_bottom-fdm_splice_t-1])cylinder(d=abs(y)==9?3.6:3.4,h=fdm_splice_t+2);
  }
 }
 module windings(){
- for(i=[0:9])color(i<6?[.75,.25,.08]:i==6?[.12,.32,.85]:[.85,.65,.1])difference(){
-  translate([0,0,(i-4.5)*groove_pitch])rotate_extrude()translate([loop_r,0])circle(d=.6,$fn=12);
-  rotate([0,0,exit_angle])slab(103,-1.2,-9,14,2.4,18);
- }
+ for(i=[0:9])color(i<6?[.84,.22,.06]:i==6?[.04,.30,.9]:[.56,.14,.73])cable_tube(fdm_turn_paths[i],fdm_wire_d);
+ for(i=[0:6])color(i<5?[.84,.22,.06]:[.56,.14,.73])cable_tube(fdm_crossovers[i],fdm_wire_d);
 }
 module loop_shield(){
- // Foil is applied over the removable NONCONDUCTIVE cover, NEVER bare wire.
- color([.82,.45,.2,.6])translate([0,0,-foil_w/2])rotate([0,0,gap_angle+foil_gap/foil_r*180/PI/2])rotate_extrude(angle=360-foil_gap/foil_r*180/PI)translate([foil_r,0])square([.05,foil_w]);
+ // Three accessible flat/developable faces: insulated top, outside, underside.
+ // Single continuous U-section strip; only one 6mm tangential gap at +Y.
+ color([.82,.45,.2,.6])difference(){
+  union(){
+   translate([0,0,fdm_top+fdm_cover_t])linear_extrude(height=fdm_foil_t)difference(){circle(r=fdm_od_r,$fn=720);circle(r=fdm_id_r,$fn=720);}
+   translate([0,0,fdm_bottom-fdm_foil_t])linear_extrude(height=fdm_foil_t)difference(){circle(r=fdm_od_r+fdm_foil_t,$fn=720);circle(r=fdm_id_r,$fn=720);}
+   translate([0,0,fdm_bottom])linear_extrude(height=fdm_height+fdm_cover_t+fdm_foil_t)difference(){circle(r=fdm_od_r+fdm_foil_t,$fn=720);circle(r=fdm_od_r,$fn=720);}
+  }
+  rotate([0,0,gap_angle-90])slab(-foil_gap/2,0,fdm_bottom-1,foil_gap,fdm_od_r+2,fdm_height+fdm_cover_t+2);
+  // Insulating mounting fasteners can pass through; no extra physical bond.
+  for(a=[65,115,245,295])rotate([0,0,a])translate([104.5,0,fdm_bottom-1])cylinder(d=3.6,h=fdm_height+fdm_cover_t+2);
+ }
 }
 module covers(){
- color([.65,.75,.85,.3])difference(){
-  translate([0,0,-7])difference(){cylinder(r=foil_r,h=14);cylinder(r=110.4,h=15);}
-  // Small insulating-sleeve bore at the EXISTING comb for the sole J4.7 tail.
-  // Copper foil itself stays continuous here; its only gap remains90degrees.
-  rotate([0,0,exit_angle])along_x(110.2,0,0,1.2,1.3);
+ // Simple flat removable insulating plate, separately printed flat.
+ color([.15,.7,.65,.3])difference(){
+  translate([0,0,fdm_top])linear_extrude(height=fdm_cover_t)difference(){circle(r=fdm_od_r,$fn=720);circle(r=fdm_id_r,$fn=720);}
+  for(a=[65,115,245,295])rotate([0,0,a])translate([104.5,0,fdm_top-1])cylinder(d=3.6,h=fdm_cover_t+2);
  }
 }
 
@@ -166,7 +201,13 @@ module struts(){
    hull(){roll_body()slab(s<0?-case_w/2-4:case_w/2,t*66-4,9,4,8,6);slab(inner_x,bridge_y-4,tab_z,6,8,4);}
    hull(){slab(inner_x,bridge_y-4,tab_z,6,8,4);slab(outer_x,bridge_y-4,tab_z,4,8,4);}
    intersection(){
-    hull(){slab(outer_x,bridge_y-4,tab_z,4,8,4);slab(s<0?-47:39,t*97-5,-3,8,10,6);}
+    // Keep ALL body tabs, hole axes and frame pads at their existing locations.
+    // Positive-Z fork descends inside the widened frame's clear aperture,
+    // then approaches below its Z3 mating face. This avoids new interference.
+    if(s>0)union(){
+     hull(){slab(outer_x,bridge_y-4,tab_z,4,8,4);slab(26,t*80-4,-3,6,8,6);}
+     hull(){slab(26,t*80-4,-3,6,8,6);slab(39,t*97-5,-3,8,10,6);}
+    }else hull(){slab(outer_x,bridge_y-4,tab_z,4,8,4);slab(-47,t*97-5,-3,8,10,6);}
     translate([0,0,-case_w])cylinder(r=108.3,h=2*case_w);
    }
   }
@@ -290,7 +331,7 @@ module electronics_assembly(){
 }
 module assembly(){
  frame();windings();covers();if(show_foil)loop_shield();struts();
- for(a=[45,135,225,315])rotate([0,0,a])splice();
+ if(show_fallback_splices)for(a=[45,135,225,315])rotate([0,0,a])splice();
  roll_body()electronics_assembly();
  winding_leads();
  if(show_clearances||show_access)roll_body()connector_clearances();
@@ -300,4 +341,5 @@ module assembly(){
  if(show_cable_envelopes)cable_envelopes();
 }
 // Physical part selections take priority over every build/debug flag.
-if(view=="frame")frame();else if(view=="frame_quadrant")quadrant();else if(view=="splice")splice();else if(view=="enclosure")enclosure();else if(view=="lid")lid();else if(view=="cradle")cradle();else if(view=="hatch")hatch();else if(view=="rear_cover")rear_cover();else if(view=="antenna_build"||build_view)antenna_build_view();else assembly();
+show_fallback_splices=false;
+if(view=="frame")translate([0,0,-fdm_bottom])frame();else if(view=="frame_quadrant")translate([0,0,-fdm_bottom])quadrant();else if(view=="splice")translate([0,0,-fdm_bottom+fdm_splice_t])splice();else if(view=="antenna_cover")translate([0,0,-fdm_top])covers();else if(view=="enclosure")enclosure();else if(view=="lid")lid();else if(view=="cradle")cradle();else if(view=="hatch")hatch();else if(view=="rear_cover")rear_cover();else if(view=="antenna_build"||build_view)antenna_build_view();else assembly();

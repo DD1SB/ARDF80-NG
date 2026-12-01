@@ -1,17 +1,18 @@
 # ARDF80-NG Rev-A antenna construction and alignment
 
-**Rev-A PROTOTYPE — hardware validation pending.** This guide consolidates the frozen antenna system at source commit `933366bcbbb2d4670d314d911ea5cf8edad996bc`. It does not change the electrical design, winding counts, polarity, frame, enclosure or fabrication package. Build all three windings **and the E antenna**. The windings alone cannot resolve front/rear ambiguity.
+**Rev-A PROTOTYPE — hardware validation pending.** This guide preserves the Rev-A electrical system and incorporates the authorized support-free antenna-frame redesign from the former mechanical baseline `3e1b513d62bcdc0319e47f95513b81631adca82c`. The plastic section, winding placement and shield support are updated; enclosure/PCB interfaces, counts, polarity and electrical/fabrication files are unchanged. Build all three windings **and the E antenna**. The windings alone cannot resolve front/rear ambiguity.
 
 Status labels used throughout:
 
-- **CONFIRMED BY FROZEN REV-A DESIGN:** defined connectivity, winding assignments or nominal CAD geometry; this does not mean measured performance.
+- **CONFIRMED BY FROZEN REV-A DESIGN:** defined electrical connectivity and winding assignments; this does not mean measured performance.
+- **CONFIRMED BY CAD (AUTHORIZED REV-A MECHANICAL REDESIGN):** current nominal plastic/winding geometry, not measured manufacturing or RF performance.
 - **DESIGN ASSUMPTION:** a material, electrical parameter or assembly allowance used by the repository's model/BOM, without hardware confirmation.
 - **TO BE VERIFIED ON REV-A HARDWARE:** a physical fit or RF result that must be measured on the prototype.
 - **TO BE FINALIZED BEFORE PRODUCTION BUILD:** an incomplete material specification, termination or construction detail. Do not fill these gaps with an arbitrary wire or foil product.
 
 ## 1. Complete antenna system
 
-**CONFIRMED BY FROZEN REV-A DESIGN:** the system consists of a printed air-core frame, six-turn W1, one-turn W_RX, three-turn W_VR, an insulating winding cover, a gapped copper loop shield, seven leads to J4, and a separate E antenna at J9. The receiver's existing V/R electronics and momentary SW2/J10 harness complete the direction-sensing path.
+**CONFIRMED BY FROZEN REV-A DESIGN:** the system consists of a printed air-core frame, six-turn W1, one-turn W_RX, three-turn W_VR, a separate flat insulating winding cover, a gapped copper loop shield, seven leads to J4, and a separate E antenna at J9. The receiver's existing V/R electronics and momentary SW2/J10 harness complete the direction-sensing path.
 
 | Element | Function | Interface |
 | --- | --- | --- |
@@ -76,119 +77,121 @@ W_RX has **no required dot/polarity in frozen Rev-A**. Keep its end-1/end-2 iden
 
 J4.7 is the **ONLY defined electrical connection of the loop shield**. J4.2 and J4.7 share protected ground on the PCB; that is not permission to add a second physical shield bond. Never use raw cell negative (`BATT_RAW_N`, J2.2) as an antenna/shield return.
 
-## 3. Frame, winding positions and cable exit
+## 3. Support-free frame, winding placement and groove map
 
-**CONFIRMED BY FROZEN REV-A DESIGN:** the following nominal dimensions come from [receiver-envelope.scad](../mechanical/receiver-envelope.scad), its [parameters](../mechanical/m6-parameters.scad) and [JSON constraints](../mechanical/m6-envelope.json). Dimensions are in mm.
+**CONFIRMED BY CAD (AUTHORIZED REV-A MECHANICAL REDESIGN):** the current antenna geometry is defined by [antenna-fdm.json](../mechanical/antenna-fdm.json), its generated [SCAD data](../mechanical/antenna-fdm-parameters.scad), and [receiver-envelope.scad](../mechanical/receiver-envelope.scad). The old M6 circular side channels and C-section are superseded. The enclosure and native PCB interfaces remain unchanged.
 
-| Feature | Defined nominal geometry |
+The preferred part is **one complete ring**, flat in XY on the QIDI Q2's 280 × 280 mm bed, PETG, 0.4 mm nozzle, **support material NONE**. Physical export views place the flat underside at Z=0. Grooves face upward. All functional surfaces are printed without a roof or bridge; wires are installed afterward.
+
+| Feature | Current defined geometry, mm |
 | --- | --- |
-| Loop construction | Printed air-core frame; no ferrite core |
-| Winding centreline | Radius 109.8; **mean diameter 219.6** for all ten turns |
-| Frame | **228 outer diameter**, 208 nominal clear inner diameter, 18 axial depth; local splices project inward beyond the nominal clear ID |
-| Grooves | Ten indexed circular-profile grooves, centre pitch **1.2**, nominal profile **Ø0.8** |
-| Groove radial location/depth | Profile spans R109.4–110.2; support-cylinder outer surface R110. Thus nominal inward cut depth is **0.6**, derived from the CAD profile; this is not a rectangular 0.8-wide/deep slot |
-| Groove stack | Centres Z−5.4 through Z+5.4; profile envelope 11.6 axial width |
-| Insulating cover / shield support | Removable sleeve from R110.4 to R111.2, **0.8 radial thickness**, 14 axial width, Z−7…+7 |
-| Loop copper shield | At R111.2, nominal 14 axial width; model thickness 0.05; material status in section 7 |
-| Shield gap | **6 mm circumferential arc gap centred at 90° (+Y/top)** |
-| Winding comb / cable exit | **110°**, distinct from shield gap; frame cut uses a 4-wide tangential opening, 14 axial height, radial cut R104…114 |
-| Shield-return bore | Ø1.2 radial bore through insulating sleeve at the existing 110° comb; foil remains continuous there |
-| Frame joints | Four quarters; joint planes **45°, 135°, 225°, 315°**; `segment=0..3` selects the CAD quadrant |
-| Joint registration | Two nominal 3 mm insulating dowels in Ø3.4 holes plus two nylon M3 clamps in Ø3.6 holes per joint; internal splices |
-| Body attachment | Four insulating forks at frame angles 65°, 115°, 245°, 295°, attachment radius 104.5; do not add a conductive annulus |
+| Frame OD / true XY bounding box | **228 / 228 × 228**, including joint ears and lead tray |
+| Centred bed margin | **26 on each side**, before any optional skirt/brim |
+| Ordinary radial body width / clear ID | **19.1 / 189.8**; quarter-joint ears extend inward to R90 |
+| Body height / underside | **3.2**; one flat bed-contact face |
+| Assembly position | Bottom Z3.0, top Z6.2; mates to existing fork-pad Z3 face |
+| Grooves | **Ten top-open rectangular U grooves, 0.6 wide × 0.6 deep** |
+| Normal groove pitch / web / outer land | **1.4 / 0.8 / 0.8** |
+| Floor thickness | **2.6** below ordinary grooves; **1.8** below lead tray |
+| Wire centre / installation | All centres Z5.8 with the Ø0.4 preview wire; place from +Z |
+| Inner-path detours | G6 shifts inward by up to **4.3** at 65°/115°/245°/295°, over ±12°; G7–G10 are successive **1.4 normal offsets**, retaining 0.8 webs around bends |
+| Local minimum groove-to-mount-hole plastic | **0.7** at G5; the intergroove webs remain 0.8 |
+| Fixed body attachment | Ø3.6 axes at **R104.5**, 65°/115°/245°/295°; original enclosure tabs/hole coordinates and fork end pads retained |
+| Lead exit | **110°**, top-open radial tray **8 wide × 1.4 deep**, with **0.4 × 0.4, 45°** upper-edge chamfers |
+| Insulating cover | Separate flat annular plate, **0.8 thick**, R94.9–114; installed after winding |
+| Shield | Adhesive foil on insulated top, vertical outside and flat underside; inner face open; **one 6 mm gap at 90° through all three faces** |
+| Shield sole return | Open tray at 110°, through unchanged service-cover port, to **J4.7 only** |
 
-Angles are measured in the fixed loop XY plane, from +X toward +Y, viewed from +Z. The current complete electronics/grip group is rolled −90° about Y; **the loop, grooves, shield and angles do not roll**. Winding order below uses fixed loop Z, avoiding ambiguous enclosure “front/back” descriptions.
+The previous **18 mm-high, 10 mm-wide C-section** had side-facing circular groove roofs and a continuous upper flange over empty air. It required support against functional surfaces. The new **3.2 mm-high, 19.1 mm-wide flat section** removes both features.
+
+![OLD and NEW sections at the same scale](validation/antenna-fdm/old-new-section.png)
+
+The two forks approaching from +Z descend inside the clear aperture before reaching the widened frame. This local plastic clearance change preserves their body tabs, bolt axes, frame-side pads and mating planes. It avoids interference with the new ring. The two other fork approaches retain their old shape. All actual clamp/fastener fits remain **TO BE VERIFIED ON REV-A HARDWARE**.
+
+Angles run from +X toward +Y, viewed from loop +Z. The complete electronics/grip remains rolled −90° about Y; the loop stays in XY. G1 is now the **outermost** groove and G10 the **innermost**. The preserved groove identities are turns of three windings, not ten electrically independent coils.
 
 ### Winding placement and groove map
 
-**CONFIRMED BY FROZEN REV-A DESIGN:** the ten paths are stacked across the frame's axial depth at the **same radius**, not at ten different loop diameters. They are turns of **three separate windings**, not ten electrically independent windings. The physical order is taken from the actual `frame()`/`windings()` CAD and its unchanged groove assignments:
+| Groove / CAD index | Winding / turn | Normal centre R / diameter, mm | Direction | Start/end relationship at 110° tray |
+| --- | --- | --- | --- | --- |
+| G1 / 0 | W1 / 1 | 112.9 / 225.8 | Same circulation from W1 dot* | **W1• start → J4.1**, then G2 |
+| G2 / 1 | W1 / 2 | 111.5 / 223.0 | Same as G1 | G1 → G2 → G3 |
+| G3 / 2 | W1 / 3 | 110.1 / 220.2 | Same as G1 | G2 → G3 → G4 |
+| G4 / 3 | W1 / 4 | 108.7 / 217.4 | Same as G1 | G3 → G4 → G5 |
+| G5 / 4 | W1 / 5 | 107.3 / 214.6 | Same as G1 | G4 → G5 → G6 |
+| G6 / 5 | W1 / 6 | 105.9 / 211.8; local detours | Same as G1 | From G5; **W1 end → J4.2** |
+| G7 / 6 | W_RX / 1 | 104.5 / 209.0; offsets G6 | Either; no required polarity | Ends → **J4.3 / J4.4** |
+| G8 / 7 | W_VR / 1 | 103.1 / 206.2; offsets G6 | Same as W1 from W_VR dot* | **WVR• start → J4.5**, then G9 |
+| G9 / 8 | W_VR / 2 | 101.7 / 203.4; offsets G6 | Same as G8 | G8 → G9 → G10 |
+| G10 / 9 | W_VR / 3 | 100.3 / 200.6; offsets G6 | Same as G8 | From G9; **W_VR end → J4.6** |
 
-| Groove (−Z to +Z) | CAD index | Centre Z, mm | Winding | Turn number | Direction in build views | Start/end relationship at 110° comb |
-| --- | --- | ---: | --- | ---: | --- | --- |
-| G1 | 0 | −5.4 | W1 | 1 | CW illustration* | **W1• start → J4.1**; continue to G2 |
-| G2 | 1 | −4.2 | W1 | 2 | Same as G1* | From G1, then G3 |
-| G3 | 2 | −3.0 | W1 | 3 | Same as G1* | From G2, then G4 |
-| G4 | 3 | −1.8 | W1 | 4 | Same as G1* | From G3, then G5 |
-| G5 | 4 | −0.6 | W1 | 5 | Same as G1* | From G4, then G6 |
-| G6 | 5 | +0.6 | W1 | 6 | Same as G1* | From G5; **W1 end → J4.2** |
-| G7 | 6 | +1.8 | W_RX | 1 | Either; two-headed arrow | Both ends at comb → **J4.3 / J4.4**; no dot |
-| G8 | 7 | +3.0 | W_VR | 1 | Same as W1* | **W_VR• start → J4.5**; continue to G9 |
-| G9 | 8 | +4.2 | W_VR | 2 | Same as W1* | From G8, then G10 |
-| G10 | 9 | +5.4 | W_VR | 3 | Same as W1* | From G9; **W_VR end → J4.6** |
+*CW in the pictures is a drawing convention viewed from +Z, not a new electrical requirement. Mark W1's start and circulation; copy that circulation from the W_VR start. W_RX remains without a dot. Round markers denote dotted starts; other ends use squares. These markers are enlarged annotations.
 
-*CW arrows are an **illustration convention viewed from loop +Z**, following the existing drawn comb endpoints. Absolute CW/CCW circulation is not an additional frozen requirement. Record W1's circulation from its dot and use the **same relative circulation for W_VR from its dot**. W_RX has no required polarity; its two-headed arrow deliberately does not choose one. In the preview, round markers identify the two dotted starts; square markers identify the other ends and shield tail. Markers/arrows are oversized annotations, not wire or frame dimensions.
+Lay W1 into G1–G6 first, W_RX into G7 second, and W_VR into G8–G10 third. Follow the molded inward detours; do not shortcut them across mounting holes. At the tray, continue each winding from one groove's finish to the next groove's start. The seven smooth crossover paths in CAD join the five W1 transitions and two W_VR transitions without adding turns. Six external winding ends, plus one shield lead, reach J4. There are twenty local ends of the ten interrupted groove paths; fourteen are joined by those seven crossovers.
 
-The grooves are on the **outside circumference** of the winding support, facing radially outward. The relieved C-section inside the frame is not the winding channel. With covers removed, install W1 in G1–G6 first, then W_RX in G7 and W_VR in G8–G10. The wires lie in the Ø0.8 groove profiles at R109.8. Their Ø0.6 preview bodies use the same centrelines and comb cut as the original winding model; they are not floating approximations. Fit the nonconductive R110.4–111.2 sleeve over them afterward, then copper foil **outside the sleeve**. The printed outer retaining lips are separate from the groove stack. The cross-section below shows this relationship without depending on perspective.
+![All ten top-open winding paths](validation/antenna-build-view/B-all-windings.png)
 
-![All ten paths on the frozen grooves](validation/antenna-build-view/B-all-windings.png)
+![Current normal radial section](validation/antenna-build-view/F-cross-section.png)
 
-![True radial cross-section and explicit groove indices](validation/antenna-build-view/F-cross-section.png)
+### Winding diameters and changes
 
-All starts, ends and transitions between successive grooves belong at the keyed comb. CAD shows individual circular turns interrupted at that comb, not a complete spiral transition or solder/crimp termination. Exact transition dressing, retention and joint details are **TO BE FINALIZED BEFORE PRODUCTION BUILD**; verify they fit without shorting or crossing neighbouring grooves. Do not add turns or move a winding to another position.
+The 219.6 mm target applies primarily to **W1**. It is not the required arithmetic mean of all ten paths. For 228 OD, 0.8 outer land, 0.6 openings and 1.4 pitch, the outer centre is `114 − 0.8 − 0.3 = 112.9`; the six normal W1 centres average **109.4**, giving **218.8 mm** mean diameter.
 
-The [current mechanical assembly notes](../mechanical/README.md) define the upper component-side cover port: local **(−5.73,79,26)**, world/assembly **(−16.5,79,3.77)**, **Ø5.6**, with 0.5 mm inner/outer chamfers. Three labelled pairs and one insulated shield-return wire pass through it. [winding-leads.scad](../mechanical/winding-leads.scad) contains their separate routes from native J4 pads to the comb.
+The mounting-hole detours mean the five inner paths are not exact circles. To avoid hiding this difference, the table also gives twice the mean sampled radial distance over each complete closed centreline. This is a geometric descriptor, not an electrically measured effective diameter. For G1–G6 it averages **218.609 mm**, **0.991 mm (0.45%) below** the previous 219.6 mm. The open tray and crossovers are accounted for separately in wire lengths.
 
-Retain the **≤55 mm external route allowance**, paired winding leads, removable strain restraint and service access. CAD's longest external route is about 35.16 mm, or 38.16 mm including its 3 mm reserve. The shield lead has a longer internal route; 55 mm is not its complete cut length. Disconnect J4 before removing the cover and release the restraint instead of pulling winding ends. Actual jackets, bends, connector fit and strain relief are **TO BE VERIFIED ON REV-A HARDWARE**.
+| Winding | Normal-section diameters / mean, mm | Whole-path mean radial diameters / mean, mm | Change from previous 219.6 mm geometry |
+| --- | --- | --- | --- |
+| W1, six turns | 225.8, 223.0, 220.2, 217.4, 214.6, 211.8 / **218.8** | Mean **218.609** including G6 detours | Normal mean **−0.8**; whole-path mean **−0.991** |
+| W_RX, one turn | **209.0** | **207.870** | Normal **−10.6**; whole-path **−11.730** |
+| W_VR, three turns | 206.2, 203.4, 200.6 / **203.4** | 205.088, 202.306, 199.525 / **202.306** | Normal mean **−16.2**; whole-path mean **−17.294** |
 
-The circular paths stop at the 110° comb; the coloured service leads start at those frozen endpoints and run through the upper cover port toward their actual J4 anchors. In the exit view the upper cover is ghosted, labels identify all seven leads, and the teal wire is the **sole J4.7 shield return**. W1 and W_VR turn-to-turn connections remain at the comb, but exact crossover dressing is **TO BE FINALIZED BEFORE PRODUCTION BUILD**. No new crossover route is asserted by the visualization. Dry-route each continuous winding and its leads without changing groove positions or adding turns.
+All windings now share one axial plane. Previously W1's axial mean was Z−2.4, W_RX Z1.8 and W_VR Z4.2; the Ø0.4 preview centres now lie at Z5.8. The small W1 diameter reduction, radial spreading, coplanar coupling windings and changed shield capacitance can change inductance, Q, coupling and CT1/RV4 balance. **TO BE VERIFIED ON REV-A HARDWARE:** no numerical inductance or coupling change is claimed; the former 22.5 µH/Q150 assumptions are not measured results or guaranteed predictions for this frame. Keep the electrical components and 6/1/3 turns unchanged and measure/alignment-check the prototype.
 
-![Comb, upper service-cover port, seven leads and J4 connections](validation/antenna-build-view/G-lead-exit.png)
+### Lead exit and shield installation
 
-![Separate shield and magnified six millimetre gap](validation/antenna-build-view/H-shield.png)
+The circular paths stop at the tray's tangent offsets ±4 mm. Crossovers lie above the external service leads in the 1.4-deep open tray. The external routes retain the native J4 fan-out and existing upper cover port: local **(−5.73,79,26)**, world **(−16.5,79,3.77)**, **Ø5.6**. The frame-side portions follow the new endpoints. The single shield return attaches at the cover's inner edge at 110°, without a printed bore or second foil gap.
 
-The shield's **6 mm full-width gap is at 90°**, separate from the lead exit at 110°. Install it only after inspecting the winding insulation and fitting the insulating sleeve. **DO NOT BRIDGE SHIELD GAP.** The shield image uses the actual thin foil geometry, with an enlarged camera detail rather than an enlarged physical gap or foil thickness.
+![Open lead tray and unchanged service interface](validation/antenna-build-view/G-lead-exit.png)
 
-### Build-preview controls and images
+Exact jacket clearance, enamel-to-insulated-lead transition, strain relief, bends and termination are **TO BE VERIFIED ON REV-A HARDWARE / TO BE FINALIZED BEFORE PRODUCTION BUILD**. Routes in CAD are assembly guidance, not qualified harness manufacturing instructions. Use the selected enamelled wire in the grooves; any extra service-lead sleeves/jackets must stop in the open tray before the groove entries. The Ø0.6 service-lead preview is an envelope, not permission to force Ø0.6 wire into the Ø0.6 opening. Dry-route all three pairs, preserve separate identities and the 3 mm service reserve per end, and release strain relief before unplugging/removing the cover. The prior ≤55 mm external-route allowance remains; actual installed routes need checking.
 
-Open [receiver-envelope.scad](../mechanical/receiver-envelope.scad) and select **`view="antenna_build"`** for an F5 preview; `build_view=true` is an equivalent shortcut when a physical part view is not selected. The default assembly view and all physical part modules retain their frozen geometry. The added [build-view helper](../mechanical/antenna-build-view.scad) contains only optional visualization geometry.
+Fit the **separately printed flat insulating cover** only after wire and insulation checks. Apply shaped flat annular foil pieces on the cover and underside, plus a straight band around the outer wall, before mounting the ring to the forks. Connect the three faces electrically as one shield and continuity-check every face to the sole return; do not assume the adhesive is conductive. Do not force a straight wide strip to stretch onto the annular faces. These are accessible flat/developable surfaces, with no support scars or narrow recess. Foil must stay continuous at 110° while the insulated leads leave underneath the cover at its inner edge.
 
-| Control | Effect in build preview |
+![Separate three-face shield and six millimetre gap](validation/antenna-build-view/H-shield.png)
+
+**NEVER BRIDGE THE SHIELD GAP.** The new model defines 6 mm as a tangential straight width centred at 90° across every shield face; this replaces the old 6 mm circumferential arc definition on the cylindrical sleeve. The difference between chord and arc at these radii is less than 0.002 mm. Preserve the full opening through top, outer wall and underside. The enclosure shield remains a separate concept bonded through TP4 only.
+
+### Print/export and build-preview modes
+
+Use **`view="frame"; build_view=false`** for the one-piece ring. **All physical part selections take priority over build flags**, so dummy wires, labels, arrows, foil and section helpers never enter the frame STL. `view="antenna_cover"` exports the separate flat cover. Both exports place their undersides at Z0.
+
+| Generated working output | Selection / use |
 | --- | --- |
-| `show_windings` | All ten dummy conductor paths on/off |
-| `show_w1`, `show_wrx`, `show_wvr` | Select winding groups and their service-lead pairs independently |
-| `show_shield` | Separate semi-transparent foil and its single return on/off |
-| `show_winding_labels`, `show_winding_direction` | Groove/connector annotations and direction arrows on/off |
-| `show_section_view` | True orthographic radial/axial section at 15°, between ribs and away from joints/comb/gap |
-| `show_build_frame`, `show_build_cover` | Frame and nonconductive sleeve independently on/off |
-| `build_cutaway` | Removes a 50° right-hand frame/sleeve sector **for inspection only** |
-| `build_frame_alpha`, `build_cover_alpha`, `build_shield_alpha` | Preview transparency; conductors stay opaque |
-| `show_build_leads` | Frozen seven service paths and endpoint markers on/off |
-| `build_detail="exit"`, `show_build_body=true` | Close-up geometry with ghosted upper service-cover context |
+| `build/antenna-reva-print/frame.stl` | Full ring; preferred QIDI Q2 print |
+| `build/antenna-reva-print/insulating-cover.stl` | `view="antenna_cover"`; one flat plate |
+| `build/antenna-reva-print/frame-quadrant-0.stl` through `-3.stl` | `view="frame_quadrant"; segment=0..3`; fallback only |
+| `build/antenna-reva-print/splice.stl` | `view="splice"`; four flat underside splice plates for fallback |
 
-**Build mode is preview-only:** ordinary STL/F6 rendering in this mode fails with an explicit export-guard message. Use the physical part selections below for printing. Those selections take priority even if build/debug flags are accidentally enabled, so dummy wires, labels, arrows, ghosted covers and cutaways cannot enter the frame STL through this mode.
-
-The eight fixed-camera images and regeneration commands are indexed in [the build-view review](validation/antenna-build-view/README.md): [A normal loop](validation/antenna-build-view/A-normal.png), [B all paths](validation/antenna-build-view/B-all-windings.png), [C W1 only](validation/antenna-build-view/C-w1.png), [D W_RX only](validation/antenna-build-view/D-wrx.png), [E W_VR only](validation/antenna-build-view/E-wvr.png), [F section](validation/antenna-build-view/F-cross-section.png), [G exit](validation/antenna-build-view/G-lead-exit.png), [H shield/gap](validation/antenna-build-view/H-shield.png). W1 is red, W_RX blue and W_VR purple in B–H; A shows the unchanged complete assembly with CGAL rendering. Camera projection is orthographic throughout.
-
-### Frozen frame print/export mode
-
-Set **`build_view=false; view="frame"`** to export the full frozen ring. It has **228 mm OD**, so the available usable print area must accommodate that diameter. For the existing nominal 220 mm bed strategy, export **four quarters** with `view="frame_quadrant"; segment=0..3`, plus **four copies** of `view="splice"`. No segmentation or joint geometry is changed.
-
-| Print output generated locally | Physical selection / quantity |
-| --- | --- |
-| `build/antenna-reva-print/frame.stl` | `view="frame"`; one full ring |
-| `build/antenna-reva-print/frame-quadrant-0.stl` | `view="frame_quadrant"; segment=0`; angles 45°–135° |
-| `build/antenna-reva-print/frame-quadrant-1.stl` | `segment=1`; 135°–225° |
-| `build/antenna-reva-print/frame-quadrant-2.stl` | `segment=2`; 225°–315° |
-| `build/antenna-reva-print/frame-quadrant-3.stl` | `segment=3`; 315°–45° across 0° |
-| `build/antenna-reva-print/splice.stl` | `view="splice"`; print four |
-| `build/antenna-reva-print/insulating-sleeve.stl` | Existing `covers()` module only; full Ø222.4 sleeve, requiring adequate bed area |
-
-Fit all four quarters and splices first, register joints at **45°/135°/225°/315°**, and verify groove alignment before winding. The established order remains frame assembly → W1 → W_RX → W_VR → insulation checks → removable sleeve → gapped copper shield → final wiring/alignment. Do not wind separate quarter coils or introduce electrical joints at the frame joints. The sleeve export is the existing unsegmented CAD part; this task does not invent smaller-bed sleeve segmentation or clip geometry.
-
-Generate and verify those meshes with:
+The fallback remains four quarters at **45°/135°/225°/315°**, assembled in segment order 0→1→2→3 and closed with joint 315°→45°. The former C-channel splices are replaced by flat 8 × 24 × 2.4 plates mating underneath the new integral ears. Registration axes move to R92.8, retaining tangent positions ±3.5 for Ø3.4 dowel holes and ±9 for Ø3.6 nylon M3 holes. These are quarter-joint registration features, not the frozen body attachment points at R104.5. Join and check groove continuity before winding one continuous coil per winding; do not wind separate quarter coils. One-piece builds do not need splice plates. Fastener lengths/fit remain TBD.
 
 ```sh
-python3 scripts/verify-antenna-build-view.py
+python3 scripts/antenna_fdm.py
+python3 scripts/verify-antenna-build-view.py --jobs 2
+python3 scripts/render-antenna-build-view.py --jobs 2
+python3 scripts/draw-antenna-fdm.py
 ```
 
-On a system with OpenSCAD on PATH, a direct full-frame export is:
+On a machine with OpenSCAD on PATH:
 
 ```sh
 mkdir -p build/antenna-reva-print
-openscad -D 'view="frame"' -D 'build_view=false' -o build/antenna-reva-print/frame.stl mechanical/receiver-envelope.scad
+openscad -D 'view="frame"' -D 'build_view=false' -o "$PWD/build/antenna-reva-print/frame.stl" "$PWD/mechanical/receiver-envelope.scad"
+openscad -D 'view="antenna_cover"' -o "$PWD/build/antenna-reva-print/insulating-cover.stl" "$PWD/mechanical/receiver-envelope.scad"
 ```
 
-The [validation record](validation/antenna-build-view/validation.json) compares baseline and current print meshes and checks closed/manifold output, unchanged physical-module bodies and parameters, 6/1/3 paths in the actual grooves, shield/exit angles, and build-mode export rejection. Local meshes remain generated working outputs under ignored `build/`; regeneration does not touch the fabrication package. Physical print fit and actual wire/foil construction remain **TO BE VERIFIED ON REV-A HARDWARE**.
+For F5 build previews use `view="antenna_build"`. `show_windings`, `show_w1`, `show_wrx`, `show_wvr`, `show_shield`, `show_winding_labels`, `show_winding_direction`, `show_section_view`, `show_build_frame`, `show_build_cover`, `show_build_leads`, and `build_detail="exit"` remain independent. `show_build_shield_lead=true` shows the sole shield return without overlaying the foil. Frame/cover/shield alpha values control transparency. `build_cutaway` is optional; top-open grooves need no cutaway to install wire. `build_cached_frame=true` optionally reads the audited local STL for faster image rendering; ordinary GUI use defaults to native geometry. Build-mode STL export is rejected explicitly.
+
+See [eight build views](validation/antenna-build-view/README.md), [OLD/NEW comparison and CAD layer sections](validation/antenna-fdm/README.md), and [validation results](validation/antenna-fdm/validation.json). **SLICER VALIDATION PENDING:** no compatible slicer is installed. The exported-STL facet audit checks that no roof or overhang exceeding 45° exists above the bed; section drawings are CAD evidence, not slicer screenshots or a qualified PETG profile. Before printing, inspect the full ring with supports disabled for intact 0.8 webs, open grooves, continuous base perimeters and no bridge/support paths. Physical groove fit and print quality remain hardware-verification items.
 
 ## 4. What each winding does
 
@@ -208,7 +211,7 @@ Keep it insulated from W1, W_VR and shield. No relative polarity is required; la
 
 ### W_VR — V/R injection winding
 
-**CONFIRMED BY FROZEN REV-A DESIGN:** wind **three turns in grooves 8–10**, starting at groove 8/comb and finishing at groove 10/comb. Mark start **WVR•**, use the **same circulation as W1 viewed from +Z**, and connect start to **J4.5**, finish to **J4.6**. It shares W1's nominal mean diameter/axis but has no direct electrical connection to the other windings or shield at the frame.
+**CONFIRMED BY FROZEN REV-A DESIGN:** wind **three turns in grooves 8–10**, starting at groove 8/comb and finishing at groove 10/comb. Mark start **WVR•**, use the **same circulation as W1 viewed from +Z**, and connect start to **J4.5**, finish to **J4.6**. It shares the loop axis, occupies the inward G8–G10 paths documented above, and has no direct electrical connection to the other windings or shield at the frame.
 
 While SW2 is pressed, the V/R stage drives current through W_VR from J4.5 toward J4.6. That current magnetically injects the signal obtained from the E antenna into the W1 loop system. Both the original magnetic signal and injected contribution then pass through W1 resonance and W_RX to the receiver. Released, the switch opens the winding return and stage supply.
 
@@ -242,7 +245,7 @@ This inherits the DF1FO Spätzle principle: an electric auxiliary antenna signal
 
 The high-impedance path is J9.1 → low-capacitance D4 static clamp → R58 → Q3 gate. Q3 is the MMBF4393 source follower; C52 couples its output to Q4, with Q5 providing the cascode current output to W_VR. RV4 sets injection amplitude. This path operates while the momentary V/R button is held; its antenna input is not a 50 Ω feed.
 
-**DESIGN ASSUMPTION:** M5 specifies a short whip in the **20–22 cm class**. Current CAD/BOM represent an **insulated flexible 210 mm whip, about Ø1.5 mm envelope**, extending along +Y from the grip's upper end. The local base is **(12,84,18)**; after the current whole-body roll it is world **(−8.5,84,21.5)**. The Ø4 base passage is shown in CAD. The whip lies ahead of the loop thickness, with about **11.75 mm nominal clearance** to the frame's Z envelope. This is placement/clearance evidence, not a specified conductor material or measured effective height.
+**DESIGN ASSUMPTION:** M5 specifies a short whip in the **20–22 cm class**. Current CAD/BOM represent an **insulated flexible 210 mm whip, about Ø1.5 mm envelope**, extending along +Y from the grip's upper end. The local base is **(12,84,18)**; after the current whole-body roll it is world **(−8.5,84,21.5)**. The Ø4 base passage is shown in CAD. The whip lies ahead of the loop thickness, with about **13.7 mm nominal clearance** to the new cover/foil Z7.05 envelope. This is placement/clearance evidence, not a specified conductor material or measured effective height.
 
 Keep the **J9-to-base feed ≤20 mm**, as defined by the mechanical interface, directly connected and restrained near the high-impedance input. Do not introduce long coax or a long feed. Exact feed route/cut length is not modelled. Conductor material, flexible construction, insulation, base fitting and contacts are **TO BE FINALIZED BEFORE PRODUCTION BUILD**.
 
@@ -250,19 +253,26 @@ M5's **0.10–0.11 m effective height** and **3–8 pF antenna capacitance** are
 
 ## 7. Wire and shield materials
 
-### Wire specification not yet frozen
+### Prototype wire selection; production specification not yet frozen
 
-The [mechanical BOM](../hardware/BOM_MECHANICAL_M6.csv) does specify **enamelled copper, about 0.5 mm bare diameter, finished outside diameter ≤0.6 mm**, classified **DESIGN ASSUMPTION**. This is useful prototype guidance, not an exact wire gauge/product or complete production specification. Solid versus stranded construction, exact copper diameter/tolerance, enamel type/grade/build and termination process are not defined: **TO BE FINALIZED BEFORE PRODUCTION BUILD**.
+**DESIGN ASSUMPTION:** select the available **CuL Ø0.35 mm copper** for this prototype. The conductor's enamelled finished OD must be measured and **≤0.45 mm** for the 0.6 mm opening; CAD previews use **Ø0.4 mm**, not a claimed measured coating thickness. Hand insertion/removal must work without scraping enamel or relying on a force fit. No specific enamel grade/build, adhesive or termination product is selected.
 
-The actual geometric constraints are ten Ø0.8-profile grooves at 1.2 mm pitch and the repository's **≤0.6 mm finished-OD limit**. Use that documented limit, not Ø0.8 as permission for thicker wire. Covers are nonconductive and keep foil away from wire. CAD models the seven leads at Ø0.6, with a **2.5 mm minimum bend-radius assumption** and about 0.04 mm minimum nominal jacket gap. Separate lead conductor/insulation specifications and strain restraint remain open. Actual fit, enamel integrity at joints, lead insulation and bend/service behaviour are **TO BE VERIFIED ON REV-A HARDWARE**.
+| Available conductor | Consequence for this frame |
+| --- | --- |
+| CuL Ø0.35 | Selected prototype copper diameter; 0.6-wide groove leaves clearance for measured enamel within the ≤0.45 limit; robust 0.8 webs at 1.4 pitch |
+| CuL Ø0.63 | Does **not fit the frozen current 0.6 opening**, even before enamel. A comparison geometry with 0.9 openings and 0.8 webs would require 1.7 pitch and wider/deeper paths; six outer turns would average about 217.0 mm before detours. It is not implemented and must not be forced into this frame |
 
-PETG/ASA frame material, insulating dowels and nylon M3 frame hardware are existing **DESIGN ASSUMPTION** choices. Print/fit coupons before winding; do not use conductive filament or linked metal frame hardware. Winding adhesive/retention product, print settings and final fastener lengths are **TO BE FINALIZED BEFORE PRODUCTION BUILD**.
+The old M6 BOM's approximately 0.5 mm bare/≤0.6 finished wire describes the superseded side-channel frame. Hardware/BOM files remain unchanged historical artifacts. Current prototype wire is selected from the user's available stock. Actual finished OD, copper tolerance, insulation integrity, retention/removal and separate service-lead jackets are **TO BE VERIFIED ON REV-A HARDWARE**. Complete production wire specification, adhesive/retention method, enamel stripping and solder/crimp termination are **TO BE FINALIZED BEFORE PRODUCTION BUILD**.
 
-### Copper foil specification
+**DESIGN ASSUMPTION:** PETG, 0.4 nozzle, nonconductive dowels and nylon M3 hardware. The 0.8 webs correspond to two nominal 0.4 extrusion widths; actual slicer line widths and print quality must be reviewed. **DESIGN ASSUMPTION — starting print settings, not a qualified profile:** flat XY orientation, support disabled, 0.2 mm layers, nominal 0.4 mm extrusion widths and 100% infill for the thin ring/cover so functional floors do not bridge sparse infill. Check that the slicer retains two nominal extrusion widths in the 0.8 webs. Start with a groove/exit fit coupon or the full evaluation ring. The lead preview uses Ø0.6, but exact harness construction and bend/strain-relief qualification remain TBD.
 
-The mechanical BOM and CAD already propose **copper foil, 14 mm wide × 0.05 mm thick**, explicitly **DESIGN ASSUMPTION**. The model places it over the removable nonconductive sleeve at R111.2 across Z−7…+7. **Copper foil exact width/thickness not yet frozen** as a production material specification; confirm the existing nominal dimensions rather than choosing another product. Thickness/width tolerances, temper, adhesive type, foil retention and lead attachment are **TO BE FINALIZED BEFORE PRODUCTION BUILD**.
+### Copper foil and insulation
 
-Foil must fit that sleeve/shield location, cover the winding region, preserve the **6 mm gap**, avoid overlap across it and permit one insulated lead through the sleeve bore to J4.7. Do not put copper directly against enamelled wire. Exact shield-loss/capacitance effects and mechanical retention are **TO BE VERIFIED ON REV-A HARDWARE**.
+**Copper foil exact width/thickness not yet frozen.** The new U-shaped shield covers top / outer wall / underside; its nominal developed cross-section is **19.1 + 4.0 + 19.1 = 42.2 mm**, before real edge-connection/adhesive allowances. Cut shaped annular top/bottom pieces and an outer-wall band; join them as one shield while retaining the gap through every face. Final joining process is TBD. This is a geometric coverage requirement, not a selected foil product or final cut width. The 0.05 mm thickness in visualization is a **DESIGN ASSUMPTION**, inherited for rendering only; the old 14 mm-wide sleeve strip is not the new build specification.
+
+The separate **0.8 mm nonconductive flat cover** separates copper from the windings. Verify the actual printed cover is intact and that its material/assembly provides electrical isolation; an additional thin insulating film may be used only after qualification, with its thickness/adhesive recorded. Do not apply bare copper to enamel. Final foil temper, width/thickness tolerances, adhesive, fold/retention method, insulation qualification and single lead attachment are **TO BE FINALIZED BEFORE PRODUCTION BUILD / TO BE VERIFIED ON REV-A HARDWARE**.
+
+Apply foil on the accessible exterior faces, preserve the 6 mm gap through all faces, and use only one insulated return to J4.7. No foil overlap across the gap and no second enclosure/hardware bond. Top/bottom foil edges are at different radii, so their circumferential lengths differ: do not treat an outer-edge arc estimate as a universal flat-strip cut length. Fit and trim the actual material without closing the gap.
 
 ## 8. Loop electrostatic shield: never close the turn
 
@@ -286,7 +296,7 @@ Loop viewed from +Z; +Y is up; angles are from +X toward +Y.
                  top gap remains physically open.
 ```
 
-The gap is **6 mm along the nominal R111.2 foil arc**, about 3.0915° total; it is centred at 90°. It is not a second gap at the 110° lead exit. Keep foil continuous past the comb and route its single insulated tail through the sleeve's Ø1.2 bore. Frame quarter joints and clips must not bridge the top gap or provide a second shield return.
+The gap is **6 mm tangential width, centred at 90°**, across top, outside and underside. Keep foil continuous at the 110° lead tray; the single insulated tail leaves at the cover's inner edge. Frame joints and insulating hardware must not bridge the gap or provide another bond.
 
 | Shield | Construction / physical return |
 | --- | --- |
@@ -299,41 +309,40 @@ Both return to protected ground on the PCB, but their physical shields and retur
 
 ## 9. CAD-derived wire-length estimates
 
-**CAD-derived estimate, not measured cut length.** The circular path is `turns × π × 219.6 mm`: **689.89 mm per turn**. The CAD lead paths define J4-pad-to-comb centrelines; the [orientation audit](validation/body-orientation/review.json) supplies exact filleted lengths matching the current [lead geometry](../mechanical/winding-leads.scad). Those lengths are shown below with the existing **3 mm service reserve per lead**, a **DESIGN ASSUMPTION**.
+**CAD-derived estimate, not measured cut length.** The current generator sums the actual interrupted turn polylines, the seven smooth tray crossovers, and the external/internal lead centrelines. It no longer assumes every turn is π × 219.6. Source values are in [geometry.json](validation/antenna-fdm/geometry.json) and the [build CSV](ANTENNA_REVA_BUILD_DATA.csv).
 
-| Lead | CAD routed centreline, mm | Service reserve, mm | Path plus reserve, mm |
-| --- | ---: | ---: | ---: |
-| J4.1 W1 start/dot | 49.14 | 3 | 52.14 |
-| J4.2 W1 finish | 48.73 | 3 | 51.73 |
-| J4.3 W_RX end 1 | 49.30 | 3 | 52.30 |
-| J4.4 W_RX end 2 | 50.13 | 3 | 53.13 |
-| J4.5 W_VR start/dot | 51.27 | 3 | 54.27 |
-| J4.6 W_VR finish | 51.38 | 3 | 54.38 |
-| J4.7 shield return | 54.13 | 3 | 57.13 |
+| J4 lead | CAD path, mm | Separate service reserve, mm |
+| --- | ---: | ---: |
+| 1 | 52.52 | 3 |
+| 2 | 44.70 | 3 |
+| 3 | 44.24 | 3 |
+| 4 | 43.76 | 3 |
+| 5 | 45.07 | 3 |
+| 6 | 42.83 | 3 |
+| 7 | 43.58 | 3 |
 
-| Element | Circular winding path, mm | Both leads / single return, mm | Separate service reserve, mm | CAD subtotal including reserve, mm | Final recommended cut length |
+| Element | Turns + CAD crossovers, mm | Lead paths, mm | Separate service reserve, mm | CAD subtotal, mm | Final cut length |
 | --- | ---: | ---: | ---: | ---: | --- |
-| W1, 6 turns | 4139.36 | 97.88 | 6 | **4243.24 (~4.243 m)** | TBD |
-| W_RX, 1 turn | 689.89 | 99.43 | 6 | **795.32 (~0.795 m)** | TBD |
-| W_VR, 3 turns | 2069.68 | 102.64 | 6 | **2178.32 (~2.178 m)** | TBD |
-| Shield lead | — | 54.13 | 3 | **57.13 (~0.057 m)** | TBD |
-| E-antenna feed | Not modelled | Route constraint ≤20 mm | TBD | TBD | TBD |
+| W1 | 4117.67 | 97.22 | 6.0 | **4220.88** | TBD |
+| W_RX | 648.79 | 87.99 | 6.0 | **742.78** | TBD |
+| W_VR | 1909.71 | 87.89 | 6.0 | **2003.6** | TBD |
+| Loop shield return | — | 43.58 | 3 | **46.58** | TBD |
 
-Subtotals use unrounded inputs. These are approximate path budgets: full circular turns plus defined leads, excluding the exact interrupted-comb transitions and extra length consumed by real solder/crimp/mating terminations. Those details are not fully modelled, so the subtotals **are not guaranteed minimum cut lengths**. Final cut lengths/additional termination allowance are **TO BE FINALIZED BEFORE PRODUCTION BUILD** and **TO BE VERIFIED ON REV-A HARDWARE**. Wind and dry-route from stock before cutting; preserve the documented service reserve and confirm connector reach without tension.
+The retained **3 mm reserve per external lead** is a DESIGN ASSUMPTION. Actual jackets, connector terminations, enamel stripping/splices, bend dressing and retention consume additional length that is **TO BE FINALIZED BEFORE PRODUCTION BUILD**. These are provisional path budgets, not guaranteed minimum cut lengths. Dry-route from stock before cutting and retain service slack. The required E feed is still ≤20 mm, but its cut length is not modeled; the whip itself remains a separate 210 mm CAD envelope.
 
-The BOM's “approximately 8 m” winding stock is an existing **DESIGN ASSUMPTION** procurement allowance, not a per-winding cut list. The nominal foil arc is `2 × π × 111.2 − 6 = 692.69 mm`; that is likewise a CAD-derived estimate, with **no overlap allowance across the gap**, not a measured foil cut length. The E-whip's 210 mm model length is separate from its ≤20 mm feed.
+The shield's nominal developed coverage is 42.2 mm across its three faces. Circumferential lengths differ by radius; the outer wall has about 710.28 mm of open arc, but this is not a reliable flat-strip cut length for top/bottom faces. Final foil cutting/folding method and assembly allowance remain TBD. Never add overlap allowance across the 6 mm gap.
 
 ## 10. Practical build sequence
 
-1. Print and inspect the unchanged frame quarters, splices, nonconductive covers/clips and insulating attachment parts. Fit joints and clamps before winding. The repository targets **≤0.3 mm groove discontinuity** at joints as a **DESIGN ASSUMPTION**; actual printed registration/rigidity is **TO BE VERIFIED ON REV-A HARDWARE**.
-2. Assemble/index the four quarters using insulating dowels and nylon clamps. Confirm ten grooves, correct order, no sharp edges and clear comb at 110°. Locate and mark the shield gap at 90° separately.
+1. Print and inspect the complete flat ring and separate flat insulating cover with supports disabled. Use quarters/splices only as fallback; join and fit-check them before winding. The repository targets **≤0.3 mm groove discontinuity** at joints as a **DESIGN ASSUMPTION**; actual printed registration/rigidity is **TO BE VERIFIED ON REV-A HARDWARE**.
+2. For a one-piece ring, dry-fit the fixed fork interfaces; for fallback, index/join the quarters with flat underside splices and insulating hardware. Confirm ten top-open grooves, smooth mounting detours and the open tray at 110°. Locate and mark the shield gap at 90° separately.
 3. Identify the loop +Z viewing face and groove 1. Leave sufficient stock for the defined lead route and service reserve. Wind **W1 six turns** through grooves 1–6; make transitions only at the comb. Mark start W1• and record circulation viewed from +Z.
 4. Wind **W_RX one turn** in groove 7. Label both ends WRX1/WRX2 without a dot.
 5. Wind **W_VR three turns** in grooves 8–10, circulating from its start in the **same direction as W1**. Mark start WVR•; label finish separately. Inspect insulation at all joints/transitions.
-6. Route three identified pairs toward the enclosure along the defined lead paths, keeping forks/fasteners clear. Preserve the 2.5 mm model bend radius and service reserve; check real wire before forcing bends. Do not cut the leads until the complete connector route has been dry-fitted.
+6. Route three identified pairs toward the enclosure along the defined lead paths, keeping forks/fasteners clear. Preserve service reserve, avoid sharp bends and qualify the actual wire/jacket bend dressing before forcing it into the tray. Do not cut the leads until the complete connector route has been dry-fitted.
 7. With J4 disconnected, check continuity of each winding and isolation between windings. Do not add electrical junctions between them.
-8. Fit the removable **nonconductive sleeve** over the winding region. Apply the copper loop shield outside it. Preserve the full-width **6 mm gap at 90°**; no overlap, metal clip or conductive bridge. Keep the foil continuous at the 110° comb.
-9. Attach one shield-return lead using an insulated, mechanically sound termination. Route through the existing sleeve bore and cover port; keep it clear of winding insulation. Exact attachment/retention is an open production detail. Check all windings isolated from foil.
+8. Fit the separate **flat nonconductive cover** after checking wire insulation. Apply foil over the cover, around the outside and onto the underside before mounting the ring. Preserve the full-width **6 mm gap at 90°**; no overlap, metal clip or conductive bridge. Keep the foil continuous at the 110° comb.
+9. Attach one shield-return lead using an insulated, mechanically sound termination. Route through the open tray/inner cover edge and unchanged enclosure cover port; keep it clear of winding insulation. Exact attachment/retention is an open production detail. Check all windings isolated from foil.
 10. Fit the seven identified leads through the smooth Ø5.6 cover port with removable insulated strain restraint. Terminate to J4: W1•/finish 1/2, WRX1/WRX2 3/4, WVR•/finish 5/6, shield 7, **8 empty**. Verify mating orientation from pin 1.
 11. Install the E antenna at the CAD upper-end position/orientation. Connect its short feed to **J9.1**, protected counterpoise/return to **J9.2** according to the frozen interface. Keep the feed ≤20 mm and away from clock/VFO and button-current wiring.
 12. Inspect the existing momentary SW2/J10 harness: J10.1→SW2.2, .2→SW2.3, .3→SW2.5, .4→SW2.6; SW2.1/.4 unused. Keep the defined **≤25 mm** harness restrained, pairing 1/2 and 3/4 where compatible with switch terminals. Do not preload or latch the button.
@@ -361,7 +370,7 @@ Disconnect USB and battery; **unplug J4 and J9 from the receiver PCB** for anten
 | E antenna/feed | Continuity to J9 harness contact 1; no short to contact 2/protected ground on disconnected antenna assembly |
 | J9 orientation | Pin 1 E-ANT, pin 2 protected GND; no raw-negative wire |
 | Turns and dots | Visually count 6/1/3 and trace W1•/WVR• starts; a DMM cannot establish turns or magnetic polarity |
-| Service/insulation | No pinching at comb/cover/sleeve, no enamel abrasion, no conductive frame path, strain restraint releases without pulling windings |
+| Service/insulation | No pinching at tray/flat cover, no enamel abrasion, no conductive frame path, strain restraint releases without pulling windings |
 
 After reconnecting, verify pin identities and sole physical shield returns once more. Continuity between loop and enclosure shields through PCB protected ground is expected; it does not prove an unwanted direct physical bond exists. Inspect the external assembly independently of PCB checks.
 
@@ -410,7 +419,7 @@ All result fields below are intentionally unfilled: **TO BE VERIFIED ON REV-A HA
 | E-antenna influence | Actual dimensions/construction, pickup/phase/balance and nearby-object sensitivity | TBD |
 | Pressed/released loading and transients | Resonance/noise changes, released figure-eight retention and audible pops | TBD |
 | Self-radiation observations | Complete installed receiver; mandatory repeatable **10 m** audible-interference comparison from acceptance plan | TBD |
-| Physical construction/service | Groove fit, insulation, joints/forks, shield retention/gap, port/strain relief and connector access | TBD |
+| Physical construction/service | PETG flatness/warping, measured groove/web dimensions and wire removal, insulation, joints/forks, cover/foil retention/gap, port/strain relief and connector access | TBD |
 
 The current [hardware acceptance plan](ACCEPTANCE_REVA.md) defines the wider receiver tests and 10 m procedure. No measured inductance, Q, V/R ratio, sensitivity or competition compliance is claimed here.
 
@@ -427,14 +436,16 @@ The current [hardware acceptance plan](ACCEPTANCE_REVA.md) defines the wider rec
 
 ## 16. Source checks and remaining construction decisions
 
-The expected Rev-A values are confirmed: **219.6 mm mean winding diameter, 228 mm frame OD, air core, printed frame, 6/1/3 turns and 6 mm copper-shield gap**. No unresolved antenna-design contradiction was found. Historical M2 “future W_VR/NC” descriptions, approximately 220 mm diameter and optional receiver-coupling substitutions describe earlier stages; they are not the current build. Older M6 enclosure-axis/lead-route descriptions are superseded by the current whole-body roll and routed-lead CAD. The service/battery patch does not alter the loop or lead geometry.
+The electrical topology, J4/J9 assignments, 6/1/3 turns, relative dots, required E antenna, 6 mm shield gap at 90° and exit at 110° are retained. **The plastic frame and winding placement intentionally supersede the old M6 geometry.** W1 remains close to its 219.6 mm target as quantified in section 3; the auxiliary windings move inward under the user's clarification. No PCB, electrical fabrication or reference files are modified.
+
+Use the current [FDM JSON](../mechanical/antenna-fdm.json), [generated SCAD geometry](../mechanical/antenna-fdm-parameters.scad), build views and validation report for antenna manufacture. M6 parameters/BOM and prior mechanical audit images retain historical geometry and must not be used as this frame's dimensions or wire cut list. Old body-orientation lead-regeneration commands must not overwrite the current antenna paths; use `scripts/antenna_fdm.py`. Frame/cover retention, fastener lengths, lead/foil termination and all RF/physical qualification remain open as marked above.
 
 | Source | Authority used in this guide |
 | --- | --- |
 | [Native antenna schematic](../hardware/kicad/02_antenna_rf.kicad_sch), [root hierarchy](../hardware/kicad/ardf80-ng.kicad_sch), [PCB](../hardware/kicad/ardf80-ng.kicad_pcb), [released netlist](../hardware/fabrication/rev-a/reports/netlist.xml) | Actual J4/J9 pin nets, C11/CT1/R12, active V/R path and PCB labels |
 | [Interfaces](../hardware/INTERFACES.md), [service patch](REVA_SERVICE_PATCH.md), [release/assembly documentation](../hardware/fabrication/rev-a/README.md) | Current connector labels, ground/shield separation and service access |
-| [Current mechanical notes](../mechanical/README.md), [SCAD](../mechanical/receiver-envelope.scad), [parameters](../mechanical/m6-parameters.scad), [constraints](../mechanical/m6-envelope.json), [lead paths](../mechanical/winding-leads.scad) | Frozen frame/grooves/shield/exit, rolled-body and whip placement |
-| [Mechanical BOM](../hardware/BOM_MECHANICAL_M6.csv), [orientation review](validation/body-orientation/README.md) and [numeric audit](validation/body-orientation/review.json) | Existing material assumptions and complete/external lead-length distinctions |
+| [Current mechanical notes](../mechanical/README.md), [SCAD](../mechanical/receiver-envelope.scad), [parameters](../mechanical/m6-parameters.scad), [constraints](../mechanical/m6-envelope.json), [lead paths](../mechanical/winding-leads.scad) | Historical M6 frame; frozen rolled-body and whip placement; current antenna dimensions use the FDM sources above |
+| [Mechanical BOM](../hardware/BOM_MECHANICAL_M6.csv), [orientation review](validation/body-orientation/README.md) and [numeric audit](validation/body-orientation/review.json) | Historical material/lead assumptions, superseded for the antenna by the FDM build geometry |
 | [M2](MILESTONE_2.md), [M5](MILESTONE_5.md), [M6](MILESTONE_6.md), [Design](DESIGN.md) | Resonance assumptions, relative polarity, E/H combination, frame assignments and historical limits |
 | [M7A](MILESTONE_7A.md), [M7B](MILESTONE_7B.md), [M7C](MILESTONE_7C.md) | Completed RF/V/R routing, single shield returns, final assembly and hardware-verification boundary |
 | [Bring-up](BRINGUP_REVA.md), [acceptance](ACCEPTANCE_REVA.md) | Actual 3.56 MHz CT1 procedure, RV4 field alignment and unmeasured prototype checks |
