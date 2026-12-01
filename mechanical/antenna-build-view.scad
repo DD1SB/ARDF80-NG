@@ -1,11 +1,10 @@
-// Rev-A support-free frame BUILD PREVIEW ONLY. Physical geometry is defined
-// in receiver-envelope.scad and generated antenna-fdm-parameters.scad.
+// BUILD GUIDE ONLY; physical exports take priority and never contain overlays.
 build_view=false;
-build_cached_frame=false; // renderer may reuse the audited print STL; GUI defaults to native geometry
+build_cached_frame=false;
 show_windings=true;
-show_w1=true;
-show_wrx=true;
-show_wvr=true;
+// Logical groups filter output leads; all groups share ONE jacket path.
+show_w1=true; show_wrx=true; show_wvr=true;
+show_build_shield_lead=true;
 show_shield=false;
 show_winding_labels=true;
 show_winding_direction=true;
@@ -13,180 +12,65 @@ show_section_view=false;
 show_build_frame=true;
 show_build_cover=true;
 show_build_leads=true;
-show_build_shield_lead=false; // show sole return without overlaying the foil
 show_build_body=false;
-build_cutaway=true;
-build_frame_alpha=0.18;
-build_cover_alpha=0.10;
-build_shield_alpha=0.35;
-build_detail="ring"; // ring / exit / shield; section selected separately
-
-function build_z(i)=fdm_top-fdm_groove_d+fdm_wire_d/2;
-function build_colour(i)=i<6?[0.84,0.22,0.06]:i==6?[0.04,0.30,0.90]:[0.56,0.14,0.73];
-function build_selected(i)=i<6?show_w1:i==6?show_wrx:show_wvr;
-function build_name(i)=i<6?str("W1 T",i+1):i==6?"W_RX T1":str("W_VR T",i-6);
-function build_polar(r,a,z)=[r*cos(a),r*sin(a),z];
-function build_lead_selected(i)=i<2?show_w1:i<4?show_wrx:i<6?show_wvr:(show_shield||show_build_shield_lead);
-// Uses the actual generated groove centreline and tray endpoints.
-module build_turn(i){cable_tube(fdm_turn_paths[i],fdm_wire_d);}
-module build_wires(){
- if(show_windings){
-  for(i=[0:9])if(build_selected(i))color(build_colour(i))build_turn(i);
-  for(i=[0:6])if(build_selected(i<5?0:7))color(build_colour(i<5?0:7))cable_tube(fdm_crossovers[i],fdm_wire_d);
- }
-}
-// Inspection cut at the right-hand sector, away from comb/gap/joints.
-module build_inspection_cut(){
- rotate([0,0,-25])linear_extrude(height=60,center=true)
- polygon([[0,0],[160,0],[160*cos(50),160*sin(50)]]);
-}
-module build_physical_frame(){
- if(build_cached_frame)translate([0,0,fdm_bottom])import("../build/antenna-reva-print/frame.stl");else frame();
-}
-module build_frame(){
- if(show_build_frame)color([.58,.66,.74,build_frame_alpha])render(convexity=10)
- difference(){build_physical_frame();if(build_cutaway)build_inspection_cut();}
-}
-module build_cover(){
- if(show_build_cover)color([.15,.70,.65,build_cover_alpha])render(convexity=10)
- difference(){covers();if(build_cutaway)build_inspection_cut();}
-}
-module build_foil(){
- if(show_shield)color([.82,.45,.20,build_shield_alpha])render(convexity=10)loop_shield();
-}
-module build_leads(){
- if(show_build_leads)for(i=[0:6])if(build_lead_selected(i))
- color(i==6?[.10,.55,.48]:build_colour(i<2?0:i<4?6:7))
- cable_tube(winding_lead_paths[i],winding_wire_d);
-}
-module build_line(a,b,d=.25){
- hull(){translate(a)sphere(d=d,$fn=8);translate(b)sphere(d=d,$fn=8);}
-}
-module build_label(p,s,size=3){
- translate(p)linear_extrude(height=.1)text(s,size=size,font="DejaVu Sans",halign="left");
-}
-module build_direction_arrow(i,a,reverse=false){
- // Clockwise arrow from +Z follows the already drawn minus-tangent start
- // to plus-tangent finish around the uncut circle. Absolute CW is an
- // illustration convention; only W1/W_VR relative circulation is frozen.
- color(build_colour(i)){
-  build_line(build_polar(fdm_radii[i],a,build_z(i)),build_polar(fdm_radii[i],a,build_z(i)+1),.18);
-  translate(build_polar(fdm_radii[i],a,build_z(i)+1))rotate([0,0,a+(reverse?90:-90)])
-  linear_extrude(height=.3,center=true)polygon([[0,0],[-1.5,-.35],[-1.5,.35]]);
- }
-}
-module build_directions(){
- if(show_windings&&show_winding_direction)for(i=[0:9])if(build_selected(i)){
-  build_direction_arrow(i,310);
-  // W_RX intentionally has a two-headed arrow: no dot/polarity assigned.
-  if(i==6)build_direction_arrow(i,314,true);
- }
-}
-module build_end_markers(){
- if(show_winding_labels&&show_build_leads)for(i=[0:6])if(build_lead_selected(i)){
-  p=winding_lead_paths[i][len(winding_lead_paths[i])-1];
-  color(i==6?[.10,.55,.48]:build_colour(i<2?0:i<4?6:7))
-  translate(p)if(i==0||i==4)sphere(d=1.3,$fn=16);else cube([.9,.9,.9],center=true);
- }
-}
-module build_ring_labels(){
- if(show_winding_labels){
-  for(i=[0:9])if(show_windings&&build_selected(i))color(build_colour(i)){
-   p=build_polar(fdm_radii[i],0,build_z(i));q=[122,-28+6*i,12];
-   build_line(p,q);build_label(q,str("G",i+1," [",i,"] ",build_name(i)),2.5);
-  }
-  color([.08,.12,.16]){
-   build_label([-86,134,12],"90 deg: 6 mm shield gap",3);
-   build_label([-86,126,12],"DO NOT BRIDGE SHIELD GAP",3);
-   build_line(build_polar(fdm_od_r,gap_angle,fdm_top),[-8,124,12]);
-   build_label([-118,78,12],"110 deg: comb / lead exit",3);
-   build_line(build_polar(fdm_id_r,exit_angle,fdm_top),[-74,79,12]);
-   if(show_windings){
-    build_label([-88,-139,12],"W1 + W_VR: same circulation from +Z",3);
-    build_label([-88,-146,12],"CW shown only as a drawing convention; W_RX has no polarity",2.3);
-   }
-  }
- }
-}
-module build_j4_markers(){
- // Pad-to-lead anchors from frozen native-derived paths, not a relocated J4.
- for(i=[0:6])if(build_lead_selected(i)){
-  p=winding_lead_paths[i][0];
-  color(i==6?[.10,.55,.48]:build_colour(i<2?0:i<4?6:7))
-  translate(p)cube([.9,.9,.9],center=true);
- }
- if(show_winding_labels)for(i=[0:6])if(build_lead_selected(i)){
-  p=winding_lead_paths[i][len(winding_lead_paths[i])-1];q=[5,118-3*i,28];
-  names=["W1 dot -> J4.1","W1 end -> J4.2","W_RX end1 -> J4.3","W_RX end2 -> J4.4","W_VR dot -> J4.5","W_VR end -> J4.6","SHIELD -> J4.7 ONLY"];
-  color(i==6?[.10,.55,.48]:build_colour(i<2?0:i<4?6:7)){
-   build_line(p,q,.12);build_label(q,names[i],1.3);
-  }
- }
- if(show_winding_labels)color([.08,.12,.16]){
-  build_label([2,78,14],"J4",2);
-  build_label([-29,86,14],"cover port",1.5);
-  build_label([-50,110,14],"110 deg comb",1.5);
- }
-}
+build_cutaway=false;
+build_frame_alpha=.18;
+build_cover_alpha=.10;
+build_shield_alpha=.35;
+build_detail="ring";
+module build_line(a,b,d=.3){hull(){translate(a)sphere(d=d,$fn=8);translate(b)sphere(d=d,$fn=8);}}
+module build_label(p,s,size=3){translate(p)linear_extrude(height=.1)text(s,size=size,font="DejaVu Sans",halign="left");}
+module build_inspection_cut(){rotate(-25)linear_extrude(height=60,center=true)polygon([[0,0],[160,0],[160*cos(50),160*sin(50)]]);}
+module build_physical_frame(){if(build_cached_frame)translate([0,0,fdm_bottom])import("../build/antenna-reva-print/frame.stl");else frame();}
+module build_frame(){if(show_build_frame)color([.58,.66,.74,build_frame_alpha])render(convexity=10)difference(){build_physical_frame();if(build_cutaway)build_inspection_cut();}}
+module build_cover(){if(show_build_cover)color([.15,.70,.65,build_cover_alpha])render(convexity=10)difference(){covers();if(build_cutaway)build_inspection_cut();}}
+module build_foil(){if(show_shield)color([.82,.45,.20,build_shield_alpha])render(convexity=10)loop_shield();}
+module build_wires(){if(show_windings)color([.88,.65,.22])cable_tube(fdm_cable_path,fdm_cable_d);}
+function build_group_selected(i)=i<2?show_w1:i<4?show_wrx:i<6?show_wvr:show_build_shield_lead;
+module build_leads(){if(show_build_leads)for(i=[0:6])if(build_group_selected(i))color(winding_lead_colors[i])cable_tube(winding_lead_paths[i],winding_wire_d);}
+module build_ring_labels(){if(show_winding_labels)color([.08,.12,.16]){
+ build_label([-88,132,22],"LiYY 10 x 0.14 mm2 — UNSHIELDED",3);
+ build_label([-90,-136,22],"One pass: W1=6 cores; RX=1; VR=3",3);
+ build_label([-90,-144,22],"7 series links; core colours not yet assigned",2.6);
+ build_label([-80,123,22],"90 deg: 6 mm gap — DO NOT BRIDGE",2.5);
+ build_line([0,114,20],[-4,120,22]);
+ build_label([-125,78,22],"110 deg: OPEN splice bay",2.8);
+}}
+module build_directions(){if(show_windings&&show_winding_direction)color([.65,.36,.07]){
+ translate([fdm_cable_r*cos(310),fdm_cable_r*sin(310),fdm_cable_z+4])rotate(220)
+ linear_extrude(height=.4)polygon([[0,0],[-5,-1.5],[-5,1.5]]);
+}}
 module build_exit_view(){
- // Crop ONLY inspection frame/cover, never the physical frame() module.
- intersection(){union(){build_frame();build_cover();build_foil();}
- translate([-57,65,-12])cube([63,53,35]);}
- intersection(){build_wires();translate([-57,86,2])cube([35,30,8]);}
- build_leads();build_end_markers();build_j4_markers();
- // Ghosted upper service-cover region: same physical modules, cropped only
- // for inspection so the native port and the J4-side fan-out stay visible.
- if(show_build_body)%intersection(){
-  roll_body(){enclosure();lid();}
-  translate([-24,65,-16])cube([45,22,48]);
+ intersection(){union(){build_frame();build_cover();build_foil();}translate([-58,65,-2])cube([47,50,28]);}
+ intersection(){build_wires();translate([-60,86,2])cube([35,33,20]);}
+ build_leads();
+ if(show_build_body)%intersection(){roll_body(){enclosure();lid();}translate([-24,65,-16])cube([45,22,48]);}
+ if(show_winding_labels){
+  names=["W1 dot -> J4.1","W1 finish -> J4.2","W_RX -> J4.3","W_RX -> J4.4","W_VR dot -> J4.5","W_VR finish -> J4.6","SHIELD -> J4.7 ONLY"];
+  for(i=[0:6])if(build_group_selected(i))let(p=winding_lead_paths[i][len(winding_lead_paths[i])-1],q=[-7,121-3*i,26])color(winding_lead_colors[i]){build_line(p,q,.15);build_label(q,names[i],1.3);}
+  for(i=[0,len(fdm_cable_path)-1])let(p=fdm_cable_path[i],q=[p[0],p[1]+4,26])color([.6,.32,.05]){
+   translate(p)sphere(d=1.2);build_line(p,q,.2);build_label(q,i==0?"A":"B",2.5);
+  }
+  color([.08,.12,.16])build_label([-52,80,24],"7 links in service bay",1.3);
  }
 }
-module build_section_slice(){
- // True radial section at 15 degrees, away from holes, joints and lead tray.
- intersection(){
-  translate([-90,0])projection(cut=true)rotate([-90,0,0])rotate([0,0,-15])children();
-  translate([0,0])square([26,16]);
- }
-}
-module build_section_line(a,b,w=.04){
- hull(){translate(a)circle(d=w,$fn=8);translate(b)circle(d=w,$fn=8);}
-}
-module build_section_text(p,s,size=.8){
- translate(p)text(s,size=size,font="DejaVu Sans",halign="left",valign="center");
-}
+module build_section_slice(){intersection(){translate([-100,0])projection(cut=true)rotate([-90,0,0])rotate(-15)children();translate([0,0])square([16,24]);}}
 module build_section_view(){
  if(show_build_frame)color([.64,.69,.74])linear_extrude(height=.1)build_section_slice()build_physical_frame();
- if(show_build_cover)color([.15,.70,.65])linear_extrude(height=.1)build_section_slice()covers();
- if(show_shield)color([.82,.45,.20])linear_extrude(height=.1)build_section_slice()loop_shield();
- if(show_windings)for(i=[0:9])if(build_selected(i))color(build_colour(i))linear_extrude(height=.15){
-  translate([fdm_radii[i]-90,build_z(i)])circle(d=fdm_wire_d,$fn=24);
-  build_section_line([fdm_radii[i]-90,6],[fdm_radii[i]-90,13]);
-  translate([fdm_radii[i]-90,13.5])rotate(75)text(str("G",i+1," [",i,"]"),size=.65,font="DejaVu Sans");
- }
- if(show_winding_labels){
-  color([.08,.12,.16])linear_extrude(height=.15){
-   build_section_text([3,23],"STRUCTURAL: open carrier + bonded insulating lid",1);
-   build_section_text([3,21.5],"15 deg normal section; dimensions in mm",.85);
-   build_section_text([3,1],"Flat bed face; 3.2 base / 7.2 carrier / 8.4 assembled",.8);
-   build_section_text([3,-.5],"0.6 wide x 0.6 deep U; 1.4 pitch; 0.8 webs/outer land",.8);
-   build_section_text([3,-2],"1.2 lid / lips; 2.0 overlap; 0.2 adhesive space; 0.8 walls",.8);
-   build_section_text([3,-3.5],"Lid prints foil-face DOWN; bond AFTER electrical checks",.8);
-   build_section_line([4.9,2.3],[24,2.3]);
-   build_section_text([12,2],"19.1",.8);
-  }
-  for(i=[0:9])color(build_colour(i))linear_extrude(height=.15)
-   build_section_text([3+(i<5?0:15),-5-1.1*(i%5)],str("G",i+1," [",i,"] ",build_name(i)),.75);
+ if(show_build_cover)color([.15,.70,.65])linear_extrude(height=.12)build_section_slice()covers();
+ if(show_shield)color([.82,.45,.20])linear_extrude(height=.14)build_section_slice()loop_shield();
+ if(show_windings)color([.88,.65,.22])translate([fdm_cable_r-100,fdm_cable_z,0])cylinder(d=fdm_cable_d,h=.16);
+ if(show_winding_labels)color([.08,.12,.16]){
+  build_label([-2,26,0],"NARROW / DEEP LiYY CARRIER",1);
+  build_label([-2,24,0],"10 radial x 17 Z; D219.6 cable centreline",.8);
+  build_label([-2,1,0],"6.8 opening / 3.4 V depth / 45 deg cradle",.7);
+  build_label([-2,-.5,0],"0.8 outer wall; 2.4 inner; 1.6 floor",.7);
+  build_label([-2,-2,0],"2.0 lid; 1.2 x 2.0 lips; 0.2 bond gap",.7);
+  build_label([-2,-3.5,0],"Both parts flat / ZERO SUPPORT",.8);
  }
 }
 module antenna_build_view(){
- // PNG/GUI preview sets $preview=true. Ordinary STL/DXF/CGAL exports are
- // rejected here; physical part views above bypass this entire module.
- assert($preview,"BUILD GUIDE IS PREVIEW ONLY. Export view=frame/frame_quadrant/splice/antenna_cover with build_view=false.");
- if(show_section_view)build_section_view();
- else if(build_detail=="exit")build_exit_view();
- else{
-  build_frame();build_cover();build_foil();build_wires();
-  build_leads();build_end_markers();build_directions();
-  build_ring_labels();
- }
+ assert($preview,"BUILD GUIDE IS PREVIEW ONLY. Export physical frame/antenna_cover views instead.");
+ if(show_section_view)build_section_view();else if(build_detail=="exit")build_exit_view();
+ else{build_frame();build_cover();build_foil();build_wires();build_leads();build_ring_labels();build_directions();}
 }
