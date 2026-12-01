@@ -1,5 +1,7 @@
 # Milestone 3 — analog VFO and quadrature clock
 
+This is the historical M3 snapshot at commit `8eb59b85f1c23dce3b1868545be179a92aed41f6`. Current status is [M4](MILESTONE_4.md). The M3 clock sheet and its original exports remain preserved. Run the M3-only verifier in the M3 checkout; current validation uses `scripts/verify-m4.py`. The descriptions below record the M3 implementation before the baseband/audio extension.
+
 M3 extends M2 commit `64f0cf54fcdbe268ab597aeb1c3a8c01b214ec22`. It implements `03_vfo_clock.kicad_sch`: a 3 V common-base Colpitts VFO, analog varactor tuning, an isolated Schmitt buffer and a two-flip-flop Johnson divider connected to the existing QSD selects. The normal control is **one linear tuning potentiometer**, clockwise for increasing receive frequency. Only **CT2 and RV2** are internal frequency adjustments.
 
 M1 power, M2 antenna/QSD sheets, the audio placeholder, the M1 custom symbol library and the empty PCB are byte-for-byte preserved. Parent changes are annotations only; existing hierarchical clock connections are reused. No attenuation, V/R, image-reject processing, baseband/audio amplifier, routing or mechanical CAD is implemented.

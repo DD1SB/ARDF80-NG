@@ -5,12 +5,12 @@
 	(uuid "fc39af63-8aab-5e9e-be02-2e395778c159")
 	(paper "A3")
 	(title_block
-		(title "ARDF80-NG / hierarchy and reserved interfaces")
-		(date "2026-10-08")
-		(rev "M3")
-		(company "80 m ARDF / Foxoring receiver")
-		(comment 1 "M3: analog VFO and Johnson quadrature clock; M1/M2 intact")
-	)
+    (title "ARDF80-NG / receiver signal hierarchy")
+    (date "2026-10-08")
+    (rev "M4")
+    (company "80 m ARDF / Foxoring receiver")
+    (comment 1 "M4: complete receive audio path; M1/M2 core/M3 retained")
+  )
 	(lib_symbols)
 	(text "USB_5V and BATT_PROT_P remain unswitched. BATT_SW is reserved for a future clock LDO via J3.\n3V0_RX feeds separate 0805 links for 3V0_A and 3V0_CLK. BATT_PROT_N is the continuous system ground.\nReference material is immutable. Receiver power measurements assume an unattached charger."
 		(exclude_from_sim no)
@@ -23,39 +23,39 @@
 		)
 		(uuid "2f7e49f8-76ae-58a5-aeca-5da7e74cb187")
 	)
-	(text "M3 ends at QSD clocks and raw I/Q. No attenuator, V/R, image-reject, AF stage or PCB routing. See docs/MILESTONE_3.md."
-		(exclude_from_sim no)
-		(at 20.32 261.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "5378e57f-3a4f-5b90-8d8e-3bb378697c07")
-	)
-	(text "Sheets 01..04 implement power, tuned loop, analog VFO/clock and passive QSD.\nRaw differential I/Q ends at sheet04; audio remains an empty placeholder."
-		(exclude_from_sim no)
-		(at 20.32 25.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "76914e2d-1b9b-5872-9b0b-f5842d14c44b")
-	)
-	(text "MILESTONE 3 / analog VFO + Johnson quadrature clock"
-		(exclude_from_sim no)
-		(at 20.32 15.24 0)
-		(effects
-			(font
-				(size 2.032 2.032)
-			)
-			(justify left top)
-		)
-		(uuid "bdd64087-9883-5607-8b35-e672bfd1ea77")
-	)
+	(text "M4 ends at AC-coupled series headphones. No V/R, routing or mechanical CAD. See docs/MILESTONE_4.md."
+    (exclude_from_sim no)
+    (at 20.32 261.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left top)
+    )
+    (uuid "5378e57f-3a4f-5b90-8d8e-3bb378697c07")
+  )
+	(text "Sheets01..05 implement power, loop/QSD, analog clock and complete phasing/audio path.\nRV1 tuning + RV3 attenuation are the ONLY operating knobs. V/R remains deferred."
+    (exclude_from_sim no)
+    (at 20.32 25.4 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left top)
+    )
+    (uuid "76914e2d-1b9b-5872-9b0b-f5842d14c44b")
+  )
+	(text "MILESTONE 4 / baseband + single-knob attenuation + headphone audio"
+    (exclude_from_sim no)
+    (at 20.32 15.24 0)
+    (effects
+      (font
+        (size 2.032 2.032)
+      )
+      (justify left top)
+    )
+    (uuid "bdd64087-9883-5607-8b35-e672bfd1ea77")
+  )
 	(no_connect
 		(at 101.6 88.9)
 		(uuid "12af5617-86dc-5c55-84c9-db57f3323ef5")
@@ -69,28 +69,12 @@
 		(uuid "692a9116-c181-5d9c-aaf8-66ab9b4c4602")
 	)
 	(no_connect
-		(at 243.84 210.82)
-		(uuid "7400554d-1de7-5df9-b0ab-dd83bd8747b8")
-	)
-	(no_connect
-		(at 243.84 195.58)
-		(uuid "85c8733f-d172-5856-a170-a75374289e69")
-	)
-	(no_connect
 		(at 101.6 69.85)
 		(uuid "8b760f77-f622-522d-b922-74d5d7dcc909")
 	)
 	(no_connect
 		(at 101.6 63.5)
 		(uuid "bcc59fa5-eaae-58ca-bf12-a76429d1c397")
-	)
-	(no_connect
-		(at 243.84 203.2)
-		(uuid "d91509e8-f774-54ed-a084-e114c34901eb")
-	)
-	(no_connect
-		(at 243.84 187.96)
-		(uuid "fd11744d-a8a0-581f-89b5-d7a99ad243e2")
 	)
 	(wire
 		(pts
@@ -693,225 +677,265 @@
 		)
 	)
 	(sheet
-		(at 297.18 175.26)
-		(size 91.44 66.04)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "5080e7b2-5cb5-5150-a6cc-df9d32feba1c")
-		(property "Sheetname" "05 Audio / headphone - placeholder"
-			(at 297.18 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "05_audio.kicad_sch"
-			(at 297.18 242.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "3V0_A" passive
-			(at 297.18 185.42 180)
-			(uuid "8b486c86-e8ce-54b5-8ff2-205208b2b380")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(pin "BATT_PROT_N" passive
-			(at 297.18 191.77 180)
-			(uuid "dcecf0d3-9988-5493-a219-ee42e97115ca")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "ardf80-ng"
-				(path "/fc39af63-8aab-5e9e-be02-2e395778c159"
-					(page "6")
-				)
-			)
-		)
-	)
+    (at 297.18 175.26)
+    (size 91.44 66.04)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (stroke
+      (width 0.254)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0)
+    )
+    (uuid "5080e7b2-5cb5-5150-a6cc-df9d32feba1c")
+    (property "Sheetname" "05 Fixed phasing / audio / headphone"
+      (at 297.18 173.99 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "05_audio.kicad_sch"
+      (at 297.18 242.57 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (pin "3V0_A" passive
+      (at 297.18 185.42 180)
+      (uuid "8b486c86-e8ce-54b5-8ff2-205208b2b380")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (pin "BATT_PROT_N" passive
+      (at 297.18 191.77 180)
+      (uuid "dcecf0d3-9988-5493-a219-ee42e97115ca")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159"
+          (page "6")
+        )
+      )
+    )
+    (pin "I_PRE_P" input
+      (at 297.18 203.2 180)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify right)
+      )
+      (uuid "c7b5dc81-ed66-51fb-984c-7f89825236ba")
+    )
+    (pin "I_PRE_N" input
+      (at 297.18 210.82 180)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify right)
+      )
+      (uuid "dc06d9a1-189a-5fb3-b758-7f8aa0e28976")
+    )
+    (pin "Q_PRE_P" input
+      (at 297.18 218.44 180)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify right)
+      )
+      (uuid "f85ba4bd-1d89-5140-a67a-afb1dbd01cec")
+    )
+    (pin "Q_PRE_N" input
+      (at 297.18 226.06 180)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify right)
+      )
+      (uuid "7af51f5b-3048-55ce-9847-c1491c12ae1f")
+    )
+  )
 	(sheet
-		(at 157.48 175.26)
-		(size 86.36 66.04)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "8ce769aa-a2a3-5b23-9cc5-2320e6562db7")
-		(property "Sheetname" "04 QSD / raw differential I-Q"
-			(at 157.48 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "04_qsd_baseband.kicad_sch"
-			(at 157.48 242.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "3V0_A" passive
-			(at 157.48 185.42 180)
-			(uuid "5b87b027-dc95-5a1f-a410-9e75c84ebf8c")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(pin "BATT_PROT_N" passive
-			(at 157.48 191.77 180)
-			(uuid "dafbd9a2-d3c2-5c21-8391-39254ab66121")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(pin "RF_P" passive
-			(at 157.48 203.2 180)
-			(uuid "bda39d0f-5785-594d-93a6-7e3ae20585bb")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(pin "RF_N" passive
-			(at 157.48 210.82 180)
-			(uuid "3bd79934-7e80-5ab6-b6ef-1281a2b99aa0")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(pin "QSD_S0" input
-			(at 157.48 218.44 180)
-			(uuid "85592cc9-c2c1-5564-839f-7ed9d94305ff")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(pin "QSD_S1" input
-			(at 157.48 226.06 180)
-			(uuid "425bd348-38ee-587b-b371-c57e22d6fbdf")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(pin "I_BB_P" output
-			(at 243.84 187.96 0)
-			(uuid "cc174bb8-43c8-5831-8925-f88f7f2802e1")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(pin "I_BB_N" output
-			(at 243.84 195.58 0)
-			(uuid "b732bdb3-b11e-5561-9560-69831948d156")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(pin "Q_BB_P" output
-			(at 243.84 203.2 0)
-			(uuid "b05509c4-759e-5122-a359-8fa42a2d2664")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(pin "Q_BB_N" output
-			(at 243.84 210.82 0)
-			(uuid "410f1304-dbbd-5249-8ac2-10d36d080497")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(pin "QSD_VCM" passive
-			(at 243.84 218.44 0)
-			(uuid "dc39bb77-adf2-50c5-9857-4237a5135a41")
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "ardf80-ng"
-				(path "/fc39af63-8aab-5e9e-be02-2e395778c159"
-					(page "5")
-				)
-			)
-		)
-	)
+    (at 157.48 175.26)
+    (size 86.36 66.04)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (stroke
+      (width 0.254)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0)
+    )
+    (uuid "8ce769aa-a2a3-5b23-9cc5-2320e6562db7")
+    (property "Sheetname" "04 QSD / attenuation / I-Q preamp"
+      (at 157.48 173.99 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "04_qsd_baseband.kicad_sch"
+      (at 157.48 242.57 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (pin "3V0_A" passive
+      (at 157.48 185.42 180)
+      (uuid "5b87b027-dc95-5a1f-a410-9e75c84ebf8c")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (pin "BATT_PROT_N" passive
+      (at 157.48 191.77 180)
+      (uuid "dafbd9a2-d3c2-5c21-8391-39254ab66121")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (pin "RF_P" passive
+      (at 157.48 203.2 180)
+      (uuid "bda39d0f-5785-594d-93a6-7e3ae20585bb")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (pin "RF_N" passive
+      (at 157.48 210.82 180)
+      (uuid "3bd79934-7e80-5ab6-b6ef-1281a2b99aa0")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (pin "QSD_S0" input
+      (at 157.48 218.44 180)
+      (uuid "85592cc9-c2c1-5564-839f-7ed9d94305ff")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (pin "QSD_S1" input
+      (at 157.48 226.06 180)
+      (uuid "425bd348-38ee-587b-b371-c57e22d6fbdf")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (pin "I_PRE_P" output
+      (at 243.84 187.96 0)
+      (uuid "cc174bb8-43c8-5831-8925-f88f7f2802e1")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify right)
+      )
+    )
+    (pin "I_PRE_N" output
+      (at 243.84 195.58 0)
+      (uuid "b732bdb3-b11e-5561-9560-69831948d156")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify right)
+      )
+    )
+    (pin "Q_PRE_P" output
+      (at 243.84 203.2 0)
+      (uuid "b05509c4-759e-5122-a359-8fa42a2d2664")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify right)
+      )
+    )
+    (pin "Q_PRE_N" output
+      (at 243.84 210.82 0)
+      (uuid "410f1304-dbbd-5249-8ac2-10d36d080497")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify right)
+      )
+    )
+    (pin "QSD_VCM" passive
+      (at 243.84 218.44 0)
+      (uuid "dc39bb77-adf2-50c5-9857-4237a5135a41")
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify right)
+      )
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159"
+          (page "5")
+        )
+      )
+    )
+  )
 	(sheet
 		(at 297.18 53.34)
 		(size 91.44 71.12)
@@ -1012,4 +1036,172 @@
 			(page "1")
 		)
 	)
+	(wire
+    (pts
+      (xy 243.84 187.96)
+      (xy 254.0 187.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e9fff7fa-3513-5ebb-8f4d-30c6ce24b53a")
+  )
+	(label "I_PRE_P"
+    (at 254.0 187.96 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "96709496-e57b-5ebe-9600-36313c1ce13f")
+  )
+	(wire
+    (pts
+      (xy 287.02 203.2)
+      (xy 297.18 203.2)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "df3beac8-2681-5e97-b857-ade5dee7eac7")
+  )
+	(label "I_PRE_P"
+    (at 287.02 203.2 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "1afd98a3-3ce4-5c32-baaf-72b8f02182da")
+  )
+	(wire
+    (pts
+      (xy 243.84 195.58)
+      (xy 254.0 195.58)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "bf055745-a3c2-5f09-810b-fedbac48e17c")
+  )
+	(label "I_PRE_N"
+    (at 254.0 195.58 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "2ce66581-57e0-5199-b431-762397bf2122")
+  )
+	(wire
+    (pts
+      (xy 287.02 210.82)
+      (xy 297.18 210.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "24df9089-6d6e-52bd-8edc-b48898bcb0bd")
+  )
+	(label "I_PRE_N"
+    (at 287.02 210.82 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "0533333c-680e-5715-846b-de9c25e9e840")
+  )
+	(wire
+    (pts
+      (xy 243.84 203.2)
+      (xy 254.0 203.2)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "2bb530fb-2b1e-5893-bd35-1f196e76a375")
+  )
+	(label "Q_PRE_P"
+    (at 254.0 203.2 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "fe6bfd28-5113-5405-866c-c6b032818abd")
+  )
+	(wire
+    (pts
+      (xy 287.02 218.44)
+      (xy 297.18 218.44)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "6816da5d-ad03-5e57-bbef-ae95f27bbc52")
+  )
+	(label "Q_PRE_P"
+    (at 287.02 218.44 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "8816f606-8af0-5f96-8809-5b936993af71")
+  )
+	(wire
+    (pts
+      (xy 243.84 210.82)
+      (xy 254.0 210.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "791c2285-bc8b-5000-a779-986b625a291a")
+  )
+	(label "Q_PRE_N"
+    (at 254.0 210.82 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "d811754f-d11d-50ef-898c-5d918c4d855b")
+  )
+	(wire
+    (pts
+      (xy 287.02 226.06)
+      (xy 297.18 226.06)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "8302e477-b7d5-5e16-bc63-bef9eb75a40c")
+  )
+	(label "Q_PRE_N"
+    (at 287.02 226.06 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "71b59a03-b7a6-5ade-8cbe-ac5e956e7ea1")
+  )
 )

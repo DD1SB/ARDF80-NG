@@ -1,6 +1,6 @@
 # Milestone 2 — tuned loop input and passive QSD
 
-This is the historical M2 snapshot at commit `64f0cf54fcdbe268ab597aeb1c3a8c01b214ec22`. Current status is [M3](MILESTONE_3.md); M2 circuit sheets and exports remain preserved. Run the M2-only verifier in the M2 checkout.
+This is the historical M2 snapshot at commit `64f0cf54fcdbe268ab597aeb1c3a8c01b214ec22`. Current status is [M4](MILESTONE_4.md). M2's antenna sheet and original exports remain preserved; M4 extends sheet 04 with attenuation and high-impedance amplification while preserving the QSD core values and sampling assignments. Run the M2-only verifier in the M2 checkout; current validation uses `scripts/verify-m4.py`. The descriptions below record the M2 implementation before those extensions.
 
 M2 extends the native KiCad 10 hierarchy from M1 commit `6a132f63f9169e2ac0268d6b2c563db728a3fbe7`. It implements the antenna connector, parallel resonance and fixed loading network in `02_antenna_rf.kicad_sch`, and the double-balanced QSD in `04_qsd_baseband.kicad_sch`. It ends at **raw differential I/Q**, before any amplification or image-reject processing. The clock sheet exposes connections only. Power, the M1 FS8205A library and the empty PCB are byte-for-byte unchanged.
 

@@ -84,4 +84,11 @@
     (options "")
     (descr "Standard KiCad library")
   )
+  (lib
+    (name "Connector_Audio")
+    (type "KiCad")
+    (uri "${KICAD10_FOOTPRINT_DIR}/Connector_Audio.pretty")
+    (options "")
+    (descr "Standard KiCad library")
+  )
 )

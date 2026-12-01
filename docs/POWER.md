@@ -1,6 +1,6 @@
 # Power block — implemented Milestone 1
 
-The complete circuit is `hardware/kicad/01_power.kicad_sch`, byte-for-byte unchanged through M3. The historical M1 purchasing list is [BOM_M1.csv](../hardware/BOM_M1.csv); [BOM_M3.csv](../hardware/BOM_M3.csv) includes the current complete project. M2 powers U4/local bypass from `3V0_A`; M3 powers its buffer/divider from `3V0_CLK` and adds a local 10 Ω / 10 µF / 100 nF quiet VFO feed. No second regulator is added. Audio remains a placeholder. The native PCB is empty: layout requirements below describe later work, not existing copper. See [MILESTONE_3.md](MILESTONE_3.md) for the additional 5–10 mA M3 current allowance and qualification items.
+The complete circuit is `hardware/kicad/01_power.kicad_sch`, byte-for-byte unchanged through M4. The historical M1 purchasing list is [BOM_M1.csv](../hardware/BOM_M1.csv); [BOM_M4.csv](../hardware/BOM_M4.csv) includes the current complete project. M2 powers U4/local bypass from `3V0_A`; M3 powers its buffer/divider from `3V0_CLK` and adds a local 10 Ω / 10 µF / 100 nF quiet VFO feed. M4 powers the baseband/audio/reference chain from `3V0_A` with bypassing at every IC. No second regulator is added. The native PCB is empty: layout requirements below describe later work, not existing copper. See [MILESTONE_3.md](MILESTONE_3.md) for the 5–10 mA M3 allowance and [MILESTONE_4.md](MILESTONE_4.md) for M4's approximately 8.4 mA typical idle estimate, 12 mA idle allowance plus approximately 3 mA signal-dependent allowance. These are additional loads, not measured battery-life figures.
 
 ## Architecture
 
@@ -103,4 +103,4 @@ At the M1 checkout, `python3 scripts/verify-m1.py` runs ERC, audits KiCad-export
 
 NC markers identify unused USB data/SBU pins, DW01A TD, LDO NC, SW1's unused throw, unused root exports and component-free future supply endpoints. Power flags identify USB, raw negative, protected return, switched battery and the resistor-fed DW01A supply; they create no copper connection between those nets. No warning has been suppressed.
 
-Current full-project validation uses `scripts/verify-m3.py`; M1 power retains its zero-error/zero-warning circuit. The complete M3 project has one documented warning for off-board RV1, unrelated to the power section.
+Current full-project validation uses `scripts/verify-m4.py`; M1 power retains its zero-error/zero-warning circuit. The complete M4 project has three documented warnings for off-board RV1 and the two units of off-board RV3, unrelated to the power section. No ERC exclusion or disabled check is used.

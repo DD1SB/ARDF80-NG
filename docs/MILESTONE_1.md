@@ -1,6 +1,6 @@
 # Milestone 1 completion report
 
-This is the historical M1 snapshot at commit `6a132f63f9169e2ac0268d6b2c563db728a3fbe7`. Current project status is [Milestone 3](MILESTONE_3.md). The M1 circuit and its original validation exports remain preserved. Run the M1-only verifier in the M1 checkout; current validation uses `scripts/verify-m3.py`.
+This is the historical M1 snapshot at commit `6a132f63f9169e2ac0268d6b2c563db728a3fbe7`. Current project status is [Milestone 4](MILESTONE_4.md). The M1 circuit and its original validation exports remain preserved. Run the M1-only verifier in the M1 checkout; current validation uses `scripts/verify-m4.py`.
 
 M1 implements the KiCad foundation and complete power schematic only. Validation used **KiCad 10.0.6** on 2026-10-07. Open `hardware/kicad/ardf80-ng.kicad_pro` with the standard KiCad 10 libraries installed.
 

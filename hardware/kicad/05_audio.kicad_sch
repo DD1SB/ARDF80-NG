@@ -1,78 +1,9337 @@
 (kicad_sch
-	(version 20260306)
-	(generator "eeschema")
-	(generator_version "10.0")
-	(uuid "4c2da52b-4315-5c3c-b2df-314c167445b0")
-	(paper "A4")
-	(title_block
-		(title "ARDF80-NG / 05 Audio / headphone - placeholder")
-		(date "2026-10-07")
-		(rev "M1")
-		(company "80 m ARDF / Foxoring receiver")
-		(comment 1 "Milestone 1: power and KiCad foundation only")
-	)
-	(lib_symbols)
-	(text "M1 PLACEHOLDER / interfaces only"
-		(exclude_from_sim no)
-		(at 25.4 25.4 0)
-		(effects
-			(font
-				(size 2.032 2.032)
-			)
-			(justify left top)
-		)
-		(uuid "0637c057-a068-5e10-8e1c-86a030ce7dc3")
-	)
-	(text "This block is intentionally unimplemented.\nSupply ports reserve distribution from the power sheet.\nSignal names are reservations; add signal pins with circuit implementation.\nNo components, signal processing or future component values are present."
-		(exclude_from_sim no)
-		(at 25.4 38.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "5fa2edd8-41f5-5858-96ee-7907b5768ac7")
-	)
-	(text "Reserved future signal interfaces:\nInputs: I_BB, Q_BB, AUDIO_SUM, ATTEN_CTRL\nOutputs: AUDIO_OUT"
-		(exclude_from_sim no)
-		(at 25.4 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "c81be035-1b60-5979-96b3-8f11e3907063")
-	)
-	(no_connect
-		(at 50.8 83.82)
-		(uuid "6d05ab7a-7965-55a1-a010-929ea16e5750")
-	)
-	(no_connect
-		(at 50.8 76.2)
-		(uuid "d7806b53-c0b7-5301-95f4-16519bab00df")
-	)
-	(hierarchical_label "BATT_PROT_N"
-		(shape passive)
-		(at 50.8 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "77cb6410-8993-5252-96eb-838ea458f4d9")
-	)
-	(hierarchical_label "3V0_A"
-		(shape passive)
-		(at 50.8 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e2778e9f-ab0e-5ad0-9644-2a5d49ed9d16")
-	)
+  (version 20250114)
+  (generator "eeschema")
+  (generator_version "10.0")
+  (uuid "4c2da52b-4315-5c3c-b2df-314c167445b0")
+  (paper "A3")
+  (title_block
+    (title "ARDF80-NG / Image phasing / audio / headphones")
+    (date "2026-10-08")
+    (rev "M4")
+    (company "80 m ARDF / Foxoring receiver")
+    (comment 1 "One fixed sideband and audio response; RV3 is sole level control; no sense circuit")
+  )
+  (lib_symbols
+    (symbol "Device:R"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "R"
+        (at 0 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "Device:C"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0.254)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "ARDF80_M4:TLV9001IDBV"
+      (pin_names
+        (offset 0.127)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (symbol "TLV9001IDBV_0_1"
+        (polyline
+          (pts
+            (xy -5.08 5.08)
+            (xy 5.08 0)
+            (xy -5.08 -5.08)
+            (xy -5.08 5.08)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin power_in line
+          (at -2.54 -7.62 90)
+          (length 3.81)
+          (name "V-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at -2.54 7.62 270)
+          (length 3.81)
+          (name "V+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (symbol "TLV9001IDBV_1_1"
+        (pin output line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -7.62 2.54 0)
+          (length 2.54)
+          (name "+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -7.62 -2.54 0)
+          (length 2.54)
+          (name "-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (property "Reference" "U"
+        (at -1.27 6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Value" "TLV9001IDBV"
+        (at -1.27 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+        (at -15.24 -19.05 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv9001.pdf"
+        (at 0 20.32 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Exact M4 part; standard KiCad TLV9061xDBV geometry and pinout; manufacturer verified"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "single opamp rail to rail input output"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "SOT?23*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "Connector:TestPoint"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0.762)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "TP"
+        (at 0 6.858 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "TestPoint"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "test point"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "test point tp"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Pin* Test*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "TestPoint_0_1"
+        (circle
+          (center 0 3.302)
+          (radius 0.762)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "TestPoint_1_1"
+        (pin passive line
+          (at 0 0 90)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "Amplifier_Operational:TS912"
+      (pin_names
+        (offset 0.127)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "ki_locked" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "TS912_1_1"
+        (polyline
+          (pts
+            (xy -5.08 5.08)
+            (xy 5.08 0)
+            (xy -5.08 -5.08)
+            (xy -5.08 5.08)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin output line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -7.62 -2.54 0)
+          (length 2.54)
+          (name "-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -7.62 2.54 0)
+          (length 2.54)
+          (name "+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (symbol "TS912_2_1"
+        (polyline
+          (pts
+            (xy -5.08 5.08)
+            (xy 5.08 0)
+            (xy -5.08 -5.08)
+            (xy -5.08 5.08)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin input line
+          (at -7.62 2.54 0)
+          (length 2.54)
+          (name "+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -7.62 -2.54 0)
+          (length 2.54)
+          (name "-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin output line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (symbol "TS912_3_1"
+        (pin power_in line
+          (at -2.54 -7.62 90)
+          (length 3.81)
+          (name "V-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at -2.54 7.62 270)
+          (length 3.81)
+          (name "V+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (property "Reference" "U"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Value" "TS912"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" "www.st.com/resource/en/datasheet/ts912.pdf"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Dual Rail-to-rail CMOS Operational Amplifier, DIP-8/SOIC-8"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "dual opamp"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "ARDF80_M4:TS922IDT"
+      (pin_names
+        (offset 0.127)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "ki_locked" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "TS922IDT_1_1"
+        (polyline
+          (pts
+            (xy -5.08 5.08)
+            (xy 5.08 0)
+            (xy -5.08 -5.08)
+            (xy -5.08 5.08)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin output line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -7.62 -2.54 0)
+          (length 2.54)
+          (name "-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -7.62 2.54 0)
+          (length 2.54)
+          (name "+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (symbol "TS922IDT_2_1"
+        (polyline
+          (pts
+            (xy -5.08 5.08)
+            (xy 5.08 0)
+            (xy -5.08 -5.08)
+            (xy -5.08 5.08)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (pin input line
+          (at -7.62 2.54 0)
+          (length 2.54)
+          (name "+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -7.62 -2.54 0)
+          (length 2.54)
+          (name "-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin output line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (symbol "TS922IDT_3_1"
+        (pin power_in line
+          (at -2.54 -7.62 90)
+          (length 3.81)
+          (name "V-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at -2.54 7.62 270)
+          (length 3.81)
+          (name "V+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (property "Reference" "U"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Value" "TS922IDT"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" "https://www.st.com/resource/en/datasheet/ts922.pdf"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Exact M4 part; standard KiCad TS912 geometry and pinout; manufacturer verified"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "dual opamp"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "Device:R_Potentiometer_Dual_Separate"
+      (pin_names
+        (offset 1.016)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "RV"
+        (at -4.445 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "R_Potentiometer_Dual_Separate"
+        (at -2.54 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Dual potentiometer, separate units"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Sim.Name" "pot_dual"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Sim.Device" "SUBCKT"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Sim.Pins" "1=r1A 2=wA 3=r0A 4=r1B 5=wB 6=r0B"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Sim.Params" "Rtot=1 wpos=0.4"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "resistor variable"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Potentiometer*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "R_Potentiometer_Dual_Separate_0_1"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 1.143 0)
+            (xy 2.286 0.508)
+            (xy 2.286 -0.508)
+            (xy 1.143 0)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.54 0)
+            (xy 1.524 0)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "R_Potentiometer_Dual_Separate_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 3.81 0 180)
+          (length 1.27)
+          (name "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (symbol "R_Potentiometer_Dual_Separate_2_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 3.81 0 180)
+          (length 1.27)
+          (name "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "Connector_Generic:Conn_01x03"
+      (pin_names
+        (offset 1.016)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "J"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Conn_01x03"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "Conn_01x03_1_1"
+        (rectangle
+          (start -1.27 3.81)
+          (end 1.27 -3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (rectangle
+          (start -1.27 2.667)
+          (end 0 2.413)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (pin passive line
+          (at -5.08 2.54 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "Device:C_Polarized"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0.254)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Value" "C_Polarized"
+        (at 0.635 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Polarized capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "CP_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "C_Polarized_0_1"
+        (rectangle
+          (start -2.286 0.508)
+          (end 2.286 1.016)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -1.778 2.286)
+            (xy -0.762 2.286)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -1.27 2.794)
+            (xy -1.27 1.778)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 2.286 -0.508)
+          (end -2.286 -1.016)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+      )
+      (symbol "C_Polarized_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "Connector_Audio:AudioJack3"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "J"
+        (at 0 8.89 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "AudioJack3"
+        (at 0 6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "audio jack receptacle stereo headphones phones TRS connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Jack*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "AudioJack3_0_1"
+        (rectangle
+          (start -5.08 -5.08)
+          (end -6.35 -2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy -1.905 -2.54)
+            (xy -1.27 -3.175)
+            (xy -0.635 -2.54)
+            (xy -0.635 0)
+            (xy 2.54 0)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 -2.54)
+            (xy 0.635 -3.175)
+            (xy 1.27 -2.54)
+            (xy 2.54 -2.54)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 2.54 3.81)
+          (end -5.08 -5.08)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.54 2.54)
+            (xy -2.54 2.54)
+            (xy -2.54 -2.54)
+            (xy -3.175 -3.175)
+            (xy -3.81 -2.54)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "AudioJack3_1_1"
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "R"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 5.08 2.54 180)
+          (length 2.54)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "S"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 5.08 -2.54 180)
+          (length 2.54)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "T"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+  )
+  (text "M4 / FIXED LOWER-SIDEBAND PHASING + ARDF AUDIO + SERIES HEADPHONES"
+    (at 20.32 15.24 0)
+    (effects
+      (font
+        (size 1.778 1.778)
+      )
+      (justify left top)
+    )
+    (uuid "344337cd-2e0c-5977-8451-3f643a868aed")
+  )
+  (text "Ideal phasing target >=10dB over700..1400Hz including stated R/C corners; first hardware must qualify actual balance.\nONE dual-gang level control RV3 (RF gang on sheet04); CW louder. No volume/sideband/bandwidth switch or M4 alignment."
+    (at 20.32 24.13 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left top)
+    )
+    (uuid "ba59fcfe-060f-5b2b-9a2a-e144fca7615f")
+  )
+  (hierarchical_label "3V0_A"
+    (shape passive)
+    (at 40.64 50.8 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid "92f6040e-ac0e-5385-971a-a6b23eb76bd4")
+  )
+  (wire
+    (pts
+      (xy 40.64 50.8)
+      (xy 48.26 50.8)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "c4478bd4-5ebb-50b5-93a9-d669b5e118df")
+  )
+  (label "3V0_A"
+    (at 48.26 50.8 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "3ac52ad1-e1c5-5c55-a34b-57dddcc8dc15")
+  )
+  (hierarchical_label "BATT_PROT_N"
+    (shape passive)
+    (at 40.64 60.96 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid "9dab7bb0-3e8c-593f-a828-dc0c8c66b4d4")
+  )
+  (wire
+    (pts
+      (xy 40.64 60.96)
+      (xy 48.26 60.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d5e8ccef-9bf3-55d6-bfea-39316af5f217")
+  )
+  (label "BATT_PROT_N"
+    (at 48.26 60.96 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "56e3eaad-95ff-598c-90b0-dfd1b738576d")
+  )
+  (hierarchical_label "I_PRE_P"
+    (shape input)
+    (at 40.64 132.08 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid "b2a85bd5-a8c2-5bf4-888c-0cca59d74523")
+  )
+  (wire
+    (pts
+      (xy 40.64 132.08)
+      (xy 48.26 132.08)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "8aed2b3a-94ce-53b3-9f1d-bc6ffa0f95ab")
+  )
+  (label "I_PRE_P"
+    (at 48.26 132.08 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "beefd5c7-6306-5618-a865-405d1545fbc6")
+  )
+  (hierarchical_label "I_PRE_N"
+    (shape input)
+    (at 40.64 142.24 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid "8a259dfd-604d-5a31-9518-91b54a4fc65b")
+  )
+  (wire
+    (pts
+      (xy 40.64 142.24)
+      (xy 48.26 142.24)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "0c934e9d-cf53-5821-aba3-8ac87e727d99")
+  )
+  (label "I_PRE_N"
+    (at 48.26 142.24 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "4fdc7e06-ce33-5ce4-a9c3-f6ab312da548")
+  )
+  (hierarchical_label "Q_PRE_P"
+    (shape input)
+    (at 40.64 152.4 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid "5efeeae5-eaef-5fe7-8256-587e49046f70")
+  )
+  (wire
+    (pts
+      (xy 40.64 152.4)
+      (xy 48.26 152.4)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "8e2e8ac8-b80c-5ee2-abee-69ab743c073b")
+  )
+  (label "Q_PRE_P"
+    (at 48.26 152.4 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "86821fd0-4009-5890-87ab-701bf43f233f")
+  )
+  (hierarchical_label "Q_PRE_N"
+    (shape input)
+    (at 40.64 162.56 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid "e4f864c7-62ae-5215-9797-b1692d6ac890")
+  )
+  (wire
+    (pts
+      (xy 40.64 162.56)
+      (xy 48.26 162.56)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ea09a479-90e7-562b-aecf-383b6bd35691")
+  )
+  (label "Q_PRE_N"
+    (at 48.26 162.56 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "362d589f-1202-539f-9331-bdc08f94013a")
+  )
+  (text "Independent quiet audio reference"
+    (at 20.32 71.12 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left top)
+    )
+    (uuid "2c03c304-3e9c-53f4-9fc8-5e8a122555f1")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 40.64 88.9 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "13ca1c5e-65c6-5f40-9160-4fa093c2d04e")
+    (property "Reference" "R41"
+      (at 44.45 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "10k"
+      (at 44.45 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 40.64 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 40.64 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 40.64 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 40.64 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-0710KL"
+      (at 40.64 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 40.64 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 40.64 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 40.64 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; 1% midrail divider; NO connection to QSD_VCM"
+      (at 40.64 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "aad46ecd-6a33-56cc-a086-e2dd247ff2a0")
+    )
+    (pin "2"
+      (uuid "9042e5b1-0d5a-562b-a7cc-d7915f878e81")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R41")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 40.64 85.09)
+      (xy 40.64 80.01)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "892008f1-c73e-5acc-b81b-56bde1905d2f")
+  )
+  (label "3V0_A"
+    (at 40.64 80.01 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "7c716964-df79-5ade-84fd-30fb1f7764f2")
+  )
+  (wire
+    (pts
+      (xy 40.64 92.71)
+      (xy 40.64 97.79)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "cc7d5998-680c-58b2-a2c0-ffaa8351edcc")
+  )
+  (label "VREF_DIV"
+    (at 40.64 97.79 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "4ceff503-7e03-5332-a1fc-ecf61641eaa6")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 40.64 111.76 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1536f6e4-6450-53ec-94cf-27d817313348")
+    (property "Reference" "R42"
+      (at 44.45 110.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "10k"
+      (at 44.45 113.03 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 40.64 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 40.64 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 40.64 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 40.64 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-0710KL"
+      (at 40.64 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 40.64 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 40.64 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 40.64 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; 1% midrail divider; NO connection to QSD_VCM"
+      (at 40.64 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "213a5c33-5ebf-557d-8e25-7441b8f9a11d")
+    )
+    (pin "2"
+      (uuid "fd4d7aa7-5b2e-5eea-bcf7-9f445902b0fe")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R42")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 40.64 107.95)
+      (xy 40.64 102.87)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ae80d2b6-5f90-5c7a-92f0-dbb6afb6ab7e")
+  )
+  (label "VREF_DIV"
+    (at 40.64 102.87 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "c8805706-6b55-5343-adfa-6204c0551f15")
+  )
+  (wire
+    (pts
+      (xy 40.64 115.57)
+      (xy 40.64 120.65)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1e304733-c7c2-5c6c-b72a-164ee446b3e3")
+  )
+  (label "BATT_PROT_N"
+    (at 40.64 120.65 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "9c8da793-6f06-5a00-aecc-5402f646956d")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 76.2 90.17 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "38addaf6-8746-5bce-b98a-1121cf377ad3")
+    (property "Reference" "C38"
+      (at 80.01 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "10u"
+      (at 80.01 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 76.2 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM21BR61C106KE15%23"
+      (at 76.2 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 76.2 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Murata"
+      (at 76.2 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "GRM21BR61C106KE15L"
+      (at 76.2 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 76.2 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 76.2 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 76.2 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "X5R, 10%, 16 V; Divider RC; buffer input only, not on buffer output"
+      (at 76.2 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "54767f86-29b1-5509-92c8-15609ddb9d65")
+    )
+    (pin "2"
+      (uuid "cdee22df-bf57-5f5e-aed9-cb0a5bc9df30")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C38")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 76.2 86.36)
+      (xy 76.2 81.28)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "a11892f8-02ad-581e-9f8d-d4dfd29b0abb")
+  )
+  (label "VREF_DIV"
+    (at 76.2 81.28 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "69ec5e20-edd3-51b1-bb92-ff2127d95c7a")
+  )
+  (wire
+    (pts
+      (xy 76.2 93.98)
+      (xy 76.2 99.06)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d1132551-b978-5d36-b639-61bc1539d9af")
+  )
+  (label "BATT_PROT_N"
+    (at 76.2 99.06 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "8f676a7b-bc09-5404-ba41-d86ac274a615")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 76.2 115.57 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a55c5162-36ec-5c3c-878e-bf371224fc3b")
+    (property "Reference" "C39"
+      (at 80.01 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "100n"
+      (at 80.01 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 76.2 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+      (at 76.2 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 76.2 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "KEMET"
+      (at 76.2 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "C0805C104K5RACTU"
+      (at 76.2 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 76.2 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 76.2 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 76.2 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "X7R, 10%, 50 V; Reference RF bypass before buffer"
+      (at 76.2 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "7a65b026-abd3-520f-b650-58d432ad956c")
+    )
+    (pin "2"
+      (uuid "522af193-72a0-5180-ab2f-8c99b2677435")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C39")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 76.2 111.76)
+      (xy 76.2 106.68)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "26ab0e48-983e-5a6d-98b4-290313ed13e2")
+  )
+  (label "VREF_DIV"
+    (at 76.2 106.68 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "022e08ae-98e1-5027-8146-332056423dff")
+  )
+  (wire
+    (pts
+      (xy 76.2 119.38)
+      (xy 76.2 124.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "cfb6fb59-d065-55b4-891f-6ee1e5cef024")
+  )
+  (label "BATT_PROT_N"
+    (at 76.2 124.46 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "9b9d29de-553f-50cd-8596-b975f9c043c0")
+  )
+  (symbol
+    (lib_id "ARDF80_M4:TLV9001IDBV")
+    (at 66.04 187.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5ee69e7f-3d0e-5020-8b39-99b37972774f")
+    (property "Reference" "U11"
+      (at 66.04 179.07 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "TLV9001IDBV"
+      (at 66.04 181.61 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+      (at 66.04 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv9001.pdf"
+      (at 66.04 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Exact M4 part; standard KiCad TLV9061xDBV geometry and pinout; manufacturer verified"
+      (at 66.04 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Texas Instruments"
+      (at 66.04 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "TLV9001IDBVR"
+      (at 66.04 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 66.04 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 66.04 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "ACTIVE"
+      (at 66.04 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "ACTIVE; manufacturer pinout/supply checked. Buffered audio reference"
+      (at 66.04 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "2"
+      (uuid "6751f49f-ad75-500f-970d-469fdaf682f2")
+    )
+    (pin "5"
+      (uuid "db2fe893-a042-5cf9-a713-15df02f99202")
+    )
+    (pin "1"
+      (uuid "61eda302-b219-596c-a89d-f5b761449f19")
+    )
+    (pin "3"
+      (uuid "25ae2dda-8d92-5634-b8ef-6c54aacc51f4")
+    )
+    (pin "4"
+      (uuid "e593fc74-5de5-55c7-b7f2-6f621a0db48b")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "U11")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 58.42 185.42)
+      (xy 53.34 185.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "45a22a0e-e8d4-5f8f-9366-db90984f4c2d")
+  )
+  (label "VREF_DIV"
+    (at 53.34 185.42 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "9f8ad912-ec4f-5ca6-9d33-cf56b7dc1e68")
+  )
+  (wire
+    (pts
+      (xy 58.42 190.5)
+      (xy 53.34 190.5)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "15136188-19cb-5c66-a7e9-cc73dd3dbc80")
+  )
+  (label "VREF_AUDIO"
+    (at 53.34 190.5 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "cb05f4ba-0eb9-55af-939d-eb504874ad9f")
+  )
+  (wire
+    (pts
+      (xy 73.66 187.96)
+      (xy 78.74 187.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "98dc11fb-3aba-546d-bae1-a9e2fab32e06")
+  )
+  (label "VREF_AUDIO"
+    (at 78.74 187.96 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "440395ed-e2d6-575d-bb6f-9a4b3443002a")
+  )
+  (wire
+    (pts
+      (xy 63.5 180.34)
+      (xy 63.5 175.26)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "bde3ca6e-3899-511f-95fa-0645ebdb6bc7")
+  )
+  (label "3V0_A"
+    (at 63.5 175.26 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "f2cf8950-3bbc-510f-8fdb-53163378b4bc")
+  )
+  (wire
+    (pts
+      (xy 63.5 195.58)
+      (xy 63.5 200.66)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "2a649979-cb7f-5022-b606-33c0e07d9a8a")
+  )
+  (label "BATT_PROT_N"
+    (at 63.5 200.66 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "0147ae25-7c8f-5a89-9ade-ccd33df142b4")
+  )
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 76.2 218.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "13d0e5bc-aba4-5ac8-b13b-373e291d2517")
+    (property "Reference" "TP15"
+      (at 80.01 214.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "AUDIO VREF"
+      (at 80.01 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+      (at 76.2 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 76.2 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 76.2 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "PCB"
+      (at 76.2 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "Bare copper test pad"
+      (at 76.2 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 76.2 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 76.2 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 76.2 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "No purchased part; high-Z probe"
+      (at 76.2 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "c54ca18b-65ae-5c70-a656-40cb620f35a9")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "TP15")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 76.2 218.44)
+      (xy 76.2 220.98)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "7bfaeb1f-b99d-509b-b027-e53b00b5c88f")
+  )
+  (label "VREF_AUDIO"
+    (at 76.2 220.98 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "c9163e11-d7c5-5350-bbd0-132acc4f3edc")
+  )
+  (text "1.5V nominal; 5k x10u input bypass (~3.18Hz).\nFollower drives <0.3mA estimated signal load.\nNo large output capacitor / no QSD_VCM loading."
+    (at 20.32 237.49 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left top)
+    )
+    (uuid "b6b5f681-3ce4-5dc9-ac8d-b3ecf1d3532a")
+  )
+  (text "I differential low-pass / R=15.8k C=10n ->1007Hz"
+    (at 109.22 43.17999999999999 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left top)
+    )
+    (uuid "e2a62b8f-be4c-543b-a46f-b8c45880664d")
+  )
+  (symbol
+    (lib_id "Amplifier_Operational:TS912")
+    (at 172.72 83.82 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ad486aab-2c0a-5064-a3bb-9b650dd73ac8")
+    (property "Reference" "U9"
+      (at 172.72 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "TS912IDT"
+      (at 172.72 78.74 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+      (at 172.72 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.st.com/resource/en/datasheet/ts912.pdf"
+      (at 172.72 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Dual Rail-to-rail CMOS Operational Amplifier, DIP-8/SOIC-8"
+      (at 172.72 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "STMicroelectronics"
+      (at 172.72 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "TS912IDT"
+      (at 172.72 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 172.72 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 172.72 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "ACTIVE"
+      (at 172.72 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "ACTIVE; manufacturer pinout/supply checked. Phasing difference amplifiers"
+      (at 172.72 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "fab57ec3-f459-5f79-b0c3-cb3a2c6241fb")
+    )
+    (pin "2"
+      (uuid "e53bdbc0-5d44-5cff-9982-896149234a2e")
+    )
+    (pin "3"
+      (uuid "61e2c3ba-0b6d-5e4a-98bd-6a0fa0496df4")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "U9")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 165.1 81.28)
+      (xy 160.02 81.28)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "773879dd-8564-5d96-ae1d-7606a4dfb571")
+  )
+  (label "I_LP_PLUS"
+    (at 160.02 81.28 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "9bd00851-5843-5d0d-9142-705db8362bba")
+  )
+  (wire
+    (pts
+      (xy 165.1 86.36)
+      (xy 160.02 86.36)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "4cb6bc0a-c76a-5cd0-a9e9-369641c46475")
+  )
+  (label "I_LP_MINUS"
+    (at 160.02 86.36 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "f8e4e110-b4d9-5539-aebe-c47326014eba")
+  )
+  (wire
+    (pts
+      (xy 180.34 83.82)
+      (xy 185.42 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "0cd9a79b-221c-58c0-b9f3-36735be40df8")
+  )
+  (label "I_LP"
+    (at 185.42 83.82 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "2d674ee3-0e1e-50bd-be12-30a3088fc884")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 125.73 96.52 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e0d47f8e-957e-5b7f-81a6-1424bac353a6")
+    (property "Reference" "R43"
+      (at 125.73 91.44 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "15.8k"
+      (at 125.73 93.98 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 125.73 96.52 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 125.73 96.52 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 125.73 96.52 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 125.73 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-0715K8L"
+      (at 125.73 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 125.73 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 125.73 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 125.73 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; 1% differential phase network"
+      (at 125.73 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "290e3e1e-333b-5ba8-b777-5aae40410f26")
+    )
+    (pin "2"
+      (uuid "9534fd13-c2d4-5fd4-99c1-0add1b0c368a")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R43")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 121.92 96.52)
+      (xy 116.84 96.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "07a7ad24-5cff-5eaf-aa14-1c4c22653882")
+  )
+  (label "I_PRE_N"
+    (at 116.84 96.52 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "b3e8c7e8-b493-5c0a-9454-d696bac60270")
+  )
+  (wire
+    (pts
+      (xy 129.54 96.52)
+      (xy 134.62 96.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "a1272749-abf5-5136-b925-9a8de273cc2a")
+  )
+  (label "I_LP_MINUS"
+    (at 134.62 96.52 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "f6bdbe02-645a-57fe-a77d-a8bea7230a3e")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 125.73 71.11999999999999 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "90719fb3-87f6-5798-8b29-b0f8bb84b4d7")
+    (property "Reference" "R45"
+      (at 125.73 66.04 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "15.8k"
+      (at 125.73 68.58 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 125.73 71.12 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 125.73 71.12 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 125.73 71.12 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 125.73 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-0715K8L"
+      (at 125.73 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 125.73 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 125.73 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 125.73 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; 1% differential phase network"
+      (at 125.73 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "9d2f2d48-1e83-5f73-b824-28891cd4e402")
+    )
+    (pin "2"
+      (uuid "8daf17e4-5230-55fe-9e96-9723e4535d7f")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R45")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 121.92 71.12)
+      (xy 116.84 71.12)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "0e58201c-94c0-5c12-9eb4-01d785b09eb4")
+  )
+  (label "I_PRE_P"
+    (at 116.84 71.12 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "653eb996-e9a8-5dde-a285-dbf310f2859f")
+  )
+  (wire
+    (pts
+      (xy 129.54 71.12)
+      (xy 134.62 71.12)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f68bdca4-badd-5816-8ae4-1956dda75798")
+  )
+  (label "I_LP_PLUS"
+    (at 134.62 71.12 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "5fdcbab8-e328-55cf-a600-0512e663bcf9")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 172.72 55.879999999999995 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2773b328-8712-5acc-b80d-6aa86fe3b25f")
+    (property "Reference" "R44"
+      (at 172.72 50.8 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "15.8k"
+      (at 172.72 53.34 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 172.72 55.88 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 172.72 55.88 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 172.72 55.88 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 172.72 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-0715K8L"
+      (at 172.72 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 172.72 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 172.72 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 172.72 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; 1% feedback; unity difference gain"
+      (at 172.72 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "e865b4f7-fde1-54e6-8aa9-8f11f9b5dc5a")
+    )
+    (pin "2"
+      (uuid "9c7344c4-21a0-5a20-816e-be18a63f93f1")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R44")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 168.91 55.88)
+      (xy 163.83 55.88)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f8d731dc-63dd-5c2d-8565-a578da25de82")
+  )
+  (label "I_LP_MINUS"
+    (at 163.83 55.88 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "bb316bcd-3225-5a2d-b0b3-f593a2e5f77b")
+  )
+  (wire
+    (pts
+      (xy 176.53 55.88)
+      (xy 181.61 55.88)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "b2079b16-b0ac-5eb7-8c78-0909043f917e")
+  )
+  (label "I_LP"
+    (at 181.61 55.88 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "c644eb51-dbbc-542e-a37f-adc91bb93657")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 208.28 96.52 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1be07f26-3c4a-5cd5-ba50-fbb9c3dd1f90")
+    (property "Reference" "R46"
+      (at 212.09 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "15.8k"
+      (at 212.09 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 208.28 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 208.28 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 208.28 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 208.28 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-0715K8L"
+      (at 208.28 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 208.28 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 208.28 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 208.28 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; Matched noninverting reference arm"
+      (at 208.28 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "62066e92-ad13-57c8-a4dd-e17056a7ccc1")
+    )
+    (pin "2"
+      (uuid "d85270fa-4fba-5d5a-a06f-05f050ccad36")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R46")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 208.28 92.71)
+      (xy 208.28 87.63)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "b1542cd3-6512-53db-8fca-c405a08034f5")
+  )
+  (label "I_LP_PLUS"
+    (at 208.28 87.63 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "0a1227ba-51f1-5113-aec7-ffba03ec9607")
+  )
+  (wire
+    (pts
+      (xy 208.28 100.33)
+      (xy 208.28 105.41)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "90536df1-2cd5-5c5b-89a6-b1565d9e80c1")
+  )
+  (label "VREF_AUDIO"
+    (at 208.28 105.41 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "a2b905b5-1213-5e34-aa5b-c5a4fdb6d670")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 172.72 68.58 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4a1f9d07-a251-5926-aac8-f87b5af8760b")
+    (property "Reference" "C40"
+      (at 172.72 63.5 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "10n"
+      (at 172.72 66.04 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 172.72 68.58 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1003_C0G_SMD.pdf"
+      (at 172.72 68.58 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 172.72 68.58 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "KEMET"
+      (at 172.72 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "C0805C103G5GACTU"
+      (at 172.72 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 172.72 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 172.72 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 172.72 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "C0G/NP0, 2%, 50 V; LP feedback capacitor matched with C41"
+      (at 172.72 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "f25466fd-d209-57a5-b758-d1f55db03481")
+    )
+    (pin "2"
+      (uuid "30ea846b-a1d7-509d-b820-2ad1d7cc44b0")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C40")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 168.91 68.58)
+      (xy 163.83 68.58)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "5b2cac60-afac-5d88-b143-c8ab2177fa2d")
+  )
+  (label "I_LP_MINUS"
+    (at 163.83 68.58 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "4a810b38-506b-5506-b781-1a3327814f81")
+  )
+  (wire
+    (pts
+      (xy 176.53 68.58)
+      (xy 181.61 68.58)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "35bf2524-eb59-50cf-b6d5-358a0af8a29c")
+  )
+  (label "I_LP"
+    (at 181.61 68.58 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "1363f161-7943-5dd8-a1ff-1c3e14793163")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 237.49 96.52 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5628a338-2892-5ee4-9817-9eb065269a40")
+    (property "Reference" "C41"
+      (at 241.3 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "10n"
+      (at 241.3 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 237.49 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1003_C0G_SMD.pdf"
+      (at 237.49 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 237.49 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "KEMET"
+      (at 237.49 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "C0805C103G5GACTU"
+      (at 237.49 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 237.49 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 237.49 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 237.49 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "C0G/NP0, 2%, 50 V; LP reference-arm capacitor matched with C40"
+      (at 237.49 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "0fe50979-52f0-52ee-bd33-c53c3bf4b6e7")
+    )
+    (pin "2"
+      (uuid "50113893-48d2-5722-be44-77a7c8633077")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C41")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 237.49 92.71)
+      (xy 237.49 87.63)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "a60019f8-7c6f-512c-9692-58780141b955")
+  )
+  (label "I_LP_PLUS"
+    (at 237.49 87.63 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "2fd0c13a-71bd-5e56-b968-0f4b25f61169")
+  )
+  (wire
+    (pts
+      (xy 237.49 100.33)
+      (xy 237.49 105.41)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "881ead23-b163-5147-96ce-c324250977d3")
+  )
+  (label "VREF_AUDIO"
+    (at 237.49 105.41 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "288e36e3-846f-5eeb-b50b-b5eac75851b3")
+  )
+  (text "Q differential high-pass / R=15.8k C=10n ->1007Hz"
+    (at 109.22 144.77999999999997 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left top)
+    )
+    (uuid "04258859-5de8-52cc-8dbd-d39763249eb9")
+  )
+  (symbol
+    (lib_id "Amplifier_Operational:TS912")
+    (at 172.72 185.42 0)
+    (unit 2)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b733a57b-157f-5e74-b7ea-fa9a070d56fa")
+    (property "Reference" "U9"
+      (at 172.72 177.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "TS912IDT"
+      (at 172.72 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+      (at 172.72 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.st.com/resource/en/datasheet/ts912.pdf"
+      (at 172.72 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Dual Rail-to-rail CMOS Operational Amplifier, DIP-8/SOIC-8"
+      (at 172.72 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "STMicroelectronics"
+      (at 172.72 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "TS912IDT"
+      (at 172.72 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 172.72 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 172.72 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "ACTIVE"
+      (at 172.72 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "ACTIVE; manufacturer pinout/supply checked. Phasing difference amplifiers"
+      (at 172.72 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "5"
+      (uuid "579844cc-7874-566a-bb47-a803b2e14fd3")
+    )
+    (pin "6"
+      (uuid "c7f2e08d-b8a4-58e9-8cdc-b38935f0f592")
+    )
+    (pin "7"
+      (uuid "3ced5c4f-773c-51b6-b4c1-5bb0654dff5b")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "U9")
+          (unit 2)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 165.1 182.88)
+      (xy 160.02 182.88)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1bcaec5a-d6a7-5f1d-a40d-3585e44c926a")
+  )
+  (label "Q_HP_PLUS"
+    (at 160.02 182.88 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "8556f41b-8484-5553-b823-884a82ce3edf")
+  )
+  (wire
+    (pts
+      (xy 165.1 187.96)
+      (xy 160.02 187.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "504023ce-359e-5b3f-b25e-a61a73b9f4a6")
+  )
+  (label "Q_HP_MINUS"
+    (at 160.02 187.96 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "f4aeec7d-95d5-540a-a123-e4768dbcaa15")
+  )
+  (wire
+    (pts
+      (xy 180.34 185.42)
+      (xy 185.42 185.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "af1e67a4-9d8e-57b4-848f-e86d536e5ff9")
+  )
+  (label "Q_HP"
+    (at 185.42 185.42 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "25d23a48-3c9d-5fb3-b3a0-31fb1533bfc0")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 123.19 198.11999999999998 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ba9c2c34-7ec0-5923-91bb-82865c070599")
+    (property "Reference" "C42"
+      (at 123.19 193.04 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "10n"
+      (at 123.19 195.58 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 123.19 198.12 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1003_C0G_SMD.pdf"
+      (at 123.19 198.12 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 123.19 198.12 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "KEMET"
+      (at 123.19 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "C0805C103G5GACTU"
+      (at 123.19 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 123.19 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 123.19 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 123.19 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "C0G/NP0, 2%, 50 V; Phasing series C0G; both paths matched"
+      (at 123.19 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "dd025187-5324-5cca-966d-21cfcfaba86c")
+    )
+    (pin "2"
+      (uuid "349f612e-36b1-59a4-a82c-ebb198088de3")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C42")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 119.38 198.12)
+      (xy 114.3 198.12)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "af9706be-92f0-5b6b-8c50-a7ecd57c89d2")
+  )
+  (label "Q_PRE_N"
+    (at 114.3 198.12 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "86d473f5-4d69-5c8d-a979-551aa7e3952a")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 157.48 198.11999999999998 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "cb11465a-8315-5f18-b1fb-07f56246d08a")
+    (property "Reference" "R47"
+      (at 157.48 193.04 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "15.8k"
+      (at 157.48 195.58 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 157.48 198.12 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 157.48 198.12 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 157.48 198.12 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 157.48 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-0715K8L"
+      (at 157.48 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 157.48 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 157.48 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 157.48 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; 1% differential phase network"
+      (at 157.48 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "c16654c3-4a3a-5600-916a-f5af847ff667")
+    )
+    (pin "2"
+      (uuid "02f997ac-b6cc-5bb7-9247-e5508716a81e")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R47")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 127.0 198.12)
+      (xy 153.67 198.12)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "755f08bb-44d7-5150-8ddb-6377cd22be48")
+  )
+  (label "Q_HP_AC_N"
+    (at 139.7 198.11999999999998 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "863404f2-ea1c-57ab-8b49-6cd4603f0fba")
+  )
+  (wire
+    (pts
+      (xy 161.29 198.12)
+      (xy 166.37 198.12)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e8a742b8-5a1e-5662-82b6-67b01b8b6ddb")
+  )
+  (label "Q_HP_MINUS"
+    (at 166.37 198.12 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "378fa405-f0e7-52b7-8c8e-87933169d150")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 123.19 172.72 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "674b543e-7053-57f6-956e-3b1ed0c83be4")
+    (property "Reference" "C43"
+      (at 123.19 167.64 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "10n"
+      (at 123.19 170.18 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 123.19 172.72 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1003_C0G_SMD.pdf"
+      (at 123.19 172.72 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 123.19 172.72 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "KEMET"
+      (at 123.19 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "C0805C103G5GACTU"
+      (at 123.19 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 123.19 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 123.19 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 123.19 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "C0G/NP0, 2%, 50 V; Phasing series C0G; both paths matched"
+      (at 123.19 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "96f9b235-edcc-5888-b6d8-a4343d32d790")
+    )
+    (pin "2"
+      (uuid "33a4d95c-b8eb-5112-bfce-8eef8f495eca")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C43")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 119.38 172.72)
+      (xy 114.3 172.72)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "99296343-5aa1-5212-8f66-9bfdb4d21207")
+  )
+  (label "Q_PRE_P"
+    (at 114.3 172.72 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "f1c05789-9ebe-5acc-bd5b-fb4536a41d75")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 157.48 172.72 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "762523d6-7e9d-5454-97a3-d4bbdb42dabd")
+    (property "Reference" "R49"
+      (at 157.48 167.64 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "15.8k"
+      (at 157.48 170.18 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 157.48 172.72 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 157.48 172.72 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 157.48 172.72 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 157.48 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-0715K8L"
+      (at 157.48 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 157.48 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 157.48 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 157.48 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; 1% differential phase network"
+      (at 157.48 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "0a800a8f-9e9c-5a23-8374-6d7ad6f786a4")
+    )
+    (pin "2"
+      (uuid "4c701ac3-a200-5659-89c1-3e02ff485e99")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R49")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 127.0 172.72)
+      (xy 153.67 172.72)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d7830054-785d-5852-b8bc-9ea1411ee68b")
+  )
+  (label "Q_HP_AC_P"
+    (at 139.7 172.72 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "ac4998e6-c6ef-5947-9d12-2b1634198ad3")
+  )
+  (wire
+    (pts
+      (xy 161.29 172.72)
+      (xy 166.37 172.72)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "60071b1b-860d-540f-a180-6fbcf4fc1a03")
+  )
+  (label "Q_HP_PLUS"
+    (at 166.37 172.72 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "b8c9bcc3-be21-580b-8fa5-caf5b6f8ec0f")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 172.72 157.48 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "40048dd9-492e-5595-ac70-c5173d196c2c")
+    (property "Reference" "R48"
+      (at 172.72 152.4 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "15.8k"
+      (at 172.72 154.94 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 172.72 157.48 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 172.72 157.48 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 172.72 157.48 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 172.72 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-0715K8L"
+      (at 172.72 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 172.72 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 172.72 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 172.72 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; 1% feedback; unity difference gain"
+      (at 172.72 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "1b182934-7bc1-5ab6-9507-91f6fe6ded80")
+    )
+    (pin "2"
+      (uuid "044ecb5e-5e69-5951-9786-ade8a44b8eed")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R48")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 168.91 157.48)
+      (xy 163.83 157.48)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ee37b613-2da1-5988-9ca6-815802b4808d")
+  )
+  (label "Q_HP_MINUS"
+    (at 163.83 157.48 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "692c9ecd-7191-5c17-9ffd-9ec9fba83f20")
+  )
+  (wire
+    (pts
+      (xy 176.53 157.48)
+      (xy 181.61 157.48)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "aeecc334-c7f2-5433-80f7-0344fe2546e7")
+  )
+  (label "Q_HP"
+    (at 181.61 157.48 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "43be8b23-c26e-5a90-9282-c793a52c45ca")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 208.28 198.11999999999998 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "05319083-8edd-5028-9e5d-ac1c116e81f2")
+    (property "Reference" "R50"
+      (at 212.09 196.85 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "15.8k"
+      (at 212.09 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 208.28 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 208.28 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 208.28 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 208.28 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-0715K8L"
+      (at 208.28 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 208.28 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 208.28 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 208.28 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; Matched noninverting reference arm"
+      (at 208.28 198.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "62937478-660e-5cea-8a36-5cd5f039a8ea")
+    )
+    (pin "2"
+      (uuid "87ba9df2-e23f-545e-9c78-5c8b6df97d16")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R50")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 208.28 194.31)
+      (xy 208.28 189.23)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "bf365f7e-60ed-5e2e-a004-759431987fc3")
+  )
+  (label "Q_HP_PLUS"
+    (at 208.28 189.23 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "509d4c5e-99a4-54d4-b75f-546ad984d993")
+  )
+  (wire
+    (pts
+      (xy 208.28 201.93)
+      (xy 208.28 207.01)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "353ac798-9a0b-542e-b052-42488a69fb2d")
+  )
+  (label "VREF_AUDIO"
+    (at 208.28 207.01 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "ce4e3cdc-bf14-5f9c-b65e-d9f71ca270b6")
+  )
+  (text "Complementary LP/HP phase difference90deg; amplitude ratio f/1007Hz.\nPositive sum selects RF BELOW LO for M2 sampling order. Swap Q +/- for opposite sideband.\nC40..43 C0G2%; R43..50 1%; gain/weights0.1%. No trimmer or extra knob."
+    (at 109.22 237.49 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left top)
+    )
+    (uuid "8e917fc2-252b-5e03-8ead-bfffbf226c71")
+  )
+  (symbol
+    (lib_id "Amplifier_Operational:TS912")
+    (at 222.25 160.02 0)
+    (unit 3)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d8bdd872-413c-5603-9234-97debead0b0d")
+    (property "Reference" "U9"
+      (at 227.33 157.48000000000002 0)
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "TS912IDT"
+      (at 227.33 160.02 0)
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+      (at 222.25 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.st.com/resource/en/datasheet/ts912.pdf"
+      (at 222.25 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Dual Rail-to-rail CMOS Operational Amplifier, DIP-8/SOIC-8"
+      (at 222.25 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "STMicroelectronics"
+      (at 222.25 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "TS912IDT"
+      (at 222.25 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 222.25 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 222.25 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "ACTIVE"
+      (at 222.25 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "ACTIVE; manufacturer pinout/supply checked. Phasing difference amplifiers"
+      (at 222.25 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "4"
+      (uuid "b6f1ce2a-ef37-5b69-b089-e4afd97fe139")
+    )
+    (pin "8"
+      (uuid "9ccab2b2-841c-5d38-bd81-69b52d9fde04")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "U9")
+          (unit 3)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 219.71 152.4)
+      (xy 219.71 147.32)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d6f45158-7654-5aa8-ad07-c361028ab25f")
+  )
+  (label "3V0_A"
+    (at 219.71 147.32 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "ecb2d207-fc35-59fc-b990-e691e8da3df8")
+  )
+  (wire
+    (pts
+      (xy 219.71 167.64)
+      (xy 219.71 172.72)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "b2aa44f1-d528-5805-a430-97b17d83544b")
+  )
+  (label "BATT_PROT_N"
+    (at 219.71 172.72 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "75890dbe-b70f-5dd6-842a-ca67b612f549")
+  )
+  (text "Sum / fixed low-pass"
+    (at 269.24 43.18 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left top)
+    )
+    (uuid "e87afb84-9afb-5865-a873-778eeb3c59a3")
+  )
+  (symbol
+    (lib_id "ARDF80_M4:TS922IDT")
+    (at 312.42 88.9 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "90ffc380-2fae-5845-ae39-c07d6cb3dd8a")
+    (property "Reference" "U10"
+      (at 312.42 81.28 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "TS922IDT"
+      (at 312.42 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+      (at 312.42 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.st.com/resource/en/datasheet/ts922.pdf"
+      (at 312.42 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Exact M4 part; standard KiCad TS912 geometry and pinout; manufacturer verified"
+      (at 312.42 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "STMicroelectronics"
+      (at 312.42 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "TS922IDT"
+      (at 312.42 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 312.42 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 312.42 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "ACTIVE"
+      (at 312.42 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "ACTIVE; manufacturer pinout/supply checked. Audio summer / high-current headphone driver"
+      (at 312.42 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "2611a067-eb23-5694-803e-593f8e5f7f19")
+    )
+    (pin "2"
+      (uuid "e3d0157c-31de-5f07-beec-1408c0ed059c")
+    )
+    (pin "3"
+      (uuid "9e006cbe-5a3a-5a16-8820-f59269352dcf")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "U10")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 304.8 86.36)
+      (xy 299.72 86.36)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "5ff1e4c0-7e59-549b-a310-52ef80a64545")
+  )
+  (label "VREF_AUDIO"
+    (at 299.72 86.36 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "a770dde7-4d27-5f39-96d1-9c225a92ba1f")
+  )
+  (wire
+    (pts
+      (xy 304.8 91.44)
+      (xy 299.72 91.44)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "9698e65b-23bb-5421-9938-da82776e4017")
+  )
+  (label "SUM_FB"
+    (at 299.72 91.44 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "f6e09502-a04e-5e38-917f-becf638ee198")
+  )
+  (wire
+    (pts
+      (xy 320.04 88.9)
+      (xy 325.12 88.9)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "729f1c5f-41f2-5d6f-896b-73cf7fb85d32")
+  )
+  (label "AUDIO_SUM"
+    (at 325.12 88.9 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "299cb20b-1118-5461-8629-e6ce57e44536")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 274.32 68.58 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e2cd783d-6b6c-5537-9819-a821e615c34c")
+    (property "Reference" "R51"
+      (at 274.32 63.5 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "10k"
+      (at 274.32 66.04 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 274.32 68.58 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L"
+      (at 274.32 68.58 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 274.32 68.58 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 274.32 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RT0805BRD0710KL"
+      (at 274.32 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 274.32 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 274.32 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 274.32 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "0.1%, thin film, 0.125 W; Equal phasing summing weights"
+      (at 274.32 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "3e2d55fc-0f15-5959-a684-9bd522ce703a")
+    )
+    (pin "2"
+      (uuid "9dfae46c-64a7-5bce-880c-6d0ae9423e0a")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R51")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 270.51 68.58)
+      (xy 265.43 68.58)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "50a298b4-ae69-52c1-a445-b7331ac7307c")
+  )
+  (label "I_LP"
+    (at 265.43 68.58 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "93830c55-0fe1-55ec-8faa-a7374945bfca")
+  )
+  (wire
+    (pts
+      (xy 278.13 68.58)
+      (xy 283.21 68.58)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "2c72108b-f251-56c7-a61e-0939cf38a130")
+  )
+  (label "SUM_FB"
+    (at 283.21 68.58 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "3a526c3d-960d-5969-b249-323de1b53b74")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 274.32 106.68 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7da9721b-007f-502b-8ec8-94e7f1b5edfd")
+    (property "Reference" "R52"
+      (at 274.32 101.6 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "10k"
+      (at 274.32 104.14 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 274.32 106.68 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L"
+      (at 274.32 106.68 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 274.32 106.68 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 274.32 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RT0805BRD0710KL"
+      (at 274.32 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 274.32 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 274.32 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 274.32 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "0.1%, thin film, 0.125 W; Equal phasing summing weights"
+      (at 274.32 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "91f668b1-2c59-5b1b-90ef-557153075450")
+    )
+    (pin "2"
+      (uuid "fe2552c2-7687-587a-b710-6bc96087dd43")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R52")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 270.51 106.68)
+      (xy 265.43 106.68)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "69c4250a-e0ca-5516-9ada-7ab344ba7ea1")
+  )
+  (label "Q_HP"
+    (at 265.43 106.68 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "df184e33-f13f-50bf-9a7d-724c7dda43a3")
+  )
+  (wire
+    (pts
+      (xy 278.13 106.68)
+      (xy 283.21 106.68)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "2e790afa-365f-59b0-8aa2-42daa171730a")
+  )
+  (label "SUM_FB"
+    (at 283.21 106.68 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "f53717eb-b2e7-5931-9589-5e8d92bf0b66")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 320.04 55.88 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7b15b626-b913-50fe-a592-86d40080ad69")
+    (property "Reference" "R53"
+      (at 320.04 50.8 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "47k"
+      (at 320.04 53.34 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 320.04 55.88 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 320.04 55.88 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 320.04 55.88 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 320.04 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-0747KL"
+      (at 320.04 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 320.04 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 320.04 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 320.04 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; Summer gain4.7 per branch; low gain before AF attenuation"
+      (at 320.04 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "5321703f-810c-59cd-aff2-94585d148033")
+    )
+    (pin "2"
+      (uuid "8105f872-93e6-52ba-91da-b0c36bf34eb8")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R53")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 316.23 55.88)
+      (xy 311.15 55.88)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "9fc93994-9eaa-528f-ab9a-34ecf871aa78")
+  )
+  (label "SUM_FB"
+    (at 311.15 55.88 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "88bd5838-4407-5382-a86c-5eb3e716edfa")
+  )
+  (wire
+    (pts
+      (xy 323.85 55.88)
+      (xy 328.93 55.88)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "8ef94e60-d3dd-52c3-99e3-d505619dc681")
+  )
+  (label "AUDIO_SUM"
+    (at 328.93 55.88 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "1c19919f-cef6-5eee-b573-0407b98cc823")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 320.04 119.38 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "0a9e7162-56b5-5cfe-8f53-0ca3c0d50e40")
+    (property "Reference" "C44"
+      (at 320.04 114.3 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "1.8n"
+      (at 320.04 116.84 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 320.04 119.38 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1003_C0G_SMD.pdf"
+      (at 320.04 119.38 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 320.04 119.38 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "KEMET"
+      (at 320.04 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "C0805C182G5GACTU"
+      (at 320.04 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 320.04 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 320.04 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 320.04 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "C0G/NP0, 2%, 50 V; Fixed 1881Hz summer LP; C0G2%"
+      (at 320.04 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "ee95fbcc-16af-56ec-a02e-151ef43b5150")
+    )
+    (pin "2"
+      (uuid "ba3c7ee5-76fc-5e48-93f7-2ab7f5f6787f")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C44")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 316.23 119.38)
+      (xy 311.15 119.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "efaad0e4-9fb6-5150-8593-7f61399e65c6")
+  )
+  (label "SUM_FB"
+    (at 311.15 119.38 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "0ff24e3f-aad2-5332-a376-5370e5f42c25")
+  )
+  (wire
+    (pts
+      (xy 323.85 119.38)
+      (xy 328.93 119.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "a703f89c-5e08-59e8-b88b-2c96d7e18b7b")
+  )
+  (label "AUDIO_SUM"
+    (at 328.93 119.38 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "c8de42ee-8ea4-5838-9f05-4a16e02e690d")
+  )
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 365.76 71.12 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "484c1250-3f30-5bf5-b465-beef16583a05")
+    (property "Reference" "TP16"
+      (at 369.57 67.31 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "SUM"
+      (at 369.57 69.85 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+      (at 365.76 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 365.76 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 365.76 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "PCB"
+      (at 365.76 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "Bare copper test pad"
+      (at 365.76 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 365.76 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 365.76 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 365.76 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "No purchased part; high-Z probe"
+      (at 365.76 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "df3b3f42-af61-5c5f-9563-14373ea0e219")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "TP16")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 365.76 71.12)
+      (xy 365.76 73.66)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "75d7bb06-ac64-58e1-bf0c-3c28ec0fea88")
+  )
+  (label "AUDIO_SUM"
+    (at 365.76 73.66 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "ec2bba7f-d135-5f34-a938-b318185f42d4")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 271.78 144.78 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c7fa5109-3eb1-5c44-9a21-c8dac8a513e1")
+    (property "Reference" "C45"
+      (at 271.78 139.7 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "47n"
+      (at 271.78 142.24 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 271.78 144.78 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+      (at 271.78 144.78 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 271.78 144.78 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "KEMET"
+      (at 271.78 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "C0805C473K5RACTU"
+      (at 271.78 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 271.78 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 271.78 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 271.78 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "X7R, 10%, 50 V; near-zero DC across audio coupling part; HP with audio10k track ~339Hz; removes upstream DC offsets"
+      (at 271.78 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "be069728-ce4c-54d1-af4b-7919353a3fc9")
+    )
+    (pin "2"
+      (uuid "cd153fe0-2ac6-543c-9c3f-d6849243f8c5")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C45")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 267.97 144.78)
+      (xy 262.89 144.78)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "718075a8-2a49-528f-a83f-6b75e95030ae")
+  )
+  (label "AUDIO_SUM"
+    (at 262.89 144.78 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "90c7ce18-c413-5f4d-8666-21c986f56a17")
+  )
+  (wire
+    (pts
+      (xy 275.59 144.78)
+      (xy 280.67 144.78)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "579f2614-be68-55d8-92e0-545550f6b3c2")
+  )
+  (label "AF_HP"
+    (at 280.67 144.78 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "835bc699-6d16-5ded-bfdf-38aca6b96236")
+  )
+  (symbol
+    (lib_id "Device:R_Potentiometer_Dual_Separate")
+    (at 307.34 163.83 180)
+    (unit 2)
+    (in_bom yes)
+    (on_board no)
+    (dnp no)
+    (uuid "d43c5eb5-60d2-5d65-a1d3-ff2dda8bd0d3")
+    (property "Reference" "RV3"
+      (at 320.03999999999996 161.29000000000002 0)
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "2x10k A2"
+      (at 320.03999999999996 163.83 0)
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" ""
+      (at 307.34 163.83 180)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/PDB18.pdf"
+      (at 307.34 163.83 180)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Dual potentiometer, separate units"
+      (at 307.34 163.83 180)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Bourns"
+      (at 307.34 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "PDB182-K420K-103A2"
+      (at 307.34 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" "DigiKey PDB182-K420K-103A2-ND; Mouser 652-PDB182K420K103A2"
+      (at 307.34 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 307.34 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 307.34 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "ONE external dual-gang 10k A2 (10%-midpoint) attenuation knob; CW louder. A:1=RF_N,2=RX_ATT_P,3=RF_P via J6. B:4=VREF_AUDIO,5=AF_LEVEL,6=AF_HP via J8. 20% track, 1% max residual. Keep RF harness very short. No mechanical mounting defined"
+      (at 307.34 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "4"
+      (uuid "ef5b6f05-1c1e-5a55-beb3-020aa46c94d4")
+    )
+    (pin "5"
+      (uuid "e7fb94b4-d6eb-5210-aea9-29fea560bc11")
+    )
+    (pin "6"
+      (uuid "24ff7423-ad98-5edb-8ab9-81b99f8702f8")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "RV3")
+          (unit 2)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 307.34 167.64)
+      (xy 307.34 172.72)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "04ce09fa-ec63-5984-ab12-9970b1a67e81")
+  )
+  (label "VREF_AUDIO"
+    (at 307.34 172.72 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "af066547-c449-529c-831a-0e19d36db0b6")
+  )
+  (wire
+    (pts
+      (xy 303.53 163.83)
+      (xy 298.45 163.83)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f8f0f468-efbf-51d4-8f80-d3e00684d16e")
+  )
+  (label "AF_LEVEL"
+    (at 298.45 163.83 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "6bfa0a88-fb29-59e5-9b61-9adbba636a5c")
+  )
+  (wire
+    (pts
+      (xy 307.34 160.02)
+      (xy 307.34 154.94)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "be134cd2-e4f7-5693-a1b6-54c092748621")
+  )
+  (label "AF_HP"
+    (at 307.34 154.94 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "16d03676-663c-5e28-8bdc-73381d1c9391")
+  )
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x03")
+    (at 375.92 142.24 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e56826d7-a40a-5614-ae00-b998569f0426")
+    (property "Reference" "J8"
+      (at 375.92 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "J8 / ATTEN AF"
+      (at 375.92 137.16 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+      (at 375.92 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.harwin.com/products/M20-9990346"
+      (at 375.92 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 375.92 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Harwin"
+      (at 375.92 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "M20-9990346"
+      (at 375.92 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 375.92 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 375.92 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 375.92 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "Audio gang RV3B: pins1/2/3 map pot4/5/6 CCW/wiper/CW; same shaft as RF gang through J6; NO extra volume control"
+      (at 375.92 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "cd565ce2-e304-5acd-920c-6816e49941a5")
+    )
+    (pin "2"
+      (uuid "103115a0-7981-5f3b-8270-69b53fcd17b9")
+    )
+    (pin "3"
+      (uuid "48f0d0c1-91b6-535d-aaf4-d653f6311e4e")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "J8")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 370.84 139.7)
+      (xy 363.22 139.7)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "09957c0c-a926-5cb4-9126-5dbc997d5e50")
+  )
+  (label "VREF_AUDIO"
+    (at 363.22 139.7 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "a98ccb54-fede-5929-8aa1-2718fbd057a8")
+  )
+  (wire
+    (pts
+      (xy 370.84 142.24)
+      (xy 363.22 142.24)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "cdf28757-35af-5de7-9e89-374c749489ba")
+  )
+  (label "AF_LEVEL"
+    (at 363.22 142.24 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "e8117269-ace9-5f8a-af42-0ed5f2599885")
+  )
+  (wire
+    (pts
+      (xy 370.84 144.78)
+      (xy 363.22 144.78)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e2c5e98f-9c3d-5ae8-93de-b473687927df")
+  )
+  (label "AF_HP"
+    (at 363.22 144.78 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "aa219078-75dc-568a-b3b5-e472e74d5821")
+  )
+  (text "AF track10k / A2; source HP ~339Hz independent of wiper position.\nRV3 shown twice is ONE physical dual-gang control (board-excluded)."
+    (at 269.24 183.515 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left top)
+    )
+    (uuid "7ce425d6-f2b5-5cec-b207-670ae026e262")
+  )
+  (text "AC headphone drive / fixed gain51"
+    (at 269.24 199.39 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left top)
+    )
+    (uuid "1c493e6b-eff8-54ef-93f7-1f800849eda8")
+  )
+  (symbol
+    (lib_id "ARDF80_M4:TS922IDT")
+    (at 312.42 232.41 0)
+    (unit 2)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "36781525-8d9e-5024-b7c9-f31c71cc6016")
+    (property "Reference" "U10"
+      (at 312.42 224.79 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "TS922IDT"
+      (at 312.42 227.33 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+      (at 312.42 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.st.com/resource/en/datasheet/ts922.pdf"
+      (at 312.42 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Exact M4 part; standard KiCad TS912 geometry and pinout; manufacturer verified"
+      (at 312.42 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "STMicroelectronics"
+      (at 312.42 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "TS922IDT"
+      (at 312.42 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 312.42 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 312.42 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "ACTIVE"
+      (at 312.42 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "ACTIVE; manufacturer pinout/supply checked. Audio summer / high-current headphone driver"
+      (at 312.42 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "5"
+      (uuid "0f2bd765-9992-57ea-87ef-50cd61ebf72e")
+    )
+    (pin "6"
+      (uuid "339dee50-df39-5eca-8589-bcb19a47a771")
+    )
+    (pin "7"
+      (uuid "6e88f770-f548-5916-ba70-2b3f1f1d4bd8")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "U10")
+          (unit 2)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 304.8 229.87)
+      (xy 299.72 229.87)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "12423160-0c12-5dc9-a029-209b3da17402")
+  )
+  (label "AF_LEVEL"
+    (at 299.72 229.87 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "7e267d9d-4887-510d-9ac6-81bb4b1c41c2")
+  )
+  (wire
+    (pts
+      (xy 304.8 234.95)
+      (xy 299.72 234.95)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "9a080d17-a0e9-52f1-945d-8718f7c018d6")
+  )
+  (label "HP_FB"
+    (at 299.72 234.95 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "11578376-f255-5aa1-a63c-7c366dde78dc")
+  )
+  (wire
+    (pts
+      (xy 320.04 232.41)
+      (xy 325.12 232.41)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "c3a306fc-1e97-5422-b76b-411bb10abd15")
+  )
+  (label "HP_DRIVER"
+    (at 325.12 232.41 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "14e2e66b-f718-5ba1-b65a-6066bf6a8362")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 307.34 212.09 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1bc558d7-7fc2-53db-8dbb-13f39e9769f8")
+    (property "Reference" "R54"
+      (at 307.34 207.01 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100k"
+      (at 307.34 209.55 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 307.34 212.09 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 307.34 212.09 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 307.34 212.09 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 307.34 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-07100KL"
+      (at 307.34 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 307.34 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 307.34 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 307.34 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; AC headphone gain; feedback before isolation resistor"
+      (at 307.34 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "4a295366-987c-51aa-87f7-af37556c9a7f")
+    )
+    (pin "2"
+      (uuid "e66cc0a2-c2a4-5279-a911-5b78b11bbf1e")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R54")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 303.53 212.09)
+      (xy 298.45 212.09)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "b90b5e9f-1d95-5df6-9c2a-ec1b262c25d4")
+  )
+  (label "HP_FB"
+    (at 298.45 212.09 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "a1f12aa7-b14f-589c-ae40-32e9ced3520c")
+  )
+  (wire
+    (pts
+      (xy 311.15 212.09)
+      (xy 316.23 212.09)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "fb9ed5c2-a3e4-50e4-b37d-8316e918f834")
+  )
+  (label "HP_DRIVER"
+    (at 316.23 212.09 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "ce65ab34-b65b-5d9c-a4c4-14766d97d867")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 264.16 228.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "68791bd5-4650-50a5-b667-5af2447d6007")
+    (property "Reference" "R55"
+      (at 267.97 227.33 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "2k"
+      (at 267.97 229.87 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 264.16 228.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 264.16 228.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 264.16 228.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 264.16 228.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-072KL"
+      (at 264.16 228.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 264.16 228.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 264.16 228.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 264.16 228.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; Feedback return; C46 gives DC gain1, not51"
+      (at 264.16 228.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "2bcd8200-7888-50f5-9473-b3ff64d11d2f")
+    )
+    (pin "2"
+      (uuid "9ea71797-197e-5eb5-b61a-81a37315ef2d")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R55")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 264.16 224.79)
+      (xy 264.16 219.71)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "cd406961-1c19-592a-94b3-44fcfc0c4179")
+  )
+  (label "HP_FB"
+    (at 264.16 219.71 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "aaa83668-0421-5523-8c63-b0e565932bcd")
+  )
+  (wire
+    (pts
+      (xy 264.16 232.41)
+      (xy 264.16 237.49)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d95fe92b-22be-5914-9edb-45e39eae5f3d")
+  )
+  (label "HP_GAIN_RETURN"
+    (at 264.16 237.49 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "17c5fe51-8219-5d8a-9e50-ccf837c1dc1d")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 264.16 257.81 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "55a9e953-97ed-5edc-9c74-05d4566b1828")
+    (property "Reference" "C46"
+      (at 267.97 256.54 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "10u"
+      (at 267.97 259.08 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 264.16 257.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM21BR61C106KE15%23"
+      (at 264.16 257.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 264.16 257.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Murata"
+      (at 264.16 257.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "GRM21BR61C106KE15L"
+      (at 264.16 257.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 264.16 257.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 264.16 257.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 264.16 257.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "X5R, 10%, 16 V; AC gain return to reference; DC offset not multiplied"
+      (at 264.16 257.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "0c9d9f66-da92-5e89-80c0-541578847a4c")
+    )
+    (pin "2"
+      (uuid "69d67848-61ed-5c5d-8218-264c82ec613c")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C46")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 264.16 254.0)
+      (xy 264.16 248.92)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "96185aab-a4b1-5771-bb7c-442e1e30147f")
+  )
+  (label "HP_GAIN_RETURN"
+    (at 264.16 248.92 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "99a88407-8017-52e1-a6fb-223c22efa0cc")
+  )
+  (wire
+    (pts
+      (xy 264.16 261.62)
+      (xy 264.16 266.7)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e6fab7e9-0923-5568-b658-67be66ef1015")
+  )
+  (label "VREF_AUDIO"
+    (at 264.16 266.7 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "2da06a19-bd5f-5ab9-a5ac-d3832ec5f6b0")
+  )
+  (symbol
+    (lib_id "Device:R")
+    (at 360.68 212.09 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d5993a4c-2956-525e-8e5e-60b0171cf3f6")
+    (property "Reference" "R56"
+      (at 360.68 207.01 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "47"
+      (at 360.68 209.55 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 360.68 212.09 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.yageo.com/en/Product/Search?partnumber=RC0805"
+      (at 360.68 212.09 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 360.68 212.09 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Yageo"
+      (at 360.68 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0805FR-0747RL"
+      (at 360.68 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 360.68 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 360.68 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 360.68 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "1%, 0.125 W; Headphone/cable isolation and load moderation; outside feedback"
+      (at 360.68 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "59c6c64b-ca3a-52e4-a3aa-2515309cf283")
+    )
+    (pin "2"
+      (uuid "12db1d80-bd9c-53b8-991c-c6c422d2c645")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "R56")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 356.87 212.09)
+      (xy 351.79 212.09)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "bdfb029e-7394-5570-b304-8322a696cfd5")
+  )
+  (label "HP_DRIVER"
+    (at 351.79 212.09 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "69dbc2b4-72b0-57f3-bcc4-4c3d2e9f9ecf")
+  )
+  (wire
+    (pts
+      (xy 364.49 212.09)
+      (xy 369.57 212.09)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "5f01f821-7121-57ba-b88a-5ee42766fe95")
+  )
+  (label "HP_COUPLING_P"
+    (at 369.57 212.09 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "a1ac7d53-0dc1-59df-be87-4f2bd3319b39")
+  )
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 363.22 232.41 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ab07dcc9-c5bd-5f03-a627-6acc78f63d37")
+    (property "Reference" "C47"
+      (at 363.22 227.33 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100u"
+      (at 363.22 229.87 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4_Nichicon"
+      (at 363.22 232.41 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.nichicon.com/en-us/part/uwt1a101mcl1gb/4154/"
+      (at 363.22 232.41 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Polarized capacitor"
+      (at 363.22 232.41 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Nichicon"
+      (at 363.22 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "UWT1A101MCL1GB"
+      (at 363.22 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 363.22 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 363.22 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 363.22 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "100uF 10V 20%; current catalogue;6.3x5.4mm. Positive pin1 toward driver via R56; headphone DC isolation"
+      (at 363.22 232.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "8b001cdc-217e-52ac-84a3-76876267d499")
+    )
+    (pin "2"
+      (uuid "0475ea5e-b847-51f5-b2c1-536dd1a57597")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C47")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 359.41 232.41)
+      (xy 354.33 232.41)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "cf850a41-a74c-5538-8ea3-079c16c1fbcb")
+  )
+  (label "HP_COUPLING_P"
+    (at 354.33 232.41 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "5862453e-f256-5c50-b821-d23ab56360eb")
+  )
+  (wire
+    (pts
+      (xy 367.03 232.41)
+      (xy 372.11 232.41)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "c06692b2-1b88-54e7-ba3c-cb558a24058e")
+  )
+  (label "HP_AC"
+    (at 372.11 232.41 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "5520a486-f3d3-53d1-8022-72fa37d5d86c")
+  )
+  (symbol
+    (lib_id "Connector_Audio:AudioJack3")
+    (at 396.24 195.58 180)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "73c83041-c0b0-5a90-a2da-85e5c036935f")
+    (property "Reference" "J7"
+      (at 396.24 182.88000000000002 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "SJ1-3533NG"
+      (at 396.24 185.42000000000002 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3533NG_Horizontal"
+      (at 396.24 195.58 180)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://jp.sameskydevices.com/product/resource/sj1-353xng.pdf"
+      (at 396.24 195.58 180)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+      (at 396.24 195.58 180)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Same Sky (formerly CUI Devices)"
+      (at 396.24 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "SJ1-3533NG"
+      (at 396.24 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 396.24 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 396.24 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 396.24 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "Stereo TRS; TIP=HP_AC, RING=protectedGND, SLEEVE deliberately NC. Ordinary shared-sleeve 2x32ohm capsules in series64ohm. No jack power-switch function"
+      (at 396.24 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "R"
+      (uuid "3cf3411a-534d-5ead-be5f-09cef7800323")
+    )
+    (pin "S"
+      (uuid "8d75f230-0558-5342-aeea-83013bf330f4")
+    )
+    (pin "T"
+      (uuid "b8625273-19a4-5872-8fd2-90b0019be9bc")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "J7")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 391.16 193.04)
+      (xy 386.08 193.04)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d19a3948-65b7-53be-aa9f-ce45c3b06827")
+  )
+  (label "HP_AC"
+    (at 386.08 193.04 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "86d8634a-c600-5c32-be07-33d1c7e90d26")
+  )
+  (wire
+    (pts
+      (xy 391.16 195.58)
+      (xy 386.08 195.58)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "fff1fd17-c994-5800-af5b-6f26caa03d3c")
+  )
+  (label "BATT_PROT_N"
+    (at 386.08 195.58 180)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify right bottom)
+    )
+    (uuid "d7156a88-8445-515d-9f6e-24bd1c8802b0")
+  )
+  (no_connect
+    (at 391.16 198.12)
+    (uuid "0d8bc5f7-1b90-5aa8-a19e-f353872137d6")
+  )
+  (text "J7: TIP signal / RING ground / SLEEVE FLOATING.\n2x32ohm series; no DC through capsules. Stereo TRS only.\nTS922 ~0.8Vpk design limit, ~1.66mW total into64ohm after47R.\nQualify distortion/load/cable stability on first hardware."
+    (at 20.32 249.555 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left top)
+    )
+    (uuid "07a7ee03-aff0-5b5d-8d68-a7cc4014b75b")
+  )
+  (symbol
+    (lib_id "ARDF80_M4:TS922IDT")
+    (at 101.6 218.44 0)
+    (unit 3)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "13fe243b-d21f-500f-9fed-0bdec7716f86")
+    (property "Reference" "U10"
+      (at 106.67999999999999 215.9 0)
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "TS922IDT"
+      (at 106.67999999999999 218.44 0)
+      (effects
+        (font
+          (size 1.016 1.016)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+      (at 101.6 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.st.com/resource/en/datasheet/ts922.pdf"
+      (at 101.6 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Exact M4 part; standard KiCad TS912 geometry and pinout; manufacturer verified"
+      (at 101.6 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "STMicroelectronics"
+      (at 101.6 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "TS922IDT"
+      (at 101.6 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 101.6 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 101.6 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "ACTIVE"
+      (at 101.6 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "ACTIVE; manufacturer pinout/supply checked. Audio summer / high-current headphone driver"
+      (at 101.6 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "4"
+      (uuid "b0c59242-cc0c-54e0-a9e0-5f55383bc1ec")
+    )
+    (pin "8"
+      (uuid "0c211d70-cd2f-58a4-84ec-97a1d0916a84")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "U10")
+          (unit 3)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 99.06 210.82)
+      (xy 99.06 205.74)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f5310f71-97ca-51ba-9867-58881903df42")
+  )
+  (label "3V0_A"
+    (at 99.06 205.74 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "2015b3b9-02d8-5ce4-a726-68ff57760b5c")
+  )
+  (wire
+    (pts
+      (xy 99.06 226.06)
+      (xy 99.06 231.14)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "45640218-6b3c-573d-ba1e-8972b4430c2c")
+  )
+  (label "BATT_PROT_N"
+    (at 99.06 231.14 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "3434f97c-caa5-5c40-adae-48f36d775662")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 40.64 274.32 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "faf58c05-cf51-5e4c-9c63-4b8aea2c3f58")
+    (property "Reference" "C48"
+      (at 44.45 273.05 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "100n"
+      (at 44.45 275.59 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 40.64 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+      (at 40.64 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 40.64 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "KEMET"
+      (at 40.64 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "C0805C104K5RACTU"
+      (at 40.64 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 40.64 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 40.64 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 40.64 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "X7R, 10%, 50 V; Local U9 decoupling; short local return"
+      (at 40.64 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "863df04e-6216-5709-8a22-f883d1be444f")
+    )
+    (pin "2"
+      (uuid "804eefc7-28b9-572f-a550-e0e931fb0ef5")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C48")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 40.64 270.51)
+      (xy 40.64 265.43)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "600191c2-74d8-5e59-a850-4c01a77b4ce4")
+  )
+  (label "3V0_A"
+    (at 40.64 265.43 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "e93cf9e6-055f-5345-82f7-bd3b441561fa")
+  )
+  (wire
+    (pts
+      (xy 40.64 278.13)
+      (xy 40.64 283.21)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "c49d3adb-0ac8-59ac-bcb1-fc6f0ad8e87b")
+  )
+  (label "BATT_PROT_N"
+    (at 40.64 283.21 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "591bd6a1-fe4e-5014-b885-a78efd5c5965")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 81.28 274.32 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "fc6c0ad9-c758-5c7e-855a-e7141d2a52bf")
+    (property "Reference" "C49"
+      (at 85.09 273.05 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "100n"
+      (at 85.09 275.59 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 81.28 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+      (at 81.28 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 81.28 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "KEMET"
+      (at 81.28 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "C0805C104K5RACTU"
+      (at 81.28 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 81.28 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 81.28 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 81.28 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "X7R, 10%, 50 V; Local U10 decoupling; short local return"
+      (at 81.28 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "bb5c1535-31c5-5ab6-9d46-e6b916c556f7")
+    )
+    (pin "2"
+      (uuid "4c0dce84-e71b-54f9-a565-e2865dacd65c")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C49")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 81.28 270.51)
+      (xy 81.28 265.43)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1706b312-1bb7-51b9-aff0-a50379e83fb5")
+  )
+  (label "3V0_A"
+    (at 81.28 265.43 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "8f4c3188-3494-5ea2-af91-f8a40982deed")
+  )
+  (wire
+    (pts
+      (xy 81.28 278.13)
+      (xy 81.28 283.21)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e6ea06a8-70e7-5a4c-804d-2e64053f39dc")
+  )
+  (label "BATT_PROT_N"
+    (at 81.28 283.21 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "deaa690e-4f63-51ba-9bac-8c8b554ab5bf")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 121.92 274.32 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ae64788a-1206-5d2f-aca3-118acd026255")
+    (property "Reference" "C50"
+      (at 125.73 273.05 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "100n"
+      (at 125.73 275.59 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 121.92 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+      (at 121.92 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 121.92 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "KEMET"
+      (at 121.92 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "C0805C104K5RACTU"
+      (at 121.92 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 121.92 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 121.92 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 121.92 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "X7R, 10%, 50 V; Local U11 decoupling; short local return"
+      (at 121.92 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "0cf08616-d0ae-5111-88dc-d2929d08515b")
+    )
+    (pin "2"
+      (uuid "90af9ebc-e846-5dc9-a3ca-9a65434f6997")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C50")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 121.92 270.51)
+      (xy 121.92 265.43)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d0f20616-f1f3-5403-ac49-e298ddaed362")
+  )
+  (label "3V0_A"
+    (at 121.92 265.43 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "f2e1d50f-034b-5b19-9055-c061837f41e0")
+  )
+  (wire
+    (pts
+      (xy 121.92 278.13)
+      (xy 121.92 283.21)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "c836a53b-8efc-58c2-8fa6-5a46d9a39bf8")
+  )
+  (label "BATT_PROT_N"
+    (at 121.92 283.21 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "3d658dda-8f2b-55ff-a224-22b9ed840d1f")
+  )
+  (symbol
+    (lib_id "Device:C")
+    (at 162.56 274.32 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "39aae066-c234-5cef-95c1-98310c92d2b8")
+    (property "Reference" "C51"
+      (at 166.37 273.05 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Value" "10u"
+      (at 166.37 275.59 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left)
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 162.56 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM21BR61C106KE15%23"
+      (at 162.56 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 162.56 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "Murata"
+      (at 162.56 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "GRM21BR61C106KE15L"
+      (at 162.56 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Supplier" ""
+      (at 162.56 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "LCSC" ""
+      (at 162.56 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Status" "Current catalogue"
+      (at 162.56 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Notes" "X5R, 10%, 16 V; Audio bulk; keep headphone return away from raw QSD/clock"
+      (at 162.56 274.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "81d34598-555d-51dd-89c0-fa9acdcfee71")
+    )
+    (pin "2"
+      (uuid "33aad639-9c93-5eb0-8da1-609469e47459")
+    )
+    (instances
+      (project "ardf80-ng"
+        (path "/fc39af63-8aab-5e9e-be02-2e395778c159/5080e7b2-5cb5-5150-a6cc-df9d32feba1c"
+          (reference "C51")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 162.56 270.51)
+      (xy 162.56 265.43)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e7b80680-d05a-5b56-a314-9879a8c2c23d")
+  )
+  (label "3V0_A"
+    (at 162.56 265.43 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "aa0e4e26-039d-59e0-a99f-19ab0fb6e208")
+  )
+  (wire
+    (pts
+      (xy 162.56 278.13)
+      (xy 162.56 283.21)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "8f0e69ab-e67f-5b72-967e-ece22694b7ce")
+  )
+  (label "BATT_PROT_N"
+    (at 162.56 283.21 0)
+    (effects
+      (font
+        (size 1.016 1.016)
+      )
+      (justify left bottom)
+    )
+    (uuid "2fea9377-713f-5b4d-b693-e96a17c042e7")
+  )
+  (embedded_fonts no)
 )
